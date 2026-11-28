@@ -2,6 +2,21 @@
   "errors": [],
   "items": [
     {
+      "coins": [],
+      "desc": "Hours after World Liberty defended the loan, massive sales on Binance pushed WLFI to record lows, and its USD1 stablecoin briefly depegged.",
+      "first_seen": 1795900048,
+      "key": "wlfiplungestorecordlowastrumpbackedprojectpropsuploanonprotocolcofoundedbyitscto",
+      "kind": "crypto",
+      "link": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+      "reason": "利空词: 暴跌",
+      "score": -2,
+      "source": "The Block",
+      "tag": "利空",
+      "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+      "title_zh": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+      "ts": 1795898027
+    },
+    {
       "coins": [
         "BTC"
       ],
@@ -451,23 +466,6 @@
       "title": "Could Bitcoin Reach Brian Armstrong’s $400,000 Target by 2030?",
       "title_zh": "到 2030 年，比特币能否达到 Brian Armstrong 设定的 40 万美元目标？",
       "ts": 1795872441
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
-      "first_seen": 1795872127,
-      "key": "bitcoinnotdeliveringthebearmarkethasdigitalassetveteranquestioningbtcsvalue",
-      "kind": "crypto",
-      "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "CoinDesk",
-      "tag": "中性",
-      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-      "title_zh": "比特币未能兑现：熊市让数字资产资深人士质疑比特币的价值",
-      "ts": 1795870938
     }
   ],
   "meta": {
@@ -488,6 +486,6 @@
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-28T20:26:51+01:00",
-  "updated_unix": 1795894011
+  "updated": "2026-11-28T22:07:29+01:00",
+  "updated_unix": 1795900049
 }
