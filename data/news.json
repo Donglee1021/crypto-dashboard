@@ -2,6 +2,66 @@
   "errors": [],
   "items": [
     {
+      "coins": [],
+      "desc": "Buffett's will tells a trustee exactly where 90% of his widow's inheritance should go, and he names the fund company but not the ticker. Two S&P 500 ETFs fit his instructions, yet one quietly costs more every year.",
+      "first_seen": 1795887398,
+      "key": "warrenbuffetttoldhistrusteetoput90ofhiswifesinheritanceinonesp500fundandnamedvan",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/etf/2026/11/28/warren-buffett-told-his-trustee-to-put-90-of-his-wifes-inheritance-in-one-sp-500-fund-and-named-vanguard-on-500000-voo-costs-150-a-year-and-spy-costs-472-50/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Warren Buffett Told His Trustee to Put 90% of His Wife’s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50",
+      "title_zh": "Warren Buffett Told His Trustee to Put 90% of His Wife’s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50",
+      "ts": 1795886601
+    },
+    {
+      "coins": [],
+      "desc": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
+      "first_seen": 1795887398,
+      "key": "bankofjapanexploresbringingstablecoinsandtokenizedfinanceintotraditionalbanking",
+      "kind": "crypto",
+      "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+      "reason": "利空词: 禁令",
+      "score": -2,
+      "source": "Decrypt",
+      "tag": "利空",
+      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+      "title_zh": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+      "ts": 1795885262
+    },
+    {
+      "coins": [],
+      "desc": "Another rough-and-tumble week put investors in a position to possibly take action as the stock market heads into December.",
+      "first_seen": 1795887398,
+      "key": "stockmarketweekaheadfollowthroughsandfootholds",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/m/667a8105-be54-3882-aabe-50b629d07131/stock-market-week-ahead%3A.html?.tsrc=rss",
+      "reason": "利空词: 大跌",
+      "score": -1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Stock Market Week Ahead: Follow Throughs And Footholds",
+      "title_zh": "Stock Market Week Ahead: Follow Throughs And Footholds",
+      "ts": 1795885192
+    },
+    {
+      "coins": [],
+      "desc": "The market's current losing streak has investors really wishing for some holiday cheer to close out the year.",
+      "first_seen": 1795887398,
+      "key": "doesthesp500reallydeserveitsdecemberreputation",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/11/28/does-the-s-and-p-500-really-deserve-its-december-reputation/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Does the S&P 500 Really Deserve Its December Reputation?",
+      "title_zh": "Does the S&P 500 Really Deserve Its December Reputation?",
+      "ts": 1795884422
+    },
+    {
       "coins": [
         "ETH"
       ],
@@ -225,7 +285,7 @@
     },
     {
       "coins": [],
-      "desc": "Investing.com -- Last week's selloff in U.S. stocks ranked among the more significant market declines of recent years, but lacked several of the economic and monetary triggers that have historically accompanied deeper bear markets, accordin",
+      "desc": "Investing.com -- Last week’s selloff in U.S. stocks ranked among the more significant market declines of recent years, but lacked several of the economic and monetary triggers that have historically accompanied deeper bear markets, accordin",
       "first_seen": 1795875614,
       "key": "wheredoeslastweeksselloffstandinhistoryandwhatsdrivenbiggerones",
       "kind": "macro",
@@ -412,70 +472,6 @@
       "title": "The Stock Market Just Dropped Into a Correction. History Is Crystal Clear About What Happens Next.",
       "title_zh": "股市刚刚陷入调整。历史对于接下来发生的事情一清二楚。",
       "ts": 1795865522
-    },
-    {
-      "coins": [],
-      "desc": "A working group will examine enhancing connectivity between domestic digital payment networks and bringing their regulations into more alignment.",
-      "first_seen": 1795865176,
-      "key": "asean3agreesoninitiativetoexplorecryptopaymentscooperation",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Cointelegraph",
-      "tag": "中性",
-      "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-      "title_zh": "东盟+3同意探索加密支付合作倡议",
-      "ts": 1795861860
-    },
-    {
-      "coins": [],
-      "desc": "These companies offer a reliable stream of revenue growth.",
-      "first_seen": 1795861922,
-      "key": "sp500marketcorrection3safestockstobuynow",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/11/28/s-and-p-500-market-correction-3-safe-stocks-to-buy-now/?.tsrc=rss",
-      "reason": "利多词: 买入",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "S&P 500 Market Correction: 3 “Safe” Stocks to Buy Now",
-      "title_zh": "标准普尔 500 指数市场调整：立即购买 3 只“安全”股票",
-      "ts": 1795861322
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "It's an impressive rewards rate, but most cardholders won't earn it.",
-      "first_seen": 1795861922,
-      "key": "newcreditcardsoffering4cashbackinbitcoinarecomingsoondotheydeserveaplaceinyourwa",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/11/28/new-credit-cards-offering-4-cash-back-in-bitcoin-are-coming-soon-do-they-deserve-a-place-in-your-wallet/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "New Credit Cards Offering 4% Cash Back in Bitcoin Are Coming Soon. Do They Deserve a Place In Your Wallet?",
-      "title_zh": "提供 4% 比特币现金返还的新信用卡即将推出。它们值得在你的钱包里占有一席之地吗？",
-      "ts": 1795861202
-    },
-    {
-      "coins": [
-        "ETH"
-      ],
-      "desc": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
-      "first_seen": 1795858659,
-      "key": "trumplinkedcryptotokenwlfiplunges50torecordlows",
-      "kind": "crypto",
-      "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-      "reason": "利空词: 暴跌、资金流出",
-      "score": -3,
-      "source": "CoinDesk",
-      "tag": "利空",
-      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-      "title_zh": "与特朗普相关的加密代币 WLFI 暴跌 50% 创历史新低",
-      "ts": 1795858371
     }
   ],
   "meta": {
@@ -487,7 +483,7 @@
       "CNBC 金融": "ok 14",
       "CoinDesk": "ok 25",
       "Cointelegraph": "ok 30",
-      "Decrypt": "ok 35",
+      "Decrypt": "ok 36",
       "Investing.com 加密": "ok 10",
       "Investing.com 股市": "ok 1",
       "MarketWatch": "ok 4",
@@ -496,6 +492,6 @@
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-28T17:53:08+01:00",
-  "updated_unix": 1795884788
+  "updated": "2026-11-28T18:36:47+01:00",
+  "updated_unix": 1795887407
 }
