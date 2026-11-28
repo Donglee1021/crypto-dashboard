@@ -2,6 +2,38 @@
   "errors": [],
   "items": [
     {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Key TakeawaysStrategy stock dropped 42% in the past month as bitcoin slid from above $80,000 to around $60,000, and Coinbase, Circle and MARA fell with it. Strategy’s stock now trades below the break-even its share sales need, so it’s spend",
+      "first_seen": 1795878922,
+      "key": "strategyjustdropped42inamonthsaylorsgentlecontinuousauctioncomesataprice",
+      "kind": "macro",
+      "link": "https://www.tikr.com/blog/strategy-just-dropped-42-in-a-month-saylors-gentle-continuous-auction-comes-at-a-price?ref=yahoofinance&tlnk=yf-261128-w5hq2gm8&.tsrc=rss",
+      "reason": "利空词: 下跌",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Strategy Just Dropped 42% in a Month. Saylor’s “Gentle, Continuous Auction” Comes at a Price",
+      "title_zh": "策略在一个月内下降了 42%。塞勒的“温和、持续的拍卖”是有代价的",
+      "ts": 1795876321
+    },
+    {
+      "coins": [],
+      "desc": "The stock market’s No. 1 catalyst and its $1.5 trillion risk-measuring powder keg appear ready to pop.",
+      "first_seen": 1795878922,
+      "key": "wemaybewitnessingwallstreets2biggestbubblesburstingsimultaneously",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/11/28/we-may-be-witnessing-wall-street-2-biggest-bubbles-bursting-simultaneously/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "We May Be Witnessing Wall Street's 2 Biggest Bubbles Bursting Simultaneously",
+      "title_zh": "我们可能正在见证华尔街两个最大的泡沫同时破裂",
+      "ts": 1795875962
+    },
+    {
       "coins": [],
       "desc": "In a wild, powerful market week, Tesla stock leads new buys. Nvidia's Jensen Huang is heading to Capitol Hill.",
       "first_seen": 1795875614,
@@ -400,21 +432,6 @@
     },
     {
       "coins": [],
-      "desc": "Analysis of S&P 500 historical returns shows: the stock market often delivers above-average returns right after its biggest declines.",
-      "first_seen": 1795855418,
-      "key": "afteransp500correctionyourmoneycoulddoublein4yearsstockmarkethistoryshowsreasons",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/11/28/after-an-s-and-p-500-correction-your-money-could-double-in-4-years-stock-market-history-shows-reasons-for-hope/?.tsrc=rss",
-      "reason": "利空词: 下降",
-      "score": -1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "After an S&P 500 Correction, Your Money Could Double in 4 Years. Stock Market History Shows Reasons for Hope.",
-      "title_zh": "标准普尔 500 指数调整后，您的资金可能在 4 年内翻倍。股市历史显示了希望的理由。",
-      "ts": 1795852082
-    },
-    {
-      "coins": [],
       "desc": "The agreement is a milestone in Binance’s effort to expand its presence in Bhutan since launching a national crypto-powered tourism payment system in 2025.",
       "first_seen": 1795865176,
       "key": "binanceplansasiahubinbhutanreceivespreliminaryapproval",
@@ -427,23 +444,6 @@
       "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
       "title_zh": "币安计划在不丹设立亚洲中心并获得初步批准",
       "ts": 1795851780
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Van de Poppe dismissed concerns that Bitcoin could be broken by AI or quantum computing.",
-      "first_seen": 1795852358,
-      "key": "michalvandepoppesaysbitcoincouldhit100000infirstquarterof2027",
-      "kind": "macro",
-      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/michael-van-de-poppe-says-bitcoin-could-hit-100-000-in-first-quarter-of-2027/cNRRruvR9Vs?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Michaël van de Poppe Says Bitcoin Could Hit $100,000 In First Quarter Of 2027",
-      "title_zh": "Michaël van de Poppe 表示比特币 2027 年第一季度可能达到 10 万美元",
-      "ts": 1795849411
     },
     {
       "coins": [],
@@ -492,10 +492,10 @@
       "Investing.com 股市": "ok 1",
       "MarketWatch": "ok 4",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 16",
+      "Yahoo Finance": "ok 15",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-28T15:20:18+01:00",
-  "updated_unix": 1795875618
+  "updated": "2026-11-28T16:15:23+01:00",
+  "updated_unix": 1795878923
 }
