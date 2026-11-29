@@ -1,8 +1,21 @@
 {
-  "errors": [
-    "MarketWatch: 失败: HTTPError: HTTP Error 400: Bad Request"
-  ],
+  "errors": [],
   "items": [
+    {
+      "coins": [],
+      "desc": "Buffett wrote it a few months after the 1987 crash, and it shows index fund investors what a falling price is good for.",
+      "first_seen": 1795930143,
+      "key": "warrenbuffettsaidmrmarketistheretoserveyounottoguideyouitsthebestruleiknowforast",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/11/28/warren-buffett-said-mr-market-is-there-to-serve-you-not-to-guide-you-it-s-the-best-rule-i-know-for-a-stock-market-correction/?.tsrc=rss",
+      "reason": "利空词: 崩跌、下跌",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Warren Buffett Said \"Mr. Market Is There to Serve You, Not to Guide You.\" It's the Best Rule I Know for a Stock Market Correction.",
+      "title_zh": "Warren Buffett Said \"Mr. Market Is There to Serve You, Not to Guide You.\" It's the Best Rule I Know for a Stock Market Correction.",
+      "ts": 1795927381
+    },
     {
       "coins": [],
       "desc": "",
@@ -423,6 +436,21 @@
       "ts": 1795881714
     },
     {
+      "coins": [],
+      "desc": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
+      "first_seen": 1795930143,
+      "key": "wearelivinginperiloustimesifnvidiaceojensenhuangdictatesyour401kbalance",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+      "title_zh": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+      "ts": 1795881600
+    },
+    {
       "coins": [
         "BTC"
       ],
@@ -438,38 +466,6 @@
       "title": "Claude AI Responds to Chamath Palihapitiya’s Claim That AI Could Break Bitcoin",
       "title_zh": "Claude AI 回应 Chamath Palihapitiya 的人工智能可以打破比特币的说法",
       "ts": 1795880863
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Google's newest AI model put a date on Bitcoin's comeback, but it also sees a painful slide first. What has to go right with the Fed, ETF flows, and a key moving-average signal before the rebound can begin?",
-      "first_seen": 1795881888,
-      "key": "geminineonnamestheyearbitcoincouldreclaimits126000alltimehigh",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/11/28/gemini-neon-names-the-year-bitcoin-could-reclaim-its-126000-all-time-high/?.tsrc=rss",
-      "reason": "利多词: 反弹、创新高；利空词: 下滑",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Gemini Neon Names the Year Bitcoin Could Reclaim Its $126,000 All-Time High",
-      "title_zh": "Gemini Neon 预测比特币有望重回 126,000 美元历史新高的一年",
-      "ts": 1795879622
-    },
-    {
-      "coins": [],
-      "desc": "Zhao said the show may be trying to shift public perception ahead of a possible pardon push for convicted FTX founder Sam Bankman-Fried.",
-      "first_seen": 1795881888,
-      "key": "czsaysnetflixsthealtruistsisbasicallydefamationsaysheistalkingtolawyers",
-      "kind": "crypto",
-      "link": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
-      "reason": "利空词: 禁令",
-      "score": -1,
-      "source": "The Block",
-      "tag": "中性",
-      "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
-      "title_zh": "CZ 表示 Netflix 的《利他主义者》“基本上是诽谤”，他正在与律师交谈",
-      "ts": 1795879008
     }
   ],
   "meta": {
@@ -484,12 +480,12 @@
       "Decrypt": "ok 36",
       "Investing.com 加密": "ok 10",
       "Investing.com 股市": "ok 2",
-      "MarketWatch": "失败: HTTPError: HTTP Error 400: Bad Request",
+      "MarketWatch": "ok 2",
       "The Block": "ok 20",
       "Yahoo Finance": "ok 18",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T05:23:46+01:00",
-  "updated_unix": 1795926226
+  "updated": "2026-11-29T06:29:05+01:00",
+  "updated_unix": 1795930145
 }
