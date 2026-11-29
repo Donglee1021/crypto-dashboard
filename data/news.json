@@ -2,6 +2,51 @@
   "errors": [],
   "items": [
     {
+      "coins": [],
+      "desc": "During an interview with CNBC, Woods said he believes the recent gains look more like an oversold bounce than the start of a sustained recovery.",
+      "first_seen": 1795941507,
+      "key": "stockmarketrallymaynotlastwarnswallstreetstrategistseessp500retesting7000idontth",
+      "kind": "macro",
+      "link": "https://stocktwits.com/news-articles/markets/equity/stock-market-rally-may-not-last-jay-woods-sp500-retest-7000/cNR5GCAR9n0?.tsrc=rss",
+      "reason": "利多词: 反弹/上涨、上涨、回升；利空词: 警告",
+      "score": 2,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Stock Market Rally May Not Last, Warns Wall Street Strategist, Sees S&P 500 Retesting 7,000 — ‘I Don’t Think We’re Out Of The Woods’",
+      "title_zh": "Stock Market Rally May Not Last, Warns Wall Street Strategist, Sees S&P 500 Retesting 7,000 — ‘I Don’t Think We’re Out Of The Woods’",
+      "ts": 1795940334
+    },
+    {
+      "coins": [],
+      "desc": "Hayes said that it was just a question of how much market pain investors would have to experience before the Federal Reserve starts printing money again.",
+      "first_seen": 1795941507,
+      "key": "arthurhayesseestrumpsnvidiamoveasbailoutsignalsaysitcouldunlockaridiculouslyamaz",
+      "kind": "macro",
+      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/arthur-hayes-trump-nvidia-bailout-signal-ridiculously-amazing-crypto-bull-market/cNR5GACR9ni?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Arthur Hayes Sees Trump's Nvidia Move As Bailout Signal, Says It Could Unlock A 'Ridiculously Amazing' Crypto Bull Market",
+      "title_zh": "Arthur Hayes Sees Trump's Nvidia Move As Bailout Signal, Says It Could Unlock A 'Ridiculously Amazing' Crypto Bull Market",
+      "ts": 1795939800
+    },
+    {
+      "coins": [],
+      "desc": "Demand has ​increased with the growth of AI companies, spurring massive investment in data centers.",
+      "first_seen": 1795941507,
+      "key": "musksaysgoogleisinterestedinrentingmorecomputingcapacityfromspacex",
+      "kind": "crypto",
+      "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Cointelegraph",
+      "tag": "中性",
+      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+      "title_zh": "Musk says Google is interested in renting more computing capacity from SpaceX",
+      "ts": 1795938900
+    },
+    {
       "coins": [
         "BTC",
         "ETH"
@@ -426,53 +471,6 @@
       "title": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound",
       "title_zh": "Jensen 回来了：这 10 只 AI 股票正乘着 Nvidia 的反弹",
       "ts": 1795886983
-    },
-    {
-      "coins": [],
-      "desc": "Buffett's will tells a trustee exactly where 90% of his widow's inheritance should go, and he names the fund company but not the ticker. Two S&P 500 ETFs fit his instructions, yet one quietly costs more every year.",
-      "first_seen": 1795887398,
-      "key": "warrenbuffetttoldhistrusteetoput90ofhiswifesinheritanceinonesp500fundandnamedvan",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/etf/2026/11/28/warren-buffett-told-his-trustee-to-put-90-of-his-wifes-inheritance-in-one-sp-500-fund-and-named-vanguard-on-500000-voo-costs-150-a-year-and-spy-costs-472-50/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Warren Buffett Told His Trustee to Put 90% of His Wife’s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50",
-      "title_zh": "沃伦·巴菲特告诉他的受托人将其妻子 90% 的遗产投入一只标准普尔 500 指数基金，并命名为 Vanguard。费用为 500,000 美元，VOO 每年费用为 150 美元，SPY 费用为 472.50 美元",
-      "ts": 1795886601
-    },
-    {
-      "coins": [],
-      "desc": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
-      "first_seen": 1795887398,
-      "key": "bankofjapanexploresbringingstablecoinsandtokenizedfinanceintotraditionalbanking",
-      "kind": "crypto",
-      "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
-      "reason": "利空词: 禁令",
-      "score": -2,
-      "source": "Decrypt",
-      "tag": "利空",
-      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-      "title_zh": "日本银行探索将稳定币和代币化金融引入传统银行业务",
-      "ts": 1795885262
-    },
-    {
-      "coins": [
-        "ETH"
-      ],
-      "desc": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
-      "first_seen": 1795881888,
-      "key": "tetheradds10millioninbitdeerstockafterholdingthroughan87drop",
-      "kind": "crypto",
-      "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
-      "reason": "利空词: 下跌",
-      "score": -2,
-      "source": "CoinDesk",
-      "tag": "利空",
-      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-      "title_zh": "Bitdeer 股价下跌 87%，Tether 增持 1000 万美元",
-      "ts": 1795881714
     }
   ],
   "meta": {
@@ -489,10 +487,10 @@
       "Investing.com 股市": "ok 2",
       "MarketWatch": "ok 2",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 18",
+      "Yahoo Finance": "ok 19",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T08:46:21+01:00",
-  "updated_unix": 1795938381
+  "updated": "2026-11-29T09:38:34+01:00",
+  "updated_unix": 1795941514
 }
