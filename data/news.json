@@ -2,6 +2,36 @@
   "errors": [],
   "items": [
     {
+      "coins": [],
+      "desc": "If history repeats, a significant shift will soon be underway on Wall Street.",
+      "first_seen": 1795954936,
+      "key": "thestockmarketisdoingsomethingforonlythe3rdtimein156yearsandhistorymakesitclearw",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/11/29/stock-market-doing-something-3rd-time-in-156-years-history-clear-what-next-for-stocks/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "The Stock Market Is Doing Something for Only the 3rd Time in 156 Years, and History Makes It Clear What Comes Next for Stocks",
+      "title_zh": "股市 156 年来仅第三次出现波动，历史清楚地表明股市接下来会发生什么",
+      "ts": 1795953362
+    },
+    {
+      "coins": [],
+      "desc": "As AI agents take on more financial decisions, firms need safeguards to ensure humans remain accountable for their actions and the risks they create.",
+      "first_seen": 1795954936,
+      "key": "aiagentscanalreadymovemoneywhoisaccountablewhentheygetitwrong",
+      "kind": "crypto",
+      "link": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Cointelegraph",
+      "tag": "中性",
+      "title": "AI agents can already move money — who is accountable when they get it wrong?",
+      "title_zh": "人工智能代理已经可以转移资金了——如果他们出错了，谁来负责？",
+      "ts": 1795951800
+    },
+    {
       "coins": [
         "BTC",
         "ETH"
@@ -331,21 +361,6 @@
       "ts": 1795915322
     },
     {
-      "coins": [],
-      "desc": "One of Wall Street's most important valuation metrics is flashing a rare warning that investors can't afford to ignore.",
-      "first_seen": 1795915175,
-      "key": "thestockmarketjustflashedawarningforonlythe6thtimein156yearsandhistoryisclearabo",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/11/28/the-stock-market-just-flashed-a-warning-for-only-the-6th-time-in-156-years-and-history-is-clear-about-what-comes-next-for-stocks/?.tsrc=rss",
-      "reason": "利空词: 警告",
-      "score": -2,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks",
-      "title_zh": "股市 156 年来仅第六次发出警告，历史清楚地表明股市接下来会发生什么",
-      "ts": 1795910037
-    },
-    {
       "coins": [
         "ETH"
       ],
@@ -455,21 +470,6 @@
       "title": "Bitcoin pares losses near $59,500 after volatile week as ETF outflows persist",
       "title_zh": "由于 ETF 资金持续流出，比特币在经历了一周的波动后收窄了近 59,500 美元的跌幅",
       "ts": 1795888342
-    },
-    {
-      "coins": [],
-      "desc": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
-      "first_seen": 1795951714,
-      "key": "bankofjapanexploresbringingstablecoinsandtokenizedfinanceintotraditionalbanking",
-      "kind": "crypto",
-      "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
-      "reason": "利空词: 禁令",
-      "score": -2,
-      "source": "Decrypt",
-      "tag": "利空",
-      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-      "title_zh": "日本银行探索将稳定币和代币化金融引入传统银行业",
-      "ts": 1795885262
     }
   ],
   "meta": {
@@ -490,6 +490,6 @@
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T12:28:37+01:00",
-  "updated_unix": 1795951717
+  "updated": "2026-11-29T13:22:17+01:00",
+  "updated_unix": 1795954937
 }
