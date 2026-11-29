@@ -2,6 +2,69 @@
   "errors": [],
   "items": [
     {
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "desc": "SharpLink CEO called institutions building on crypto networks \"very bullish for Ethereum and other blockchains.\"",
+      "first_seen": 1795951714,
+      "key": "sharplinkceoexpectsethereumbitcoinrallyafteranthropicipopointsto40ethjumpthatfol",
+      "kind": "macro",
+      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/sharp-link-ceo-expects-ethereum-bitcoin-rally-after-anthropic-ipo-points-to-40-eth-jump-that-followed-space-x-listing/cNR5dmAR9nk?.tsrc=rss",
+      "reason": "利多词: 反弹/上涨、跳涨、看涨",
+      "score": 5,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing",
+      "title_zh": "SharpLink 首席执行官预计 Anthropic IPO 后以太坊和比特币将上涨，并指出 SpaceX 上市后 ETH 将上涨 40%",
+      "ts": 1795950656
+    },
+    {
+      "coins": [],
+      "desc": "The AI boom has an unexpected downside, according to new Fed research. But it's not all bad news for AI.",
+      "first_seen": 1795951714,
+      "key": "thefederalreservejustexposedamajorproblemwiththeaiboomisthistheknockoutpunchwall",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/11/29/the-federal-reserve-just-exposed-a-major-problem-with-the-ai-boom-is-this-the-knock-out-punch-wall-street-feared/?.tsrc=rss",
+      "reason": "利空词: 恐慌",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "The Federal Reserve Just Exposed a Major Problem with the AI Boom. Is This the Knock-Out Punch Wall Street Feared?",
+      "title_zh": "美联储刚刚暴露了人工智能繁荣的一个主要问题。这是华尔街所担心的致命一击吗？",
+      "ts": 1795948982
+    },
+    {
+      "coins": [],
+      "desc": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
+      "first_seen": 1795951714,
+      "key": "potsmoneyibsexploitdrains571minusdtonbnbchain",
+      "kind": "crypto",
+      "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "reason": "利空词: 下跌、漏洞攻击",
+      "score": -3,
+      "source": "Cointelegraph",
+      "tag": "利空",
+      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+      "title_zh": "Pots Money IBS 漏洞导致 BNB 链上的 USDT 流失 571 万美元",
+      "ts": 1795948680
+    },
+    {
+      "coins": [],
+      "desc": "The stock market has been incredibly volatile this month. This bit of wisdom from Buffett could help prepare you for what comes next.",
+      "first_seen": 1795951714,
+      "key": "warrenbuffettsunwaveringconclusionis4wordslongitshisanswertostockmarketscares",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/11/29/warren-buffetts-unwavering-conclusion-is-4-words-l/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Warren Buffett's \"Unwavering Conclusion\" Is 4 Words Long. It's His Answer to Stock Market Scares.",
+      "title_zh": "沃伦·巴菲特的“坚定不移的结论”有四个字长。这是他对股市恐慌的回应。",
+      "ts": 1795948680
+    },
+    {
       "coins": [],
       "desc": "The S&P 500 recently reached a valuation not seen since the dot-com era, but Wall Street remains optimistic about 2027.",
       "first_seen": 1795948280,
@@ -284,23 +347,6 @@
     },
     {
       "coins": [
-        "BTC"
-      ],
-      "desc": "Binance is returning 7,500 Bitcoin (BTC) from its user-protection fund to its treasury and routing $500 million in USDC into the reserve, the exchange said in a November 28, 2026 update. The fund is the Secure Asset Fund for Users (SAFU), B",
-      "first_seen": 1795915175,
-      "key": "binanceshifts500musdcintosafureturns7500btctotreasury",
-      "kind": "macro",
-      "link": "https://www.coinspeaker.com/binance-safu-7500-btc-treasury-500m-usdc/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Binance shifts $500M USDC into SAFU, returns 7,500 BTC to treasury",
-      "title_zh": "币安将 5 亿美元 USDC 转入 SAFU，将 7,500 BTC 返还至国库",
-      "ts": 1795908078
-    },
-    {
-      "coins": [
         "ETH"
       ],
       "desc": "Bezrodnykh invested in Tether around 2017 and was previously an executive and minority shareholder at Russian cybersecurity firm Kaspersky Lab.",
@@ -347,36 +393,6 @@
       "ts": 1795898027
     },
     {
-      "coins": [],
-      "desc": "A woman who left $25,000 in an old employer's 401(k) in 1996 and lost track of it would have $405,578 at 67 if it sat in an S&P 500 index fund. Here is the letter that points her back to it, the federal search anyone can run, and the tax co",
-      "first_seen": 1795910957,
-      "key": "a67yearoldfiledforsocialsecurityandgotaletterabouta401ksheforgotin1996her25000ha",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/2026/11/28/a-67-year-old-filed-for-social-security-and-got-a-letter-about-a-401k-she-forgot-in-1996-her-25000-had-grown-to-more-than-400000-because-nobody-touched-it/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "A 67-Year-Old Filed for Social Security and Got a Letter About a 401(k) She Forgot in 1996. Her $25,000 Had Grown to More Than $400,000 Because Nobody Touched It",
-      "title_zh": "一名 67 岁的女士申请社会保障，并收到一封关于 401(k) 的信，她在 1996 年忘记了。她的 25,000 美元已经增加到超过 400,000 美元，因为没有人动过它",
-      "ts": 1795897020
-    },
-    {
-      "coins": [],
-      "desc": "JPMorgan Chase & Co. stock has lagged behind the S&P 500 over the past year, while analysts are cautiously bullish about its prospects.",
-      "first_seen": 1795919097,
-      "key": "isjpmorganchasecompanystockunderperformingthesp500",
-      "kind": "macro",
-      "link": "https://www.barchart.com/story/news/9045410/is-jp-morgan-chase-company-stock-underperforming-the-s-p-500?.tsrc=rss",
-      "reason": "利多词: 看涨",
-      "score": 1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Is JP Morgan Chase & Company Stock Underperforming the S&P 500?",
-      "title_zh": "摩根大通公司股票的表现是否落后于标准普尔 500 指数？",
-      "ts": 1795893611
-    },
-    {
       "coins": [
         "BTC"
       ],
@@ -395,21 +411,6 @@
     },
     {
       "coins": [],
-      "desc": "Millions of retirement savers benefited from Nvidia’s rebound, but the next big test is still ahead.",
-      "first_seen": 1795894000,
-      "key": "nvidias950billioncomebackhidesa2028retirementtest",
-      "kind": "macro",
-      "link": "https://www.thestreet.com/investing/nvidias-950-billion-comeback-hides-a-2028-retirement-test?.tsrc=rss",
-      "reason": "利多词: 反弹",
-      "score": 1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Nvidia's $950 billion comeback hides a 2028 retirement test",
-      "title_zh": "英伟达 9500 亿美元卷土重来隐藏 2028 年退役测试",
-      "ts": 1795890780
-    },
-    {
-      "coins": [],
       "desc": "",
       "first_seen": 1795894000,
       "key": "trumpbackedworldlibertycryptotokenplunges50amidbinancescrutiny",
@@ -422,21 +423,6 @@
       "title": "Trump-backed World Liberty crypto token plunges 50% amid Binance scrutiny",
       "title_zh": "特朗普支持的 World Liberty 加密货币在币安审查中暴跌 50%",
       "ts": 1795890335
-    },
-    {
-      "coins": [],
-      "desc": "Instead of Walmart or Costco, the reemergence of Target likely offers higher return potential.",
-      "first_seen": 1795890136,
-      "key": "walmartandcostcoarebeatingthesp500andnasdaqthisyearheresthebetterbuyfor2027",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/11/28/walmart-and-costco-are-beating-the-sp-500-and-nasdaq-this-year-heres-the-better-buy-for-2027/?.tsrc=rss",
-      "reason": "利多词: 买入",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
-      "title_zh": "沃尔玛和 Costco 今年击败了标准普尔 500 指数和纳斯达克指数。这是 2027 年最值得购买的产品。",
-      "ts": 1795889102
     },
     {
       "coins": [],
@@ -469,6 +455,21 @@
       "title": "Bitcoin pares losses near $59,500 after volatile week as ETF outflows persist",
       "title_zh": "由于 ETF 资金持续流出，比特币在经历了一周的波动后收窄了近 59,500 美元的跌幅",
       "ts": 1795888342
+    },
+    {
+      "coins": [],
+      "desc": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
+      "first_seen": 1795951714,
+      "key": "bankofjapanexploresbringingstablecoinsandtokenizedfinanceintotraditionalbanking",
+      "kind": "crypto",
+      "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+      "reason": "利空词: 禁令",
+      "score": -2,
+      "source": "Decrypt",
+      "tag": "利空",
+      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+      "title_zh": "日本银行探索将稳定币和代币化金融引入传统银行业",
+      "ts": 1795885262
     }
   ],
   "meta": {
@@ -485,10 +486,10 @@
       "Investing.com 股市": "ok 2",
       "MarketWatch": "ok 2",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 19",
+      "Yahoo Finance": "ok 17",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T11:31:21+01:00",
-  "updated_unix": 1795948281
+  "updated": "2026-11-29T12:28:37+01:00",
+  "updated_unix": 1795951717
 }
