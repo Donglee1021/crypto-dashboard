@@ -1,8 +1,36 @@
 {
-  "errors": [
-    "MarketWatch: 失败: HTTPError: HTTP Error 400: Bad Request"
-  ],
+  "errors": [],
   "items": [
+    {
+      "coins": [],
+      "desc": "Consider a hypothetical saver who plans to retire in early 2028 with $1.2 million in a Traditional 401(k), 80% of it in stocks. Her reasoning is simple. Strategists expect corporate profits to rise another 25% by the end of 2027, according ",
+      "first_seen": 1795919097,
+      "key": "sheplanstoretireinearly2028witha12million401k80instocksifwallstreetsrecordprofit",
+      "kind": "macro",
+      "link": "https://247wallst.com/personal-finance/2026/11/28/she-plans-to-retire-in-early-2028-with-a-1-2-million-401k-80-in-stocks-if-wall-streets-record-profit-bet-snaps-back-and-stocks-fall-10-she-loses-96000-just-as-withdrawals-begin/?.tsrc=rss",
+      "reason": "利多词: 上升；利空词: 下跌、失守",
+      "score": -3,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "She Plans to Retire in Early 2028 With a $1.2 Million 401(k), 80% in Stocks. If Wall Street’s Record-Profit Bet Snaps Back and Stocks Fall 10%, She Loses $96,000 Just as Withdrawals Begin",
+      "title_zh": "她计划于 2028 年初退休，持有 120 万美元的 401(k) 资金，其中 80% 为股票。如果华尔街创纪录利润的赌注回升并且股市下跌 10%，那么她在提款开始时就会损失 96,000 美元",
+      "ts": 1795918739
+    },
+    {
+      "coins": [],
+      "desc": "The stock market surged after a tough stretch.",
+      "first_seen": 1795919097,
+      "key": "hugemarketreboundshowswhyitpaystostayinvested",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/11/28/huge-market-rebound-shows-why-it-pays-to-stay-invested/?.tsrc=rss",
+      "reason": "利多词: 大涨、反弹",
+      "score": 3,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Huge Market Rebound Shows Why It Pays to Stay Invested",
+      "title_zh": "市场大幅反弹表明为什么保持投资是值得的",
+      "ts": 1795915322
+    },
     {
       "coins": [],
       "desc": "One of Wall Street's most important valuation metrics is flashing a rare warning that investors can't afford to ignore.",
@@ -15,7 +43,7 @@
       "source": "Yahoo Finance",
       "tag": "利空",
       "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks",
-      "title_zh": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks",
+      "title_zh": "股市 156 年来仅第六次发出警告，历史清楚地表明股市接下来会发生什么",
       "ts": 1795910037
     },
     {
@@ -32,7 +60,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "Binance shifts $500M USDC into SAFU, returns 7,500 BTC to treasury",
-      "title_zh": "Binance shifts $500M USDC into SAFU, returns 7,500 BTC to treasury",
+      "title_zh": "币安将 5 亿美元 USDC 转入 SAFU，将 7,500 BTC 返还至国库",
       "ts": 1795908078
     },
     {
@@ -111,6 +139,21 @@
       "title": "A 67-Year-Old Filed for Social Security and Got a Letter About a 401(k) She Forgot in 1996. Her $25,000 Had Grown to More Than $400,000 Because Nobody Touched It",
       "title_zh": "一名 67 岁的女士申请社会保障，并收到一封关于 401(k) 的信，她在 1996 年忘记了。她的 25,000 美元已经增加到超过 400,000 美元，因为没有人动过它",
       "ts": 1795897020
+    },
+    {
+      "coins": [],
+      "desc": "JPMorgan Chase & Co. stock has lagged behind the S&P 500 over the past year, while analysts are cautiously bullish about its prospects.",
+      "first_seen": 1795919097,
+      "key": "isjpmorganchasecompanystockunderperformingthesp500",
+      "kind": "macro",
+      "link": "https://www.barchart.com/story/news/9045410/is-jp-morgan-chase-company-stock-underperforming-the-s-p-500?.tsrc=rss",
+      "reason": "利多词: 看涨",
+      "score": 1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Is JP Morgan Chase & Company Stock Underperforming the S&P 500?",
+      "title_zh": "摩根大通公司股票的表现是否落后于标准普尔 500 指数？",
+      "ts": 1795893611
     },
     {
       "coins": [
@@ -331,6 +374,21 @@
       "ts": 1795881714
     },
     {
+      "coins": [],
+      "desc": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
+      "first_seen": 1795919097,
+      "key": "wearelivinginperiloustimesifnvidiaceojensenhuangdictatesyour401kbalance",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+      "title_zh": "如果 Nvidia 首席执行官黄仁勋决定你的 401(k) 余额，我们就生活在危险的时代",
+      "ts": 1795881600
+    },
+    {
       "coins": [
         "BTC"
       ],
@@ -410,66 +468,6 @@
       "title": "Strategy Just Dropped 42% in a Month. Saylor’s “Gentle, Continuous Auction” Comes at a Price",
       "title_zh": "策略在一个月内下降了 42%。塞勒的“温和、持续的拍卖”是有代价的",
       "ts": 1795876321
-    },
-    {
-      "coins": [],
-      "desc": "The stock market’s No. 1 catalyst and its $1.5 trillion risk-measuring powder keg appear ready to pop.",
-      "first_seen": 1795878922,
-      "key": "wemaybewitnessingwallstreets2biggestbubblesburstingsimultaneously",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/11/28/we-may-be-witnessing-wall-street-2-biggest-bubbles-bursting-simultaneously/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "We May Be Witnessing Wall Street's 2 Biggest Bubbles Bursting Simultaneously",
-      "title_zh": "我们可能正在见证华尔街两个最大的泡沫同时破裂",
-      "ts": 1795875962
-    },
-    {
-      "coins": [],
-      "desc": "In a wild, powerful market week, Tesla stock leads new buys. Nvidia's Jensen Huang is heading to Capitol Hill.",
-      "first_seen": 1795875614,
-      "key": "dowjonesfutureswhattodoafterbigmarketmovenvidiasjensenhuangheadstocapitolhill",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-what-to-do.html?.tsrc=rss",
-      "reason": "利多词: 买入",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill",
-      "title_zh": "道琼斯期货：大市场波动后该怎么办； Nvidia 的黄仁勋前往国会山",
-      "ts": 1795875180
-    },
-    {
-      "coins": [],
-      "desc": "A Russian neurotechnology company is taking commercial orders for brain-implanted pigeons that it says can follow remote commands and fly for more than 10 hours.",
-      "first_seen": 1795875614,
-      "key": "russiaisturningpigeonsintocyborgdronesandyoucannowhirethem",
-      "kind": "crypto",
-      "link": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Decrypt",
-      "tag": "中性",
-      "title": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
-      "title_zh": "俄罗斯正在将鸽子变成机器人无人机——你现在可以雇用它们",
-      "ts": 1795874462
-    },
-    {
-      "coins": [],
-      "desc": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
-      "first_seen": 1795875614,
-      "key": "aidatacenterboomstrainsconstructionlaboracrosstheus",
-      "kind": "macro",
-      "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "CNBC 头条",
-      "tag": "中性",
-      "title": "AI data center boom strains construction labor across the U.S.",
-      "title_zh": "人工智能数据中心的繁荣给美国各地的建筑劳动力带来压力",
-      "ts": 1795874401
     }
   ],
   "meta": {
@@ -484,12 +482,12 @@
       "Decrypt": "ok 36",
       "Investing.com 加密": "ok 10",
       "Investing.com 股市": "ok 1",
-      "MarketWatch": "失败: HTTPError: HTTP Error 400: Bad Request",
+      "MarketWatch": "ok 2",
       "The Block": "ok 20",
       "Yahoo Finance": "ok 17",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T02:19:36+01:00",
-  "updated_unix": 1795915176
+  "updated": "2026-11-29T03:25:01+01:00",
+  "updated_unix": 1795919101
 }
