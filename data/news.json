@@ -1,6 +1,38 @@
 {
-  "errors": [],
+  "errors": [
+    "MarketWatch: 失败: HTTPError: HTTP Error 400: Bad Request"
+  ],
   "items": [
+    {
+      "coins": [],
+      "desc": "",
+      "first_seen": 1795926225,
+      "key": "southkoreanstocksfaceuncertain2027asaidrivenrallyunravels",
+      "kind": "macro",
+      "link": "https://www.investing.com/news/stock-market-news/south-korean-stocks-face-uncertain-2027-as-aidriven-rally-unravels-5054483",
+      "reason": "利多词: 反弹/上涨",
+      "score": 2,
+      "source": "Investing.com 股市",
+      "tag": "利多",
+      "title": "South Korean stocks face uncertain 2027 as AI-driven rally unravels",
+      "title_zh": "随着人工智能驱动的涨势瓦解，韩国股市 2027 年面临不确定性",
+      "ts": 1795924101
+    },
+    {
+      "coins": [],
+      "desc": "Major risks still cloud the road ahead.",
+      "first_seen": 1795926225,
+      "key": "bankofamericaresets2027sp500targetaftermarketpullback",
+      "kind": "macro",
+      "link": "https://www.thestreet.com/investing/stocks/bank-of-america-resets-2027-sp-500-target-after-market-pullback?.tsrc=rss",
+      "reason": "利空词: 禁令",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Bank of America resets 2027 S&P 500 target after market pullback",
+      "title_zh": "市场回调后美国银行重置 2027 年标准普尔 500 指数目标",
+      "ts": 1795923180
+    },
     {
       "coins": [
         "ETH"
@@ -15,7 +47,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.",
-      "title_zh": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.",
+      "title_zh": "标准普尔 500 指数近期跌至 2022 年熊市以来的最低水平。以下是历史关于您现在是否应该购买股票的说法。",
       "ts": 1795919162
     },
     {
@@ -391,21 +423,6 @@
       "ts": 1795881714
     },
     {
-      "coins": [],
-      "desc": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
-      "first_seen": 1795919097,
-      "key": "wearelivinginperiloustimesifnvidiaceojensenhuangdictatesyour401kbalance",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-      "title_zh": "如果 Nvidia 首席执行官黄仁勋决定你的 401(k) 余额，我们就生活在危险的时代",
-      "ts": 1795881600
-    },
-    {
       "coins": [
         "BTC"
       ],
@@ -453,21 +470,6 @@
       "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
       "title_zh": "CZ 表示 Netflix 的《利他主义者》“基本上是诽谤”，他正在与律师交谈",
       "ts": 1795879008
-    },
-    {
-      "coins": [],
-      "desc": "",
-      "first_seen": 1795881888,
-      "key": "binancereceivespreliminaryapprovalforasiahubinbhutan",
-      "kind": "crypto",
-      "link": "https://www.investing.com/news/cryptocurrency-news/binance-receives-preliminary-approval-for-asia-hub-in-bhutan-5054340",
-      "reason": "利多词: 获批",
-      "score": 2,
-      "source": "Investing.com 加密",
-      "tag": "利多",
-      "title": "Binance receives preliminary approval for Asia hub in Bhutan",
-      "title_zh": "币安在不丹设立亚洲中心获得初步批准",
-      "ts": 1795878885
     }
   ],
   "meta": {
@@ -481,13 +483,13 @@
       "Cointelegraph": "ok 30",
       "Decrypt": "ok 36",
       "Investing.com 加密": "ok 10",
-      "Investing.com 股市": "ok 1",
-      "MarketWatch": "ok 2",
+      "Investing.com 股市": "ok 2",
+      "MarketWatch": "失败: HTTPError: HTTP Error 400: Bad Request",
       "The Block": "ok 20",
       "Yahoo Finance": "ok 18",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T04:19:12+01:00",
-  "updated_unix": 1795922352
+  "updated": "2026-11-29T05:23:46+01:00",
+  "updated_unix": 1795926226
 }
