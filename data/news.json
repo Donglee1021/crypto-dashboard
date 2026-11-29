@@ -1,20 +1,52 @@
 {
-  "errors": [],
+  "errors": [
+    "MarketWatch: 失败: HTTPError: HTTP Error 400: Bad Request"
+  ],
   "items": [
     {
       "coins": [],
-      "desc": "Doing nothing and maintaining an even temperament is often the work of gods.",
-      "first_seen": 1795965178,
-      "key": "ihatethatjensenhuangisbackatnvidiabutilovewhatitsdoneformy401kamiahypocrite",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+      "desc": "Alibaba’s Qwen family powers everything from pocket-sized chatbots to trillion-parameter AI agents. Here’s how it overtook Meta’s Llama, how its models work, and which ones you should use right now.",
+      "first_seen": 1795968136,
+      "key": "whatisqwenaguidetoalibabasaimodelfamily",
+      "kind": "crypto",
+      "link": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
       "reason": "未命中方向关键词",
       "score": 0,
-      "source": "MarketWatch",
+      "source": "Decrypt",
       "tag": "中性",
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-      "title_zh": "我讨厌黄仁勋回到 Nvidia，但我喜欢它为我的 401(k) 所做的一切。我是伪君子吗？",
-      "ts": 1795964400
+      "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
+      "title_zh": "什么是Qwen？阿里巴巴AI模型家族指南",
+      "ts": 1795968062
+    },
+    {
+      "coins": [],
+      "desc": "Stocks will look to build on Friday's momentum as they enter the final month of 2026.",
+      "first_seen": 1795968136,
+      "key": "4bigthingswerewatchinginthestockmarketintheweekahead",
+      "kind": "macro",
+      "link": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "CNBC 头条",
+      "tag": "中性",
+      "title": "4 big things we're watching in the stock market in the week ahead",
+      "title_zh": "未来一周我们在股市中关注的四件大事",
+      "ts": 1795967359
+    },
+    {
+      "coins": [],
+      "desc": "The S&P 500 P/E ratio is starting to look attractive.",
+      "first_seen": 1795968136,
+      "key": "stockpricesandearningsestimatesaremovinginoppositedirectionshereswhatthatmeansfo",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/11/29/stock-prices-earnings-estimates-moving-opposite-directions-what-means-investors/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Stock Prices and Earnings Estimates Are Moving in Opposite Directions. Here’s What That Means for Investors.",
+      "title_zh": "股价和盈利预期正朝着相反的方向发展。这对投资者意味着什么。",
+      "ts": 1795965302
     },
     {
       "coins": [],
@@ -45,21 +77,6 @@
       "title": "Goldman Sachs flags 25 stocks in the crosshairs of hedge funds",
       "title_zh": "高盛将 25 只股票标记为对冲基金的焦点",
       "ts": 1795960980
-    },
-    {
-      "coins": [],
-      "desc": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
-      "first_seen": 1795965178,
-      "key": "astockmarketbottomcouldbeformingbutthefedremainsawildcard",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-      "reason": "利多词: 反弹",
-      "score": 1,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
-      "title_zh": "股市底部可能正在形成——但美联储仍然是一个未知数",
-      "ts": 1795960800
     },
     {
       "coins": [],
@@ -197,21 +214,6 @@
       "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
       "title_zh": "币安创始人 CZ 抨击 Netflix FTX 节目《利他主义者》“极其虚假”",
       "ts": 1795956237
-    },
-    {
-      "coins": [],
-      "desc": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
-      "first_seen": 1795965178,
-      "key": "salesforceearningswillgiveastatuscheckonhowsoftwarestocksarecopingwithaiturmoil",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-      "title_zh": "Salesforce 的财报将对软件股如何应对人工智能动荡进行状态检查",
-      "ts": 1795955160
     },
     {
       "coins": [],
@@ -413,21 +415,20 @@
     },
     {
       "coins": [
-        "BTC",
-        "ETH"
+        "BTC"
       ],
-      "desc": "Investing.com -- Bitcoin traded around $59,000 on Sunday as mounting unrealized losses raised questions over whether the cryptocurrency was approaching a market bottom, with prediction markets signaling further downside risks.",
+      "desc": "",
       "first_seen": 1795938377,
       "key": "bitcoinpricehoversnear59kasinvestorlossesfuelbottomdebate",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-hovers-near-59k-064529884.html?.tsrc=rss",
+      "kind": "crypto",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
       "reason": "利空词: 亏损",
       "score": -2,
-      "source": "Yahoo Finance",
+      "source": "Investing.com 加密",
       "tag": "利空",
       "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
       "title_zh": "投资者损失引发底部争论，比特币价格徘徊在 5.9 万美元附近",
-      "ts": 1795934729
+      "ts": 1795932929
     },
     {
       "coins": [
@@ -468,7 +469,7 @@
     "count": 30,
     "kept_previous": false,
     "sources": {
-      "CNBC 头条": "ok 10",
+      "CNBC 头条": "ok 11",
       "CNBC 经济": "ok 24",
       "CNBC 金融": "ok 14",
       "CoinDesk": "ok 25",
@@ -476,12 +477,12 @@
       "Decrypt": "ok 36",
       "Investing.com 加密": "ok 10",
       "Investing.com 股市": "ok 2",
-      "MarketWatch": "ok 3",
+      "MarketWatch": "失败: HTTPError: HTTP Error 400: Bad Request",
       "The Block": "ok 20",
       "Yahoo Finance": "ok 17",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T16:12:59+01:00",
-  "updated_unix": 1795965179
+  "updated": "2026-11-29T17:02:17+01:00",
+  "updated_unix": 1795968137
 }
