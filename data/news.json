@@ -1,6 +1,40 @@
 {
-  "errors": [],
+  "errors": [
+    "MarketWatch: 失败: HTTPError: HTTP Error 400: Bad Request"
+  ],
   "items": [
+    {
+      "coins": [],
+      "desc": "One of Wall Street's most important valuation metrics is flashing a rare warning that investors can't afford to ignore.",
+      "first_seen": 1795915175,
+      "key": "thestockmarketjustflashedawarningforonlythe6thtimein156yearsandhistoryisclearabo",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/11/28/the-stock-market-just-flashed-a-warning-for-only-the-6th-time-in-156-years-and-history-is-clear-about-what-comes-next-for-stocks/?.tsrc=rss",
+      "reason": "利空词: 警告",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks",
+      "title_zh": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks",
+      "ts": 1795910037
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Binance is returning 7,500 Bitcoin (BTC) from its user-protection fund to its treasury and routing $500 million in USDC into the reserve, the exchange said in a November 28, 2026 update. The fund is the Secure Asset Fund for Users (SAFU), B",
+      "first_seen": 1795915175,
+      "key": "binanceshifts500musdcintosafureturns7500btctotreasury",
+      "kind": "macro",
+      "link": "https://www.coinspeaker.com/binance-safu-7500-btc-treasury-500m-usdc/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Binance shifts $500M USDC into SAFU, returns 7,500 BTC to treasury",
+      "title_zh": "Binance shifts $500M USDC into SAFU, returns 7,500 BTC to treasury",
+      "ts": 1795908078
+    },
     {
       "coins": [
         "ETH"
@@ -297,21 +331,6 @@
       "ts": 1795881714
     },
     {
-      "coins": [],
-      "desc": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
-      "first_seen": 1795884780,
-      "key": "wearelivinginperiloustimesifnvidiaceojensenhuangdictatesyour401kbalance",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-      "title_zh": "如果 Nvidia 首席执行官黄仁勋决定你的 401(k) 余额，我们就生活在危险的时代",
-      "ts": 1795881600
-    },
-    {
       "coins": [
         "BTC"
       ],
@@ -451,21 +470,6 @@
       "title": "AI data center boom strains construction labor across the U.S.",
       "title_zh": "人工智能数据中心的繁荣给美国各地的建筑劳动力带来压力",
       "ts": 1795874401
-    },
-    {
-      "coins": [],
-      "desc": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
-      "first_seen": 1795875614,
-      "key": "bybits14billionhackpostmortemisreadyyouwontgettoseeit",
-      "kind": "crypto",
-      "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-      "reason": "利空词: 被黑",
-      "score": -2,
-      "source": "CoinDesk",
-      "tag": "利空",
-      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-      "title_zh": "Bybit 价值 14 亿美元的黑客事后调查已准备就绪。你不会看到它。",
-      "ts": 1795874400
     }
   ],
   "meta": {
@@ -480,12 +484,12 @@
       "Decrypt": "ok 36",
       "Investing.com 加密": "ok 10",
       "Investing.com 股市": "ok 1",
-      "MarketWatch": "ok 2",
+      "MarketWatch": "失败: HTTPError: HTTP Error 400: Bad Request",
       "The Block": "ok 20",
       "Yahoo Finance": "ok 17",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T01:09:18+01:00",
-  "updated_unix": 1795910958
+  "updated": "2026-11-29T02:19:36+01:00",
+  "updated_unix": 1795915176
 }
