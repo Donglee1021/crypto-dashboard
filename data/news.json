@@ -3,6 +3,58 @@
   "items": [
     {
       "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "desc": "Investing.com -- Bitcoin traded around $59,000 on Sunday as mounting unrealized losses raised questions over whether the cryptocurrency was approaching a market bottom, with prediction markets signaling further downside risks.",
+      "first_seen": 1795938377,
+      "key": "bitcoinpricehoversnear59kasinvestorlossesfuelbottomdebate",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-hovers-near-59k-064529884.html?.tsrc=rss",
+      "reason": "利空词: 亏损",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
+      "title_zh": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
+      "ts": 1795934729
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "The analyst expects Bitcoin to trade sideways for one to three months.",
+      "first_seen": 1795938377,
+      "key": "michalvandepoppesaysbitcoinscrashwasaonceayearbuyingopportunitypredicts72krallyb",
+      "kind": "macro",
+      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/poppe-bitcoin-crash-buying-opportunity-72000-december/cNRPycFR9nh?.tsrc=rss",
+      "reason": "利多词: 反弹/上涨、买入；利空词: 崩跌",
+      "score": 2,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Michaël van de Poppe Says Bitcoin's Crash Was a ‘Once-A-Year’ Buying Opportunity, Predicts $72K Rally Before 'Boring' December",
+      "title_zh": "Michaël van de Poppe Says Bitcoin's Crash Was a ‘Once-A-Year’ Buying Opportunity, Predicts $72K Rally Before 'Boring' December",
+      "ts": 1795933800
+    },
+    {
+      "coins": [
+        "ETH"
+      ],
+      "desc": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.",
+      "first_seen": 1795938377,
+      "key": "kbeautysglobalboomdrawsinvestorsbutcanthegrowthlast",
+      "kind": "macro",
+      "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "CNBC 头条",
+      "tag": "中性",
+      "title": "K-beauty’s global boom draws investors — but can the growth last?",
+      "title_zh": "K-beauty’s global boom draws investors — but can the growth last?",
+      "ts": 1795932002
+    },
+    {
+      "coins": [
         "BTC"
       ],
       "desc": "According to Visser, Bitcoin is 30% fueled by liquidity and 70% by innovation, both of which are at their weakest levels of the year.",
@@ -406,36 +458,6 @@
       "ts": 1795885262
     },
     {
-      "coins": [],
-      "desc": "Another rough-and-tumble week put investors in a position to possibly take action as the stock market heads into December.",
-      "first_seen": 1795887398,
-      "key": "stockmarketweekaheadfollowthroughsandfootholds",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/m/667a8105-be54-3882-aabe-50b629d07131/stock-market-week-ahead%3A.html?.tsrc=rss",
-      "reason": "利空词: 大跌",
-      "score": -1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Stock Market Week Ahead: Follow Throughs And Footholds",
-      "title_zh": "未来一周股市：后续行动和立足点",
-      "ts": 1795885192
-    },
-    {
-      "coins": [],
-      "desc": "The market's current losing streak has investors really wishing for some holiday cheer to close out the year.",
-      "first_seen": 1795887398,
-      "key": "doesthesp500reallydeserveitsdecemberreputation",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/11/28/does-the-s-and-p-500-really-deserve-its-december-reputation/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Does the S&P 500 Really Deserve Its December Reputation?",
-      "title_zh": "标准普尔 500 指数真的名副其实吗？",
-      "ts": 1795884422
-    },
-    {
       "coins": [
         "ETH"
       ],
@@ -451,28 +473,13 @@
       "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
       "title_zh": "Bitdeer 股价下跌 87%，Tether 增持 1000 万美元",
       "ts": 1795881714
-    },
-    {
-      "coins": [],
-      "desc": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
-      "first_seen": 1795930143,
-      "key": "wearelivinginperiloustimesifnvidiaceojensenhuangdictatesyour401kbalance",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-      "title_zh": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-      "ts": 1795881600
     }
   ],
   "meta": {
     "count": 30,
     "kept_previous": false,
     "sources": {
-      "CNBC 头条": "ok 9",
+      "CNBC 头条": "ok 10",
       "CNBC 经济": "ok 24",
       "CNBC 金融": "ok 14",
       "CoinDesk": "ok 25",
@@ -486,6 +493,6 @@
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T07:23:39+01:00",
-  "updated_unix": 1795933419
+  "updated": "2026-11-29T08:46:21+01:00",
+  "updated_unix": 1795938381
 }
