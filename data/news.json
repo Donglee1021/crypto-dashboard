@@ -3,6 +3,55 @@
   "items": [
     {
       "coins": [],
+      "desc": "In a wild, powerful market week, Tesla stock leads new buys. Nvidia's Jensen Huang is heading to Capitol Hill.",
+      "first_seen": 1795983573,
+      "key": "dowjonesfuturesdoesmarketrallyhavelegsnvidiaceojensenhuangheadstocongress",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-does.html?.tsrc=rss",
+      "reason": "利多词: 反弹/上涨、买入",
+      "score": 4,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Dow Jones Futures: Does Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
+      "title_zh": "道琼斯期货：市场反弹有持续性吗？英伟达首席执行官黄仁勋前往国会。",
+      "ts": 1795994623
+    },
+    {
+      "coins": [
+        "ETH"
+      ],
+      "desc": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
+      "first_seen": 1795995438,
+      "key": "anthropiclatticebreakthroughreportbutmanyrumorswronghodlersdigest",
+      "kind": "crypto",
+      "link": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "reason": "利多词: 上调评级",
+      "score": 1,
+      "source": "Cointelegraph",
+      "tag": "中性",
+      "title": "Anthropic lattice ‘breakthrough’ report, but many rumors ‘wrong’: Hodler’s Digest",
+      "title_zh": "人择晶格“突破”报告，但许多谣言“错误”：霍德勒文摘",
+      "ts": 1795993847
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Bitcoin and Cardano both bled through a brutal year, but their recovery paths could not look more different. One has a halving and ETF money in its corner, while the other faces a supply problem and a vanishing sponsor.",
+      "first_seen": 1795995438,
+      "key": "wherewillbitcoinandcardanobein3years",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/11/29/where-will-bitcoin-and-cardano-be-in-3-years/?.tsrc=rss",
+      "reason": "利多词: 回升",
+      "score": 1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Where Will Bitcoin and Cardano Be in 3 Years?",
+      "title_zh": "三年后比特币和卡尔达诺会走向何方？",
+      "ts": 1795993775
+    },
+    {
+      "coins": [],
       "desc": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
       "first_seen": 1795992732,
       "key": "russiascryptopivotshowssanctionsworkasevasionnetworksevolvelatviafiusays",
@@ -172,21 +221,6 @@
     },
     {
       "coins": [],
-      "desc": "In a wild, powerful market week, Tesla stock leads new buys. Nvidia's Jensen Huang is heading to Capitol Hill.",
-      "first_seen": 1795983573,
-      "key": "dowjonesfuturesdoesmarketrallyhavelegsnvidiaceojensenhuangheadstocongress",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-does.html?.tsrc=rss",
-      "reason": "利多词: 反弹/上涨、买入",
-      "score": 4,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Dow Jones Futures: Does Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
-      "title_zh": "道琼斯期货：市场反弹有持续性吗？英伟达首席执行官黄仁勋前往国会。",
-      "ts": 1795984096
-    },
-    {
-      "coins": [],
       "desc": "Anthropic engineer Steve Weis, who drew attention to the group, said the group was not formed by the frontier AI lab.",
       "first_seen": 1795983573,
       "key": "leadingcryptographyresearcherslaunchgroupfordisclosingcryptographicbreaks",
@@ -292,36 +326,6 @@
       "title": "Market Sell-Off: 3 Bargain Stocks I'd Buy Before 2027",
       "title_zh": "市场抛售：2027 年之前我会购买的 3 只廉价股票",
       "ts": 1795974422
-    },
-    {
-      "coins": [],
-      "desc": "Even if we’re on the cusp of a new bear market in the S&P 500, long-term investors should hold on and sit tight.",
-      "first_seen": 1795976574,
-      "key": "ifthesp500sinksby20imnotsellinganythinghereswhy",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/11/29/if-the-sp-500-sinks-by-20-im-not-selling-anything-heres-why/?.tsrc=rss",
-      "reason": "利空词: 下沉",
-      "score": -2,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "If the S&P 500 Sinks by 20%, I'm Not Selling Anything. Here's Why.",
-      "title_zh": "如果标准普尔 500 指数下跌 20%，我不会出售任何东西。这就是为什么。",
-      "ts": 1795973702
-    },
-    {
-      "coins": [],
-      "desc": "Two pharma funds crushed the S&P 500 this year, yet only one kept pace over the long haul. The split comes down to how each fund treats Eli Lilly and a crowd of smaller drug developers.",
-      "first_seen": 1795976574,
-      "key": "2pharmaceuticaletfsroseupto2462overthepastyearandonehasgained758overfive",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/etf/2026/11/29/2-pharmaceutical-etfs-rose-up-to-24-62-over-the-past-year-and-one-has-gained-75-8-over-five/?.tsrc=rss",
-      "reason": "利多词: 上涨",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "2 Pharmaceutical ETFs Rose Up to 24.62% Over the Past Year, and One Has Gained 75.8% Over Five",
-      "title_zh": "2只医药ETF过去一年涨幅高达24.62%，其中一只5年涨幅达75.8%",
-      "ts": 1795973006
     },
     {
       "coins": [
@@ -477,10 +481,10 @@
       "Investing.com 股市": "ok 3",
       "MarketWatch": "ok 3",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 12",
+      "Yahoo Finance": "ok 11",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T23:52:16+01:00",
-  "updated_unix": 1795992736
+  "updated": "2026-11-30T00:37:19+01:00",
+  "updated_unix": 1795995439
 }
