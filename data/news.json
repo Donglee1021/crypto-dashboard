@@ -2,6 +2,23 @@
   "errors": [],
   "items": [
     {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "According to Visser, Bitcoin is 30% fueled by liquidity and 70% by innovation, both of which are at their weakest levels of the year.",
+      "first_seen": 1795933416,
+      "key": "jordivissersees3yearsofdeflationaheadasaisuperintelligencereshapesmarketscallsit",
+      "kind": "macro",
+      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/jordi-visser-sees-3-years-of-deflation-ahead-as-ai-superintelligence-reshapes-markets-calls-it-a-bitcoin-opportunity/cNRPDxsR9ng?.tsrc=rss",
+      "reason": "利空词: 疲弱",
+      "score": -1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Jordi Visser Sees 3 Years Of Deflation Ahead As AI Superintelligence Reshapes Markets, Calls It A Bitcoin ‘Opportunity’",
+      "title_zh": "Jordi Visser Sees 3 Years Of Deflation Ahead As AI Superintelligence Reshapes Markets, Calls It A Bitcoin ‘Opportunity’",
+      "ts": 1795931220
+    },
+    {
       "coins": [],
       "desc": "Buffett wrote it a few months after the 1987 crash, and it shows index fund investors what a falling price is good for.",
       "first_seen": 1795930143,
@@ -449,23 +466,6 @@
       "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
       "title_zh": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
       "ts": 1795881600
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Chamath Palihapitiya says AI's alien mathematics could send Bitcoin to zero. We asked Claude to test the claim, and it found one real weak spot while clearing another part of the network. The bigger danger may come from somewhere else entir",
-      "first_seen": 1795881888,
-      "key": "claudeairespondstochamathpalihapitiyasclaimthataicouldbreakbitcoin",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/11/28/claude-ai-responds-to-chamath-palihapitiyas-claim-that-ai-could-break-bitcoin/?.tsrc=rss",
-      "reason": "利空词: 疲弱",
-      "score": -1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Claude AI Responds to Chamath Palihapitiya’s Claim That AI Could Break Bitcoin",
-      "title_zh": "Claude AI 回应 Chamath Palihapitiya 的人工智能可以打破比特币的说法",
-      "ts": 1795880863
     }
   ],
   "meta": {
@@ -486,6 +486,6 @@
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T06:29:05+01:00",
-  "updated_unix": 1795930145
+  "updated": "2026-11-29T07:23:39+01:00",
+  "updated_unix": 1795933419
 }
