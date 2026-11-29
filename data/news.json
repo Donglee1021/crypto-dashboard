@@ -64,6 +64,21 @@
       "ts": 1795898027
     },
     {
+      "coins": [],
+      "desc": "A woman who left $25,000 in an old employer's 401(k) in 1996 and lost track of it would have $405,578 at 67 if it sat in an S&P 500 index fund. Here is the letter that points her back to it, the federal search anyone can run, and the tax co",
+      "first_seen": 1795910957,
+      "key": "a67yearoldfiledforsocialsecurityandgotaletterabouta401ksheforgotin1996her25000ha",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/2026/11/28/a-67-year-old-filed-for-social-security-and-got-a-letter-about-a-401k-she-forgot-in-1996-her-25000-had-grown-to-more-than-400000-because-nobody-touched-it/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "A 67-Year-Old Filed for Social Security and Got a Letter About a 401(k) She Forgot in 1996. Her $25,000 Had Grown to More Than $400,000 Because Nobody Touched It",
+      "title_zh": "一名 67 岁的女士申请社会保障，并收到一封关于 401(k) 的信，她在 1996 年忘记了。她的 25,000 美元已经增加到超过 400,000 美元，因为没有人动过它",
+      "ts": 1795897020
+    },
+    {
       "coins": [
         "BTC"
       ],
@@ -451,23 +466,6 @@
       "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
       "title_zh": "Bybit 价值 14 亿美元的黑客事后调查已准备就绪。你不会看到它。",
       "ts": 1795874400
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "first_seen": 1795818817,
-      "key": "hereswhathappenedincryptotoday",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Cointelegraph",
-      "tag": "中性",
-      "title": "Here’s what happened in crypto today",
-      "title_zh": "这是今天加密货币领域发生的事情",
-      "ts": 1795874100
     }
   ],
   "meta": {
@@ -488,6 +486,6 @@
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T00:20:30+01:00",
-  "updated_unix": 1795908030
+  "updated": "2026-11-29T01:09:18+01:00",
+  "updated_unix": 1795910958
 }
