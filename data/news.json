@@ -1,8 +1,21 @@
 {
-  "errors": [
-    "MarketWatch: 失败: HTTPError: HTTP Error 400: Bad Request"
-  ],
+  "errors": [],
   "items": [
+    {
+      "coins": [],
+      "desc": "Doing nothing and maintaining an even temperament is often the work of gods.",
+      "first_seen": 1795965178,
+      "key": "ihatethatjensenhuangisbackatnvidiabutilovewhatitsdoneformy401kamiahypocrite",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+      "title_zh": "我讨厌黄仁勋回到 Nvidia，但我喜欢它为我的 401(k) 所做的一切。我是伪君子吗？",
+      "ts": 1795964400
+    },
     {
       "coins": [],
       "desc": "In a wild, powerful market week, Tesla stock leads new buys. Nvidia's Jensen Huang is heading to Capitol Hill.",
@@ -32,6 +45,21 @@
       "title": "Goldman Sachs flags 25 stocks in the crosshairs of hedge funds",
       "title_zh": "高盛将 25 只股票标记为对冲基金的焦点",
       "ts": 1795960980
+    },
+    {
+      "coins": [],
+      "desc": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
+      "first_seen": 1795965178,
+      "key": "astockmarketbottomcouldbeformingbutthefedremainsawildcard",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+      "reason": "利多词: 反弹",
+      "score": 1,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+      "title_zh": "股市底部可能正在形成——但美联储仍然是一个未知数",
+      "ts": 1795960800
     },
     {
       "coins": [],
@@ -169,6 +197,21 @@
       "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
       "title_zh": "币安创始人 CZ 抨击 Netflix FTX 节目《利他主义者》“极其虚假”",
       "ts": 1795956237
+    },
+    {
+      "coins": [],
+      "desc": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
+      "first_seen": 1795965178,
+      "key": "salesforceearningswillgiveastatuscheckonhowsoftwarestocksarecopingwithaiturmoil",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+      "title_zh": "Salesforce 的财报将对软件股如何应对人工智能动荡进行状态检查",
+      "ts": 1795955160
     },
     {
       "coins": [],
@@ -419,53 +462,6 @@
       "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
       "title_zh": "俄罗斯风险投资家被曝是 Tether 数十亿美元的股东：FT",
       "ts": 1795903755
-    },
-    {
-      "coins": [],
-      "desc": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
-      "first_seen": 1795902696,
-      "key": "trumpbackedworldlibertyfinancialblamesbinanceaftercryptotokenfallsmorethan50",
-      "kind": "macro",
-      "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-      "reason": "利空词: 下跌",
-      "score": -4,
-      "source": "CNBC 头条",
-      "tag": "利空",
-      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-      "title_zh": "加密代币跌幅超过 50% 后，特朗普支持的 World Liberty Financial 将责任归咎于币安",
-      "ts": 1795901153
-    },
-    {
-      "coins": [],
-      "desc": "Hours after World Liberty defended the loan, massive sales on Binance pushed WLFI to record lows, and its USD1 stablecoin briefly depegged.",
-      "first_seen": 1795900048,
-      "key": "wlfiplungestorecordlowastrumpbackedprojectpropsuploanonprotocolcofoundedbyitscto",
-      "kind": "crypto",
-      "link": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
-      "reason": "利空词: 暴跌",
-      "score": -2,
-      "source": "The Block",
-      "tag": "利空",
-      "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
-      "title_zh": "由于特朗普支持的项目支持其首席技术官共同创立的协议贷款，WLFI 跌至历史新低",
-      "ts": 1795898027
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
-      "first_seen": 1795962358,
-      "key": "latviascentralbankpushesbackonbitcoinreserveplanstakescautiouslineontokenization",
-      "kind": "crypto",
-      "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-      "reason": "利空词: 禁令",
-      "score": -2,
-      "source": "CoinDesk",
-      "tag": "利空",
-      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-      "title_zh": "拉脱维亚央行推迟比特币储备计划，对代币化持谨慎态度",
-      "ts": 1795892771
     }
   ],
   "meta": {
@@ -480,12 +476,12 @@
       "Decrypt": "ok 36",
       "Investing.com 加密": "ok 10",
       "Investing.com 股市": "ok 2",
-      "MarketWatch": "失败: HTTPError: HTTP Error 400: Bad Request",
+      "MarketWatch": "ok 3",
       "The Block": "ok 20",
       "Yahoo Finance": "ok 17",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T15:26:00+01:00",
-  "updated_unix": 1795962360
+  "updated": "2026-11-29T16:12:59+01:00",
+  "updated_unix": 1795965179
 }
