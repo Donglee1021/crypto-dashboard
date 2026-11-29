@@ -1,8 +1,21 @@
 {
-  "errors": [
-    "MarketWatch: 失败: HTTPError: HTTP Error 400: Bad Request"
-  ],
+  "errors": [],
   "items": [
+    {
+      "coins": [],
+      "desc": "Corrections feel alarming in the moment. The long-run record of the S&P 500 and of the funds that track it tells a calmer story.",
+      "first_seen": 1795971155,
+      "key": "thesp500justhaditsfirstcorrectionsince2025historysaysdontpanic",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/11/29/the-s-and-p-500-just-had-its-first-correction-since-2025-history-says-don-t-panic/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "The S&P 500 Just Had Its First Correction Since 2025. History Says Don't Panic.",
+      "title_zh": "标准普尔 500 指数刚刚出现自 2025 年以来的首次修正。历史告诉我们不要惊慌。",
+      "ts": 1795968541
+    },
     {
       "coins": [],
       "desc": "Alibaba’s Qwen family powers everything from pocket-sized chatbots to trillion-parameter AI agents. Here’s how it overtook Meta’s Llama, how its models work, and which ones you should use right now.",
@@ -17,6 +30,21 @@
       "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
       "title_zh": "什么是Qwen？阿里巴巴AI模型家族指南",
       "ts": 1795968062
+    },
+    {
+      "coins": [],
+      "desc": "RBC Capital Markets expects the S&P 500 to reach 8,050 over the next 12 months, representing a potential gain of 16. 5% from Friday’s closing level, supported by corporate earnings, economic resilience and bearish investor sentiment.",
+      "first_seen": 1795971155,
+      "key": "rbccapitalmarketstargetssp500at8050overthenext12months",
+      "kind": "macro",
+      "link": "https://investorshub.advfn.com/market-news/article/40820/rbc-capital-markets-targets-sp-500-at-8050-over-the-next-12-months?.tsrc=rss",
+      "reason": "利多词: 上涨；利空词: 看跌（多空相抵）",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "RBC Capital Markets Targets S&P 500 at 8,050 Over the Next 12 Months",
+      "title_zh": "加拿大皇家银行资本市场 (RBC Capital Markets) 未来 12 个月将标普 500 指数目标定于 8,050 点",
+      "ts": 1795967520
     },
     {
       "coins": [],
@@ -50,6 +78,21 @@
     },
     {
       "coins": [],
+      "desc": "Doing nothing and maintaining an even temperament is often the work of gods.",
+      "first_seen": 1795971155,
+      "key": "ihatethatjensenhuangisbackatnvidiabutilovewhatitsdoneformy401kamiahypocrite",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+      "title_zh": "我讨厌 Jensen Huang 回到 Nvidia，但我喜欢它为我的 401(k) 所做的一切。我是伪君子吗？",
+      "ts": 1795964400
+    },
+    {
+      "coins": [],
       "desc": "In a wild, powerful market week, Tesla stock leads new buys. Nvidia's Jensen Huang is heading to Capitol Hill.",
       "first_seen": 1795962358,
       "key": "dowjonesfuturesdueafterbigmarketrallynvidiaceojensenhuangheadstocongress",
@@ -80,6 +123,21 @@
     },
     {
       "coins": [],
+      "desc": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
+      "first_seen": 1795971155,
+      "key": "astockmarketbottomcouldbeformingbutthefedremainsawildcard",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+      "reason": "利多词: 反弹",
+      "score": 1,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+      "title_zh": "股市底部可能正在形成——但美联储仍然是一个未知因素",
+      "ts": 1795960800
+    },
+    {
+      "coins": [],
       "desc": "Wall Street has seen this movie before, and the ending was brutal for anyone who needed their money. Barron's Jack Hough says the AI boom follows a familiar script, and retirees hold far more of the risk than they did in 2000.",
       "first_seen": 1795962358,
       "key": "barronsjackhoughsaystheaiboomhasaplaybookthedotcombubble",
@@ -92,6 +150,24 @@
       "title": "Barron’s Jack Hough Says the AI Boom Has a Playbook: the Dot-Com Bubble",
       "title_zh": "《巴伦周刊》的杰克·霍夫表示，人工智能的繁荣有一个剧本：互联网泡沫",
       "ts": 1795960077
+    },
+    {
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "desc": "Israel Discount Bank opened Bitcoin (BTC) and Ethereum (ETH) trading inside its retail banking app on Thursday, charging 2% of the transaction value on every buy and every sell. The launch makes Discount the first Israeli bank to sell crypt",
+      "first_seen": 1795971155,
+      "key": "israeldiscountbankbeatsleumitobankbitcointradingcharging2atrade",
+      "kind": "macro",
+      "link": "https://www.coinspeaker.com/israel-discount-bank-bitcoin-trading-2-percent-fees/?.tsrc=rss",
+      "reason": "利多词: 超预期、买入；利空词: 禁令（多空相抵）",
+      "score": 1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Israel Discount Bank beats Leumi to bank Bitcoin trading, charging 2% a trade",
+      "title_zh": "以色列贴现银行击败 Leumi 开展比特币交易银行业务，每笔交易收取 2% 的费用",
+      "ts": 1795959678
     },
     {
       "coins": [],
@@ -214,6 +290,21 @@
       "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
       "title_zh": "币安创始人 CZ 抨击 Netflix FTX 节目《利他主义者》“极其虚假”",
       "ts": 1795956237
+    },
+    {
+      "coins": [],
+      "desc": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
+      "first_seen": 1795971155,
+      "key": "salesforceearningswillgiveastatuscheckonhowsoftwarestocksarecopingwithaiturmoil",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+      "title_zh": "Salesforce 的财报将对软件股如何应对人工智能动荡进行状态检查",
+      "ts": 1795955160
     },
     {
       "coins": [],
@@ -340,21 +431,6 @@
     },
     {
       "coins": [],
-      "desc": "The major benchmarks have slipped into correction territory.",
-      "first_seen": 1795948280,
-      "key": "stockmarketcorrectionhistorysaysinvestorswhomakethis1decisionwillwin",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/11/29/stock-market-correction-history-says-investors-who-make-this-1-decision-will-win/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Stock Market Correction: History Says Investors Who Make This 1 Decision Will Win.",
-      "title_zh": "股市调整：历史表明，做出这一决定的投资者将会获胜。",
-      "ts": 1795944122
-    },
-    {
-      "coins": [],
       "desc": "",
       "first_seen": 1795944832,
       "key": "whatsthegdpimpactoftheukeuresetdeal",
@@ -370,36 +446,6 @@
     },
     {
       "coins": [],
-      "desc": "During an interview with CNBC, Woods said he believes the recent gains look more like an oversold bounce than the start of a sustained recovery.",
-      "first_seen": 1795941507,
-      "key": "stockmarketrallymaynotlastwarnswallstreetstrategistseessp500retesting7000idontth",
-      "kind": "macro",
-      "link": "https://stocktwits.com/news-articles/markets/equity/stock-market-rally-may-not-last-jay-woods-sp500-retest-7000/cNR5GCAR9n0?.tsrc=rss",
-      "reason": "利多词: 反弹/上涨、上涨、回升；利空词: 警告",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Stock Market Rally May Not Last, Warns Wall Street Strategist, Sees S&P 500 Retesting 7,000 — ‘I Don’t Think We’re Out Of The Woods’",
-      "title_zh": "华尔街策略师警告称，股市反弹可能不会持续，标普 500 指数将重新测试 7,000 点——“我认为我们还没有走出困境”",
-      "ts": 1795940334
-    },
-    {
-      "coins": [],
-      "desc": "Hayes said that it was just a question of how much market pain investors would have to experience before the Federal Reserve starts printing money again.",
-      "first_seen": 1795941507,
-      "key": "arthurhayesseestrumpsnvidiamoveasbailoutsignalsaysitcouldunlockaridiculouslyamaz",
-      "kind": "macro",
-      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/arthur-hayes-trump-nvidia-bailout-signal-ridiculously-amazing-crypto-bull-market/cNR5GACR9ni?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Arthur Hayes Sees Trump's Nvidia Move As Bailout Signal, Says It Could Unlock A 'Ridiculously Amazing' Crypto Bull Market",
-      "title_zh": "亚瑟·海耶斯 (Arthur Hayes) 将特朗普的 Nvidia 举措视为救助信号，称这可能会开启“令人难以置信的”加密货币牛市",
-      "ts": 1795939800
-    },
-    {
-      "coins": [],
       "desc": "Demand has ​increased with the growth of AI companies, spurring massive investment in data centers.",
       "first_seen": 1795941507,
       "key": "musksaysgoogleisinterestedinrentingmorecomputingcapacityfromspacex",
@@ -412,57 +458,6 @@
       "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
       "title_zh": "马斯克表示，谷歌有兴趣从 SpaceX 租用更多计算能力",
       "ts": 1795938900
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "",
-      "first_seen": 1795938377,
-      "key": "bitcoinpricehoversnear59kasinvestorlossesfuelbottomdebate",
-      "kind": "crypto",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
-      "reason": "利空词: 亏损",
-      "score": -2,
-      "source": "Investing.com 加密",
-      "tag": "利空",
-      "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
-      "title_zh": "投资者损失引发底部争论，比特币价格徘徊在 5.9 万美元附近",
-      "ts": 1795932929
-    },
-    {
-      "coins": [
-        "ETH"
-      ],
-      "desc": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.",
-      "first_seen": 1795938377,
-      "key": "kbeautysglobalboomdrawsinvestorsbutcanthegrowthlast",
-      "kind": "macro",
-      "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "CNBC 头条",
-      "tag": "中性",
-      "title": "K-beauty’s global boom draws investors — but can the growth last?",
-      "title_zh": "韩国美容的全球繁荣吸引了投资者——但这种增长能持续吗？",
-      "ts": 1795932002
-    },
-    {
-      "coins": [
-        "ETH"
-      ],
-      "desc": "Bezrodnykh invested in Tether around 2017 and was previously an executive and minority shareholder at Russian cybersecurity firm Kaspersky Lab.",
-      "first_seen": 1795905299,
-      "key": "russianventurecapitalistrevealedasmultibilliondollarstakeholderintetherft",
-      "kind": "crypto",
-      "link": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "The Block",
-      "tag": "中性",
-      "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
-      "title_zh": "俄罗斯风险投资家被曝是 Tether 数十亿美元的股东：FT",
-      "ts": 1795903755
     }
   ],
   "meta": {
@@ -477,12 +472,12 @@
       "Decrypt": "ok 36",
       "Investing.com 加密": "ok 10",
       "Investing.com 股市": "ok 2",
-      "MarketWatch": "失败: HTTPError: HTTP Error 400: Bad Request",
+      "MarketWatch": "ok 3",
       "The Block": "ok 20",
       "Yahoo Finance": "ok 17",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T17:02:17+01:00",
-  "updated_unix": 1795968137
+  "updated": "2026-11-29T17:52:37+01:00",
+  "updated_unix": 1795971157
 }
