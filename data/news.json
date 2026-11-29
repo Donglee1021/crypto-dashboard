@@ -2,6 +2,23 @@
   "errors": [],
   "items": [
     {
+      "coins": [
+        "ETH"
+      ],
+      "desc": "The S&P 500 had its worst sell-off in 18 months during the week ending Nov. 20.",
+      "first_seen": 1795922352,
+      "key": "thesp500indexrecentlyfelltoitslowestlevelsincethe2022bearmarkethereswhathistorys",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/11/28/the-s-and-p-500-index-recently-fell-to-its-lowest-level-since-the-2022-bear-market-here-s-what-history-says-about-whether-you-should-buy-stocks-right-now/?.tsrc=rss",
+      "reason": "利多词: 买入；利空词: 抛售、新低（多空相抵）",
+      "score": -1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.",
+      "title_zh": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.",
+      "ts": 1795919162
+    },
+    {
       "coins": [],
       "desc": "Consider a hypothetical saver who plans to retire in early 2028 with $1.2 million in a Traditional 401(k), 80% of it in stocks. Her reasoning is simple. Strategists expect corporate profits to rise another 25% by the end of 2027, according ",
       "first_seen": 1795919097,
@@ -451,23 +468,6 @@
       "title": "Binance receives preliminary approval for Asia hub in Bhutan",
       "title_zh": "币安在不丹设立亚洲中心获得初步批准",
       "ts": 1795878885
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Key TakeawaysStrategy stock dropped 42% in the past month as bitcoin slid from above $80,000 to around $60,000, and Coinbase, Circle and MARA fell with it. Strategy’s stock now trades below the break-even its share sales need, so it’s spend",
-      "first_seen": 1795878922,
-      "key": "strategyjustdropped42inamonthsaylorsgentlecontinuousauctioncomesataprice",
-      "kind": "macro",
-      "link": "https://www.tikr.com/blog/strategy-just-dropped-42-in-a-month-saylors-gentle-continuous-auction-comes-at-a-price?ref=yahoofinance&tlnk=yf-261128-w5hq2gm8&.tsrc=rss",
-      "reason": "利空词: 下跌",
-      "score": -2,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Strategy Just Dropped 42% in a Month. Saylor’s “Gentle, Continuous Auction” Comes at a Price",
-      "title_zh": "策略在一个月内下降了 42%。塞勒的“温和、持续的拍卖”是有代价的",
-      "ts": 1795876321
     }
   ],
   "meta": {
@@ -484,10 +484,10 @@
       "Investing.com 股市": "ok 1",
       "MarketWatch": "ok 2",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 17",
+      "Yahoo Finance": "ok 18",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T03:25:01+01:00",
-  "updated_unix": 1795919101
+  "updated": "2026-11-29T04:19:12+01:00",
+  "updated_unix": 1795922352
 }
