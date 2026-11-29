@@ -1,6 +1,40 @@
 {
-  "errors": [],
+  "errors": [
+    "MarketWatch: 失败: HTTPError: HTTP Error 400: Bad Request"
+  ],
   "items": [
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
+      "first_seen": 1795973811,
+      "key": "bitcoinetfsshattermonthlyoutflowrecordwith55billionexitinnovember",
+      "kind": "crypto",
+      "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+      "reason": "利空词: 资金流出",
+      "score": -2,
+      "source": "Decrypt",
+      "tag": "利空",
+      "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+      "title_zh": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+      "ts": 1795971662
+    },
+    {
+      "coins": [],
+      "desc": "Selling or spending crypto can create a taxable gain or loss, while moving it between your own wallets generally doesn’t.",
+      "first_seen": 1795973811,
+      "key": "arecryptotransactionstaxablehereswhattoknow",
+      "kind": "macro",
+      "link": "https://moneylion.com/trending/money/crypto-transactions-taxable?.tsrc=rss",
+      "reason": "利多词: 上涨",
+      "score": 1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Are Crypto Transactions Taxable? Here's What To Know",
+      "title_zh": "Are Crypto Transactions Taxable? Here's What To Know",
+      "ts": 1795971640
+    },
     {
       "coins": [],
       "desc": "Corrections feel alarming in the moment. The long-run record of the S&P 500 and of the funds that track it tells a calmer story.",
@@ -78,21 +112,6 @@
     },
     {
       "coins": [],
-      "desc": "Doing nothing and maintaining an even temperament is often the work of gods.",
-      "first_seen": 1795971155,
-      "key": "ihatethatjensenhuangisbackatnvidiabutilovewhatitsdoneformy401kamiahypocrite",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-      "title_zh": "我讨厌 Jensen Huang 回到 Nvidia，但我喜欢它为我的 401(k) 所做的一切。我是伪君子吗？",
-      "ts": 1795964400
-    },
-    {
-      "coins": [],
       "desc": "In a wild, powerful market week, Tesla stock leads new buys. Nvidia's Jensen Huang is heading to Capitol Hill.",
       "first_seen": 1795962358,
       "key": "dowjonesfuturesdueafterbigmarketrallynvidiaceojensenhuangheadstocongress",
@@ -120,21 +139,6 @@
       "title": "Goldman Sachs flags 25 stocks in the crosshairs of hedge funds",
       "title_zh": "高盛将 25 只股票标记为对冲基金的焦点",
       "ts": 1795960980
-    },
-    {
-      "coins": [],
-      "desc": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
-      "first_seen": 1795971155,
-      "key": "astockmarketbottomcouldbeformingbutthefedremainsawildcard",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-      "reason": "利多词: 反弹",
-      "score": 1,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
-      "title_zh": "股市底部可能正在形成——但美联储仍然是一个未知因素",
-      "ts": 1795960800
     },
     {
       "coins": [],
@@ -293,21 +297,6 @@
     },
     {
       "coins": [],
-      "desc": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
-      "first_seen": 1795971155,
-      "key": "salesforceearningswillgiveastatuscheckonhowsoftwarestocksarecopingwithaiturmoil",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-      "title_zh": "Salesforce 的财报将对软件股如何应对人工智能动荡进行状态检查",
-      "ts": 1795955160
-    },
-    {
-      "coins": [],
       "desc": "If history repeats, a significant shift will soon be underway on Wall Street.",
       "first_seen": 1795954936,
       "key": "thestockmarketisdoingsomethingforonlythe3rdtimein156yearsandhistorymakesitclearw",
@@ -401,36 +390,6 @@
     },
     {
       "coins": [],
-      "desc": "The S&P 500 recently reached a valuation not seen since the dot-com era, but Wall Street remains optimistic about 2027.",
-      "first_seen": 1795948280,
-      "key": "thestockmarketisdoingsomethingforonlythe2ndtimein145yearsandhistorysaysitsclearw",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/11/29/stock-market-2nd-time-145-years-what-happens-next/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "The Stock Market Is Doing Something for Only the 2nd Time in 145 Years, and History Says It's Clear What Happens Next",
-      "title_zh": "股市 145 年来第二次发生大事，历史告诉我们接下来会发生什么",
-      "ts": 1795946881
-    },
-    {
-      "coins": [],
-      "desc": "Elevated inflation remains a very real and increasingly tricky problem for Wall Street, the Federal Reserve, and consumers.",
-      "first_seen": 1795948280,
-      "key": "presidentdonaldtrumprecentlyproclaimedthatinflationissolvedbuteconomistsandsever",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/11/29/donald-trump-recently-proclaimed-inflation-is-solved-economists-several-economic-data-points-strongly-disagree/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "President Donald Trump Recently Proclaimed That \"Inflation Is Solved\" -- but Economists and Several Economic Data Points Strongly Disagree",
-      "title_zh": "唐纳德·特朗普总统最近宣称“通货膨胀已得到解决”——但经济学家和一些经济数据点强烈反对",
-      "ts": 1795944362
-    },
-    {
-      "coins": [],
       "desc": "",
       "first_seen": 1795944832,
       "key": "whatsthegdpimpactoftheukeuresetdeal",
@@ -458,6 +417,57 @@
       "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
       "title_zh": "马斯克表示，谷歌有兴趣从 SpaceX 租用更多计算能力",
       "ts": 1795938900
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "",
+      "first_seen": 1795973811,
+      "key": "bitcoinpricehoversnear59kasinvestorlossesfuelbottomdebate",
+      "kind": "crypto",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
+      "reason": "利空词: 亏损",
+      "score": -2,
+      "source": "Investing.com 加密",
+      "tag": "利空",
+      "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
+      "title_zh": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
+      "ts": 1795932929
+    },
+    {
+      "coins": [
+        "ETH"
+      ],
+      "desc": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.",
+      "first_seen": 1795973811,
+      "key": "kbeautysglobalboomdrawsinvestorsbutcanthegrowthlast",
+      "kind": "macro",
+      "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "CNBC 头条",
+      "tag": "中性",
+      "title": "K-beauty’s global boom draws investors — but can the growth last?",
+      "title_zh": "K-beauty’s global boom draws investors — but can the growth last?",
+      "ts": 1795932002
+    },
+    {
+      "coins": [
+        "ETH"
+      ],
+      "desc": "Bezrodnykh invested in Tether around 2017 and was previously an executive and minority shareholder at Russian cybersecurity firm Kaspersky Lab.",
+      "first_seen": 1795973811,
+      "key": "russianventurecapitalistrevealedasmultibilliondollarstakeholderintetherft",
+      "kind": "crypto",
+      "link": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "The Block",
+      "tag": "中性",
+      "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+      "title_zh": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+      "ts": 1795903755
     }
   ],
   "meta": {
@@ -472,12 +482,12 @@
       "Decrypt": "ok 36",
       "Investing.com 加密": "ok 10",
       "Investing.com 股市": "ok 2",
-      "MarketWatch": "ok 3",
+      "MarketWatch": "失败: HTTPError: HTTP Error 400: Bad Request",
       "The Block": "ok 20",
       "Yahoo Finance": "ok 17",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T17:52:37+01:00",
-  "updated_unix": 1795971157
+  "updated": "2026-11-29T18:36:55+01:00",
+  "updated_unix": 1795973815
 }
