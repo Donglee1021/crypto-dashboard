@@ -1,6 +1,53 @@
 {
-  "errors": [],
+  "errors": [
+    "MarketWatch: 失败: HTTPError: HTTP Error 400: Bad Request"
+  ],
   "items": [
+    {
+      "coins": [],
+      "desc": "In a wild, powerful market week, Tesla stock leads new buys. Nvidia's Jensen Huang is heading to Capitol Hill.",
+      "first_seen": 1795962358,
+      "key": "dowjonesfuturesdueafterbigmarketrallynvidiaceojensenhuangheadstocongress",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-due-after.html?.tsrc=rss",
+      "reason": "利多词: 反弹/上涨、买入",
+      "score": 4,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Dow Jones Futures Due After Big Market Rally; Nvidia CEO Jensen Huang Heads To Congress",
+      "title_zh": "道琼斯期货在市场大涨后到期；英伟达首席执行官黄仁勋前往国会",
+      "ts": 1795961094
+    },
+    {
+      "coins": [],
+      "desc": "Wall Street’s biggest bearish bets land on familiar names.",
+      "first_seen": 1795962358,
+      "key": "goldmansachsflags25stocksinthecrosshairsofhedgefunds",
+      "kind": "macro",
+      "link": "https://www.thestreet.com/investing/goldman-sachs-most-shorted-sp500-stocks?.tsrc=rss",
+      "reason": "利空词: 看跌",
+      "score": -1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Goldman Sachs flags 25 stocks in the crosshairs of hedge funds",
+      "title_zh": "高盛将 25 只股票标记为对冲基金的焦点",
+      "ts": 1795960980
+    },
+    {
+      "coins": [],
+      "desc": "Wall Street has seen this movie before, and the ending was brutal for anyone who needed their money. Barron's Jack Hough says the AI boom follows a familiar script, and retirees hold far more of the risk than they did in 2000.",
+      "first_seen": 1795962358,
+      "key": "barronsjackhoughsaystheaiboomhasaplaybookthedotcombubble",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/2026/11/29/barrons-jack-hough-says-the-ai-boom-has-a-playbook-the-dot-com-bubble/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Barron’s Jack Hough Says the AI Boom Has a Playbook: the Dot-Com Bubble",
+      "title_zh": "《巴伦周刊》的杰克·霍夫表示，人工智能的繁荣有一个剧本：互联网泡沫",
+      "ts": 1795960077
+    },
     {
       "coins": [],
       "desc": "These three companies approach AI in different ways.",
@@ -122,21 +169,6 @@
       "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
       "title_zh": "币安创始人 CZ 抨击 Netflix FTX 节目《利他主义者》“极其虚假”",
       "ts": 1795956237
-    },
-    {
-      "coins": [],
-      "desc": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
-      "first_seen": 1795959223,
-      "key": "salesforceearningswillgiveastatuscheckonhowsoftwarestocksarecopingwithaiturmoil",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-      "title_zh": "Salesforce 的财报将对软件股如何应对人工智能动荡进行状态检查",
-      "ts": 1795955160
     },
     {
       "coins": [],
@@ -356,23 +388,6 @@
     },
     {
       "coins": [
-        "BTC"
-      ],
-      "desc": "The analyst expects Bitcoin to trade sideways for one to three months.",
-      "first_seen": 1795938377,
-      "key": "michalvandepoppesaysbitcoinscrashwasaonceayearbuyingopportunitypredicts72krallyb",
-      "kind": "macro",
-      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/poppe-bitcoin-crash-buying-opportunity-72000-december/cNRPycFR9nh?.tsrc=rss",
-      "reason": "利多词: 反弹/上涨、买入；利空词: 崩跌",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Michaël van de Poppe Says Bitcoin's Crash Was a ‘Once-A-Year’ Buying Opportunity, Predicts $72K Rally Before 'Boring' December",
-      "title_zh": "Michaël van de Poppe 表示比特币崩盘是“一年一次”的买入机会，并预测在“无聊”的 12 月之前将上涨 7.2 万美元",
-      "ts": 1795933800
-    },
-    {
-      "coins": [
         "ETH"
       ],
       "desc": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.",
@@ -387,38 +402,6 @@
       "title": "K-beauty’s global boom draws investors — but can the growth last?",
       "title_zh": "韩国美容的全球繁荣吸引了投资者——但这种增长能持续吗？",
       "ts": 1795932002
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "According to Visser, Bitcoin is 30% fueled by liquidity and 70% by innovation, both of which are at their weakest levels of the year.",
-      "first_seen": 1795933416,
-      "key": "jordivissersees3yearsofdeflationaheadasaisuperintelligencereshapesmarketscallsit",
-      "kind": "macro",
-      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/jordi-visser-sees-3-years-of-deflation-ahead-as-ai-superintelligence-reshapes-markets-calls-it-a-bitcoin-opportunity/cNRPDxsR9ng?.tsrc=rss",
-      "reason": "利空词: 疲弱",
-      "score": -1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Jordi Visser Sees 3 Years Of Deflation Ahead As AI Superintelligence Reshapes Markets, Calls It A Bitcoin ‘Opportunity’",
-      "title_zh": "Jordi Visser 预计人工智能超级智能重塑市场，未来三年通货紧缩，称其为比特币“机遇”",
-      "ts": 1795931220
-    },
-    {
-      "coins": [],
-      "desc": "Buffett wrote it a few months after the 1987 crash, and it shows index fund investors what a falling price is good for.",
-      "first_seen": 1795930143,
-      "key": "warrenbuffettsaidmrmarketistheretoserveyounottoguideyouitsthebestruleiknowforast",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/11/28/warren-buffett-said-mr-market-is-there-to-serve-you-not-to-guide-you-it-s-the-best-rule-i-know-for-a-stock-market-correction/?.tsrc=rss",
-      "reason": "利空词: 崩跌、下跌",
-      "score": -2,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Warren Buffett Said \"Mr. Market Is There to Serve You, Not to Guide You.\" It's the Best Rule I Know for a Stock Market Correction.",
-      "title_zh": "沃伦·巴菲特说：“市场先生是为你服务，而不是指导你。”这是我所知道的股市调整的最佳规则。",
-      "ts": 1795927381
     },
     {
       "coins": [
@@ -466,6 +449,23 @@
       "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
       "title_zh": "由于特朗普支持的项目支持其首席技术官共同创立的协议贷款，WLFI 跌至历史新低",
       "ts": 1795898027
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+      "first_seen": 1795962358,
+      "key": "latviascentralbankpushesbackonbitcoinreserveplanstakescautiouslineontokenization",
+      "kind": "crypto",
+      "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "reason": "利空词: 禁令",
+      "score": -2,
+      "source": "CoinDesk",
+      "tag": "利空",
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "title_zh": "拉脱维亚央行推迟比特币储备计划，对代币化持谨慎态度",
+      "ts": 1795892771
     }
   ],
   "meta": {
@@ -480,12 +480,12 @@
       "Decrypt": "ok 36",
       "Investing.com 加密": "ok 10",
       "Investing.com 股市": "ok 2",
-      "MarketWatch": "ok 2",
+      "MarketWatch": "失败: HTTPError: HTTP Error 400: Bad Request",
       "The Block": "ok 20",
       "Yahoo Finance": "ok 17",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T14:33:50+01:00",
-  "updated_unix": 1795959230
+  "updated": "2026-11-29T15:26:00+01:00",
+  "updated_unix": 1795962360
 }
