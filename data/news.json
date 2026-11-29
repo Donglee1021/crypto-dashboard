@@ -3,6 +3,81 @@
   "items": [
     {
       "coins": [],
+      "desc": "Investing.com - Hedge funds expanded their technology allocations in the third quarter, yet remain deeply underweight the sector relative to the S&P 500 as top managers split sharply over artificial intelligence and megacap tech names, acco",
+      "first_seen": 1795980426,
+      "key": "whichstrategiesperformedbestandworstinq32026",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/strategies-performed-best-worst-q3-191141931.html?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Which strategies performed best and worst in Q3 2026?",
+      "title_zh": "哪些策略在 2026 年第三季度表现最好和最差？",
+      "ts": 1795979501
+    },
+    {
+      "coins": [],
+      "desc": "In a wild, powerful market week, Tesla stock leads new buys. Nvidia's Jensen Huang is heading to Capitol Hill.",
+      "first_seen": 1795980426,
+      "key": "dowjonesfuturesdoesnewmarketrallyhavelegsnvidiaceojensenhuangheadstocongress",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-does-new.html?.tsrc=rss",
+      "reason": "利多词: 反弹/上涨、买入",
+      "score": 4,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Dow Jones Futures: Does New Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
+      "title_zh": "道琼斯期货：新的市场反弹有持续性吗？英伟达首席执行官黄仁勋前往国会。",
+      "ts": 1795979001
+    },
+    {
+      "coins": [],
+      "desc": "Doing nothing and maintaining an even temperament is often the work of gods.",
+      "first_seen": 1795976574,
+      "key": "ihatethatjensenhuangisbackatnvidiabutilovewhatitsdoneformy401kamiahypocrite",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+      "title_zh": "我讨厌 Jensen Huang 回到 Nvidia，但我喜欢它为我的 401(k) 所做的一切。我是伪君子吗？",
+      "ts": 1795978800
+    },
+    {
+      "coins": [],
+      "desc": "Following annualized 10-year returns from the S&P 500 and Nasdaq-100 can imply that your Roth IRA can triple or quadruple in eight years, but there's a catch.",
+      "first_seen": 1795980426,
+      "key": "whata500000rothiracouldbeworthbythetimeyouretirein2035",
+      "kind": "macro",
+      "link": "https://www.fool.com/retirement/2026/11/29/what-500k-roth-ira-worth-by-time-you-retire-2035/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "What a $500,000 Roth IRA Could Be Worth by the Time You Retire in 2035",
+      "title_zh": "2035 年退休时，50 万美元的 Roth IRA 值多少钱",
+      "ts": 1795977302
+    },
+    {
+      "coins": [],
+      "desc": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
+      "first_seen": 1795980426,
+      "key": "topcryptographersformreviewgroupasrumorsswirloveraibreakthroughsinencryption",
+      "kind": "crypto",
+      "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "CoinDesk",
+      "tag": "中性",
+      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "title_zh": "随着人工智能在加密领域取得突破的谣言四起，顶级密码学家组成审查小组",
+      "ts": 1795976825
+    },
+    {
+      "coins": [],
       "desc": "While tech stocks slump, three consumer brands that raised their outlooks trade at just 13 to 22 times forward earnings.",
       "first_seen": 1795976574,
       "key": "marketselloff3bargainstocksidbuybefore2027",
@@ -30,21 +105,6 @@
       "title": "If the S&P 500 Sinks by 20%, I'm Not Selling Anything. Here's Why.",
       "title_zh": "如果标准普尔 500 指数下跌 20%，我不会出售任何东西。这就是为什么。",
       "ts": 1795973702
-    },
-    {
-      "coins": [],
-      "desc": "In a wild, powerful market week, Tesla stock leads new buys. Nvidia's Jensen Huang is heading to Capitol Hill.",
-      "first_seen": 1795976574,
-      "key": "dowjonesfuturesduedoesnewmarketrallyhavelegsnvidiaceojensenhuangheadstocongress",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-due%2C-does.html?.tsrc=rss",
-      "reason": "利多词: 反弹/上涨、买入",
-      "score": 4,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Dow Jones Futures Due, Does New Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
-      "title_zh": "道琼斯期货到期，新的市场反弹是否有支撑？英伟达首席执行官黄仁勋前往国会。",
-      "ts": 1795973505
     },
     {
       "coins": [],
@@ -167,21 +227,6 @@
       "title": "Stock Prices and Earnings Estimates Are Moving in Opposite Directions. Here’s What That Means for Investors.",
       "title_zh": "股价和盈利预期正朝着相反的方向发展。这对投资者意味着什么。",
       "ts": 1795965302
-    },
-    {
-      "coins": [],
-      "desc": "Doing nothing and maintaining an even temperament is often the work of gods.",
-      "first_seen": 1795976574,
-      "key": "ihatethatjensenhuangisbackatnvidiabutilovewhatitsdoneformy401kamiahypocrite",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-      "title_zh": "我讨厌 Jensen Huang 回到 Nvidia，但我喜欢它为我的 401(k) 所做的一切。我是伪君子吗？",
-      "ts": 1795964400
     },
     {
       "coins": [],
@@ -325,21 +370,6 @@
     },
     {
       "coins": [],
-      "desc": "Fear is spiking on Wall Street. It might be time to start getting greedy.",
-      "first_seen": 1795959223,
-      "key": "thestockmarketfearindexissendingaclearsignaltoinvestorsthepainmightnotbeoverbutb",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/11/29/the-stock-market-fear-index-is-sending-a-clear-signal-to-investors/?.tsrc=rss",
-      "reason": "利多词: 买入；利空词: 恐慌（多空相抵）",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "The Stock Market Fear Index Is Sending a Clear Signal to Investors: The Pain Might Not Be Over, but Buy Anyway",
-      "title_zh": "股市恐惧指数向投资者发出明确信号：痛苦可能尚未结束，但无论如何都要买入",
-      "ts": 1795956602
-    },
-    {
-      "coins": [],
       "desc": "",
       "first_seen": 1795959223,
       "key": "saudiarabiastockshigheratcloseoftradetadawulallshareup086",
@@ -385,21 +415,6 @@
     },
     {
       "coins": [],
-      "desc": "If history repeats, a significant shift will soon be underway on Wall Street.",
-      "first_seen": 1795954936,
-      "key": "thestockmarketisdoingsomethingforonlythe3rdtimein156yearsandhistorymakesitclearw",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/11/29/stock-market-doing-something-3rd-time-in-156-years-history-clear-what-next-for-stocks/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "The Stock Market Is Doing Something for Only the 3rd Time in 156 Years, and History Makes It Clear What Comes Next for Stocks",
-      "title_zh": "股市 156 年来仅第三次出现波动，历史清楚地表明股市接下来会发生什么",
-      "ts": 1795953362
-    },
-    {
-      "coins": [],
       "desc": "As AI agents take on more financial decisions, firms need safeguards to ensure humans remain accountable for their actions and the risks they create.",
       "first_seen": 1795954936,
       "key": "aiagentscanalreadymovemoneywhoisaccountablewhentheygetitwrong",
@@ -412,24 +427,6 @@
       "title": "AI agents can already move money — who is accountable when they get it wrong?",
       "title_zh": "人工智能代理已经可以转移资金了——如果他们出错了，谁来负责？",
       "ts": 1795951800
-    },
-    {
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "desc": "SharpLink CEO called institutions building on crypto networks \"very bullish for Ethereum and other blockchains.\"",
-      "first_seen": 1795951714,
-      "key": "sharplinkceoexpectsethereumbitcoinrallyafteranthropicipopointsto40ethjumpthatfol",
-      "kind": "macro",
-      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/sharp-link-ceo-expects-ethereum-bitcoin-rally-after-anthropic-ipo-points-to-40-eth-jump-that-followed-space-x-listing/cNR5dmAR9nk?.tsrc=rss",
-      "reason": "利多词: 反弹/上涨、跳涨、看涨",
-      "score": 5,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing",
-      "title_zh": "SharpLink 首席执行官预计 Anthropic IPO 后以太坊和比特币将上涨，并指出 SpaceX 上市后 ETH 将上涨 40%",
-      "ts": 1795950656
     },
     {
       "coins": [],
@@ -476,10 +473,10 @@
       "Investing.com 股市": "ok 2",
       "MarketWatch": "ok 3",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 18",
+      "Yahoo Finance": "ok 17",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-29T19:23:00+01:00",
-  "updated_unix": 1795976580
+  "updated": "2026-11-29T20:27:07+01:00",
+  "updated_unix": 1795980427
 }
