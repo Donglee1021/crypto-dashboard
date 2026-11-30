@@ -1,20 +1,22 @@
 {
-  "errors": [],
+  "errors": [
+    "MarketWatch: 失败: HTTPError: HTTP Error 400: Bad Request"
+  ],
   "items": [
     {
       "coins": [],
-      "desc": "Should the metric reach 3%, it will be the highest core inflation that Japan has seen since November 2025.",
-      "first_seen": 1796003722,
-      "key": "bankofjapanflagsmonthlycoreinflationcouldexceed3in2027",
+      "desc": "China's factory activity contracted for a second straight month in November, as weak domestic demand and elevated production costs weighed on manufacturers.",
+      "first_seen": 1796007195,
+      "key": "chinasfactoryactivitycontractsforasecondmonthinnovemberaseconomyfalters",
       "kind": "macro",
-      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-      "reason": "利空词: 禁令",
-      "score": -2,
-      "source": "CNBC 经济",
-      "tag": "利空",
-      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
-      "title_zh": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
-      "ts": 1796003663
+      "link": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
+      "reason": "利空词: 疲弱",
+      "score": -1,
+      "source": "CNBC 头条",
+      "tag": "中性",
+      "title": "China's factory activity contracts for a second month in November as economy falters",
+      "title_zh": "由于经济衰退，中国 11 月份工厂活动连续第二个月萎缩",
+      "ts": 1796006848
     },
     {
       "coins": [],
@@ -29,7 +31,54 @@
       "tag": "利多",
       "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
       "title_zh": "道琼斯期货在大盘反弹后上涨。 SpaceX 与特斯拉合并已接近尾声。",
-      "ts": 1796002343
+      "ts": 1796005995
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Higher rates mean Treasuries pay more interest, while Bitcoin pays none, so holding Bitcoin costs more when cash and bonds earn 4% to 5%.",
+      "first_seen": 1796007195,
+      "key": "bitcoinetfsseeworstmonthsincelaunchwithover5binoutflowsanalystwarnsheadwindsarej",
+      "kind": "macro",
+      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-et-fs-see-worst-month-since-launch-with-over-5-b-in-outflows-analyst-warns-headwinds-are-just-too-great-for-risk-assets/cNREzAlR9nY?.tsrc=rss",
+      "reason": "利空词: 资金流出、警告",
+      "score": -4,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Bitcoin ETFs See Worst Month Since Launch With Over $5B In Outflows: Analyst Warns ‘Headwinds Are Just Too Great’ For Risk Assets",
+      "title_zh": "比特币 ETF 迎来自推出以来最糟糕的一个月，资金流出超过 50 亿美元：分析师警告风险资产“逆风太大”",
+      "ts": 1796005674
+    },
+    {
+      "coins": [],
+      "desc": "Should the metric reach 3%, it will be the highest core inflation that Japan has seen since November 2025.",
+      "first_seen": 1796003722,
+      "key": "bankofjapanflagsmonthlycoreinflationcouldexceed3in2027",
+      "kind": "macro",
+      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "reason": "利空词: 禁令",
+      "score": -2,
+      "source": "CNBC 头条",
+      "tag": "利空",
+      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+      "title_zh": "日本央行预计 2027 年月度核心通胀率可能超过 3%",
+      "ts": 1796003767
+    },
+    {
+      "coins": [],
+      "desc": "The Dow and S&P 500 posted their best gains last week in the whole of 2026, while the Nasdaq Composite posted its best weekly gains since April.",
+      "first_seen": 1796007195,
+      "key": "dowsp500nasdaqfuturesbuildonthanksgivingrallyasnvidiahearingjobsreportloomtslasp",
+      "kind": "macro",
+      "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-build-on-thanksgiving-rally-as-nvidia-hearing-jobs-report-loom-tsla-spcx-mrk-jnj-abbv-ma-stocks-in-focus/cNREUrOR9n8?.tsrc=rss",
+      "reason": "利多词: 反弹/上涨、上涨",
+      "score": 3,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
+      "title_zh": "随着英伟达听证会和就业报告临近，道指、标准普尔 500 指数、纳斯达克期货在感恩节上涨基础上上涨：TSLA、SPCX、MRK、JNJ、ABBV、MA 股票成为焦点",
+      "ts": 1796003473
     },
     {
       "coins": [],
@@ -43,7 +92,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "‘I Have Not Felt This Gut Punched Since 2008,’ Says ‘Big Short’ Investor Steve Eisman. He Wants Nvidia’s Board to Resign for Rehiring Jensen Huang and Says 60% of the S&P 500 Now Rides on One Trade",
-      "title_zh": "‘I Have Not Felt This Gut Punched Since 2008,’ Says ‘Big Short’ Investor Steve Eisman. He Wants Nvidia’s Board to Resign for Rehiring Jensen Huang and Says 60% of the S&P 500 Now Rides on One Trade",
+      "title_zh": "“自 2008 年以来，我从未感到过如此强烈的打击”，“大空头”投资者史蒂夫·艾斯曼 (Steve Eisman) 说道。他希望英伟达董事会辞职，重新聘用黄仁勋，并表示标准普尔 500 指数中有 60% 的股票现在依赖于一项交易",
       "ts": 1796001420
     },
     {
@@ -58,7 +107,7 @@
       "source": "Yahoo Finance",
       "tag": "利多",
       "title": "U.S. stock index futures rise as markets look to bigger rebound in tech",
-      "title_zh": "U.S. stock index futures rise as markets look to bigger rebound in tech",
+      "title_zh": "随着市场期待科技股出现更大反弹，美国股指期货上涨",
       "ts": 1796001160
     },
     {
@@ -73,8 +122,23 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "Tantalus Systems Holding And 2 Other Canadian AI Stocks To Watch",
-      "title_zh": "Tantalus Systems Holding And 2 Other Canadian AI Stocks To Watch",
+      "title_zh": "Tantalus Systems Holding 和其他 2 只值得关注的加拿大人工智能股票",
       "ts": 1795997584
+    },
+    {
+      "coins": [],
+      "desc": "Huang is due for a serious grilling on Capitol Hill where he will testify behind closed doors on Tuesday and in open session on Thursday.",
+      "first_seen": 1796007195,
+      "key": "afterabigreboundtechstocksfaceanothermomentoftruthasjensenhuangheadstocapitolhil",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/technology/articles/big-rebound-tech-stocks-face-001044830.html?.tsrc=rss",
+      "reason": "利多词: 反弹",
+      "score": 2,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "After a big rebound, tech stocks face ‘another moment of truth’ as Jensen Huang heads to Capitol Hill while SpaceX and Tesla reportedly near merger",
+      "title_zh": "大幅反弹后，随着黄仁勋前往国会山，而据报道 SpaceX 和特斯拉即将合并，科技股面临“另一个关键时刻”",
+      "ts": 1795997444
     },
     {
       "coins": [],
@@ -311,36 +375,6 @@
     },
     {
       "coins": [],
-      "desc": "There's a clear split in the current sell-off, and it may have put some stocks on sale.",
-      "first_seen": 1795983573,
-      "key": "thestockmarketjustdidsomethingforonlythesecondtimethiscenturyandhistoryisclearon",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/11/29/stock-market-did-something-second-time-century-history-what-happens-next/?.tsrc=rss",
-      "reason": "利空词: 抛售",
-      "score": -1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "The Stock Market Just Did Something For Only the Second Time This Century, and History Is Clear on What Happens Next",
-      "title_zh": "股市本世纪第二次发生了什么事，历史清楚地表明接下来会发生什么",
-      "ts": 1795980902
-    },
-    {
-      "coins": [],
-      "desc": "Doing nothing and maintaining an even temperament is often the work of gods.",
-      "first_seen": 1796003722,
-      "key": "ihatethatjensenhuangisbackatnvidiabutilovewhatitsdoneformy401kamiahypocrite",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-      "title_zh": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-      "ts": 1795978800
-    },
-    {
-      "coins": [],
       "desc": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
       "first_seen": 1795980426,
       "key": "topcryptographersformreviewgroupasrumorsswirloveraibreakthroughsinencryption",
@@ -385,21 +419,6 @@
       "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
       "title_zh": "什么是Qwen？阿里巴巴AI模型家族指南",
       "ts": 1795968062
-    },
-    {
-      "coins": [],
-      "desc": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
-      "first_seen": 1796003722,
-      "key": "astockmarketbottomcouldbeformingbutthefedremainsawildcard",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-      "reason": "利多词: 反弹",
-      "score": 1,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
-      "title_zh": "A stock-market bottom could be forming — but the Fed remains a wild card",
-      "ts": 1795960800
     },
     {
       "coins": [
@@ -447,21 +466,6 @@
       "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 0.86%",
       "title_zh": "沙特阿拉伯股市收盘走高； Tadawul All Share 上涨 0.86%",
       "ts": 1795956303
-    },
-    {
-      "coins": [],
-      "desc": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X.",
-      "first_seen": 1795959223,
-      "key": "binancefounderczblastsoutrageouslyfalsenetflixftxshowthealtruists",
-      "kind": "crypto",
-      "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
-      "reason": "利空词: 禁令",
-      "score": -1,
-      "source": "CoinDesk",
-      "tag": "中性",
-      "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
-      "title_zh": "币安创始人 CZ 抨击 Netflix FTX 节目《利他主义者》“极其虚假”",
-      "ts": 1795956237
     }
   ],
   "meta": {
@@ -476,12 +480,12 @@
       "Decrypt": "ok 36",
       "Investing.com 加密": "ok 10",
       "Investing.com 股市": "ok 2",
-      "MarketWatch": "ok 3",
+      "MarketWatch": "失败: HTTPError: HTTP Error 400: Bad Request",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 12",
+      "Yahoo Finance": "ok 14",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-30T02:55:27+01:00",
-  "updated_unix": 1796003727
+  "updated": "2026-11-30T03:53:19+01:00",
+  "updated_unix": 1796007199
 }
