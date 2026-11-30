@@ -3,6 +3,68 @@
   "items": [
     {
       "coins": [],
+      "desc": "",
+      "first_seen": 1796020597,
+      "key": "taiwanstockshigheratcloseoftradetaiwanweightedup413",
+      "kind": "macro",
+      "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-413-5054948",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Investing.com 股市",
+      "tag": "中性",
+      "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 4.13%",
+      "title_zh": "Taiwan stocks higher at close of trade; Taiwan Weighted up 4.13%",
+      "ts": 1796018403
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "first_seen": 1796020597,
+      "key": "hereswhathappenedincryptotoday",
+      "kind": "crypto",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Cointelegraph",
+      "tag": "中性",
+      "title": "Here’s what happened in crypto today",
+      "title_zh": "Here’s what happened in crypto today",
+      "ts": 1796018400
+    },
+    {
+      "coins": [],
+      "desc": "The FDA moved Vertex’s kidney drug decision to Feb. 28, 2027, while granting early approvals to cancer treatments from Roche and Cogent.",
+      "first_seen": 1796020597,
+      "key": "biotechstocksmorethandoubledthesp500sgaincancerdataandapotential350mpaydayleadth",
+      "kind": "macro",
+      "link": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-cancer-data-potential-350m-payday-lead-week-ahead/cNR42DbR9nz?.tsrc=rss",
+      "reason": "利多词: 上涨、获批",
+      "score": 3,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Biotech Stocks More Than Doubled The S&P 500’s Gain — Cancer Data And A Potential $350M Payday Lead The Week Ahead",
+      "title_zh": "Biotech Stocks More Than Doubled The S&P 500’s Gain — Cancer Data And A Potential $350M Payday Lead The Week Ahead",
+      "ts": 1796017231
+    },
+    {
+      "coins": [],
+      "desc": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
+      "first_seen": 1796020597,
+      "key": "rippleslendingsystemwinsenoughvotestobringinterestpaymentstoxrpledger",
+      "kind": "crypto",
+      "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+      "reason": "利多词: 上调评级",
+      "score": 1,
+      "source": "CoinDesk",
+      "tag": "中性",
+      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "title_zh": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "ts": 1796015606
+    },
+    {
+      "coins": [],
       "desc": "In July last year, Trump had called the Indian economy 'dead' in a post on Truth Social and lifted tariffs on Indian goods to 50%.",
       "first_seen": 1796015559,
       "key": "bigmodifantrumppraisesindianprimeministerforeconomyaftercallingitdeadlastyear",
@@ -15,36 +77,6 @@
       "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
       "title_zh": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
       "ts": 1796015488
-    },
-    {
-      "coins": [],
-      "desc": "",
-      "first_seen": 1796015559,
-      "key": "asianstockscaughtbetweenusexportcontrolsandchinalocalisation",
-      "kind": "macro",
-      "link": "https://www.investing.com/news/stock-market-news/asian-stocks-caught-between-us-export-controls-and-china-localisation-93CH-5054902",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Investing.com 股市",
-      "tag": "中性",
-      "title": "Asian stocks caught between U.S. export controls and China localisation",
-      "title_zh": "Asian stocks caught between U.S. export controls and China localisation",
-      "ts": 1796014675
-    },
-    {
-      "coins": [],
-      "desc": "",
-      "first_seen": 1796015559,
-      "key": "bojsuedasignalspossibleratehikeatdecembermeeting",
-      "kind": "macro",
-      "link": "https://www.investing.com/news/stock-market-news/bojs-ueda-signals-possible-rate-hike-at-december-meeting-93CH-5054899",
-      "reason": "利空词: 加息",
-      "score": -4,
-      "source": "Investing.com 股市",
-      "tag": "利空",
-      "title": "BOJ’s Ueda signals possible rate hike at December meeting",
-      "title_zh": "BOJ’s Ueda signals possible rate hike at December meeting",
-      "ts": 1796014120
     },
     {
       "coins": [],
@@ -78,21 +110,6 @@
     },
     {
       "coins": [],
-      "desc": "",
-      "first_seen": 1796015559,
-      "key": "taiwansgigabyteslidesamidrowoverbannednvidiaaichipsinchina",
-      "kind": "macro",
-      "link": "https://www.investing.com/news/stock-market-news/taiwans-gigabyte-slides-amid-row-over-banned-nvidia-ai-chips-in-china-5054896",
-      "reason": "利空词: 下滑、禁令",
-      "score": -4,
-      "source": "Investing.com 股市",
-      "tag": "利空",
-      "title": "Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China",
-      "title_zh": "Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China",
-      "ts": 1796013462
-    },
-    {
-      "coins": [],
       "desc": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
       "first_seen": 1796003722,
       "key": "bankofjapanflagsmonthlycoreinflationcouldexceed3in2027",
@@ -100,7 +117,7 @@
       "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
       "reason": "利空词: 禁令",
       "score": -2,
-      "source": "CNBC 头条",
+      "source": "CNBC 经济",
       "tag": "利空",
       "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
       "title_zh": "日本央行预计 2027 年月度核心通胀率可能超过 3%",
@@ -443,23 +460,6 @@
       "title": "Which strategies performed best and worst in Q3 2026?",
       "title_zh": "哪些策略在 2026 年第三季度表现最好和最差？",
       "ts": 1795987233
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "",
-      "first_seen": 1795989932,
-      "key": "bitcoinpricehoversnear59kasinvestorlossesfuelbottomdebate",
-      "kind": "crypto",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
-      "reason": "利空词: 亏损",
-      "score": -2,
-      "source": "Investing.com 加密",
-      "tag": "利空",
-      "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
-      "title_zh": "投资者损失引发底部争论，比特币价格徘徊在 5.9 万美元附近",
-      "ts": 1795986729
     }
   ],
   "meta": {
@@ -473,13 +473,13 @@
       "Cointelegraph": "ok 30",
       "Decrypt": "ok 36",
       "Investing.com 加密": "ok 10",
-      "Investing.com 股市": "ok 5",
+      "Investing.com 股市": "ok 1",
       "MarketWatch": "ok 2",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 16",
+      "Yahoo Finance": "ok 17",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-11-30T06:12:47+01:00",
-  "updated_unix": 1796015567
+  "updated": "2026-11-30T07:36:45+01:00",
+  "updated_unix": 1796020605
 }
