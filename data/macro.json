@@ -2,22 +2,22 @@
   "correlation": {
     "BTC": {
       "NDX": {
-        "d30": -0.165,
-        "d90": -0.078
+        "d30": -0.158,
+        "d90": -0.076
       },
       "SPX": {
-        "d30": -0.17,
-        "d90": -0.067
+        "d30": -0.163,
+        "d90": -0.065
       }
     },
     "ETH": {
       "NDX": {
-        "d30": -0.207,
-        "d90": -0.124
+        "d30": -0.201,
+        "d90": -0.121
       },
       "SPX": {
-        "d30": -0.225,
-        "d90": -0.125
+        "d30": -0.219,
+        "d90": -0.123
       }
     }
   },
@@ -176,11 +176,11 @@
   ],
   "influence": {
     "bias": 0.166,
-    "corr": 0.192,
+    "corr": 0.185,
     "corr_label": "弱",
-    "equity_chg": 1.7,
+    "equity_chg": 1.52,
     "equity_name": "纳指期货",
-    "line": "美股休市，纳指期货涨1.7%、VIX下降、美元走强，相关性低，对加密偏多",
+    "line": "美股休市，纳指期货涨1.5%、VIX下降、美元走强，相关性低，对加密偏多",
     "session": "closed",
     "stale": false
   },
@@ -234,27 +234,27 @@
       "unit": ""
     },
     "标普期货 ES": {
-      "chg": 0.88,
-      "chg_1d": 0.88,
-      "chg_5d": 1.63,
-      "chg_intraday": 0.23,
-      "last": 7372.75,
+      "chg": 0.77,
+      "chg_1d": 0.77,
+      "chg_5d": 1.51,
+      "chg_intraday": 0.12,
+      "last": 7364.25,
       "role": "equity_fut",
       "stale": false,
       "symbol": "ES=F",
-      "time_unix": 1796093310,
+      "time_unix": 1796100472,
       "unit": ""
     },
     "纳指期货 NQ": {
-      "chg": 1.7,
-      "chg_1d": 1.7,
-      "chg_5d": 1.54,
-      "chg_intraday": 0.51,
-      "last": 27220.0,
+      "chg": 1.52,
+      "chg_1d": 1.52,
+      "chg_5d": 1.36,
+      "chg_intraday": 0.34,
+      "last": 27172.5,
       "role": "equity_fut",
       "stale": false,
       "symbol": "NQ=F",
-      "time_unix": 1796093313,
+      "time_unix": 1796100475,
       "unit": ""
     },
     "纳斯达克100": {
@@ -286,11 +286,11 @@
       "chg_1d": 0.35,
       "chg_5d": 0.05,
       "chg_intraday": -0.02,
-      "last": 104.369,
+      "last": 104.37,
       "role": "dxy",
       "stale": false,
       "symbol": "DX-Y.NYB",
-      "time_unix": 1796093312,
+      "time_unix": 1796100475,
       "unit": ""
     },
     "贝莱德 IBIT": {
@@ -310,6 +310,6 @@
     "code": "closed",
     "label": "休市"
   },
-  "updated": "2026-12-01T03:58:35+01:00",
-  "updated_unix": 1796093915
+  "updated": "2026-12-01T05:57:56+01:00",
+  "updated_unix": 1796101076
 }
