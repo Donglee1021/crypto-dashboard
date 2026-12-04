@@ -2,21 +2,21 @@
   "correlation": {
     "BTC": {
       "NDX": {
-        "d30": -0.143,
-        "d90": -0.067
+        "d30": -0.147,
+        "d90": -0.068
       },
       "SPX": {
-        "d30": -0.167,
+        "d30": -0.168,
         "d90": -0.065
       }
     },
     "ETH": {
       "NDX": {
-        "d30": -0.229,
-        "d90": -0.128
+        "d30": -0.232,
+        "d90": -0.13
       },
       "SPX": {
-        "d30": -0.246,
+        "d30": -0.247,
         "d90": -0.13
       }
     }
@@ -175,141 +175,141 @@
     }
   ],
   "influence": {
-    "bias": -0.138,
-    "corr": 0.196,
+    "bias": -0.153,
+    "corr": 0.199,
     "corr_label": "弱",
-    "equity_chg": -1.47,
+    "equity_chg": -1.96,
     "equity_name": "纳指期货",
-    "line": "美股休市，纳指期货跌1.5%、VIX上升、美元走弱，相关性低，对加密偏空",
-    "session": "pre",
+    "line": "纳指期货跌2.0%、VIX上升、美元走弱，相关性低，对加密偏空",
+    "session": "open",
     "stale": false
   },
   "markets": {
     "Coinbase": {
-      "chg": -9.92,
-      "chg_1d": -9.92,
-      "chg_5d": -6.11,
-      "chg_intraday": -0.58,
-      "last": 97.38,
+      "chg": -3.42,
+      "chg_1d": -3.42,
+      "chg_5d": -12.14,
+      "chg_intraday": -1.34,
+      "last": 94.05,
       "role": "crypto_eq",
       "stale": false,
       "symbol": "COIN",
-      "time_unix": 1796331601,
+      "time_unix": 1796396581,
       "unit": ""
     },
     "MicroStrategy": {
-      "chg": -15.49,
-      "chg_1d": -15.49,
-      "chg_5d": -11.26,
-      "chg_intraday": -3.09,
-      "last": 70.96,
+      "chg": -5.12,
+      "chg_1d": -5.12,
+      "chg_5d": -17.51,
+      "chg_intraday": -4.33,
+      "last": 67.33,
       "role": "crypto_eq",
       "stale": false,
       "symbol": "MSTR",
-      "time_unix": 1796331601,
+      "time_unix": 1796396581,
       "unit": ""
     },
     "VIX": {
-      "chg": 4.06,
-      "chg_1d": 4.06,
-      "chg_5d": -19.32,
-      "chg_intraday": -10.61,
-      "last": 19.21,
+      "chg": 10.78,
+      "chg_1d": 10.78,
+      "chg_5d": -14.11,
+      "chg_intraday": -4.84,
+      "last": 20.45,
       "role": "vix",
       "stale": false,
       "symbol": "^VIX",
-      "time_unix": 1796391841,
+      "time_unix": 1796395666,
       "unit": ""
     },
     "标普 500": {
-      "chg": 0.06,
-      "chg_1d": 0.06,
-      "chg_5d": 3.11,
-      "chg_intraday": 0.67,
-      "last": 7405.98,
+      "chg": -0.99,
+      "chg_1d": -0.99,
+      "chg_5d": 0.48,
+      "chg_intraday": -0.26,
+      "last": 7332.69,
       "role": "equity",
       "stale": false,
       "symbol": "^GSPC",
-      "time_unix": 1796333961,
+      "time_unix": 1796396580,
       "unit": ""
     },
     "标普期货 ES": {
-      "chg": -0.35,
-      "chg_1d": -0.35,
-      "chg_5d": 1.11,
-      "chg_intraday": -0.33,
-      "last": 7389.25,
+      "chg": -0.91,
+      "chg_1d": -0.91,
+      "chg_5d": 0.54,
+      "chg_intraday": -0.89,
+      "last": 7347.75,
       "role": "equity_fut",
       "stale": false,
       "symbol": "ES=F",
-      "time_unix": 1796392142,
+      "time_unix": 1796395981,
       "unit": ""
     },
     "纳指期货 NQ": {
-      "chg": -1.47,
-      "chg_1d": -1.47,
-      "chg_5d": 1.82,
-      "chg_intraday": -1.54,
-      "last": 27251.25,
+      "chg": -1.96,
+      "chg_1d": -1.96,
+      "chg_5d": 1.31,
+      "chg_intraday": -2.03,
+      "last": 27114.75,
       "role": "equity_fut",
       "stale": false,
       "symbol": "NQ=F",
-      "time_unix": 1796392143,
+      "time_unix": 1796395981,
       "unit": ""
     },
     "纳斯达克100": {
-      "chg": 0.89,
-      "chg_1d": 0.89,
-      "chg_5d": 6.0,
-      "chg_intraday": 1.11,
-      "last": 27610.992,
+      "chg": -2.14,
+      "chg_1d": -2.14,
+      "chg_5d": 1.1,
+      "chg_intraday": -0.37,
+      "last": 27019.46,
       "role": "equity",
       "stale": false,
       "symbol": "^NDX",
-      "time_unix": 1796336159,
+      "time_unix": 1796396579,
       "unit": ""
     },
     "美10年期国债收益率": {
-      "chg": -0.75,
-      "chg_1d": -0.75,
-      "chg_5d": 2.07,
-      "chg_intraday": -0.79,
-      "last": 5.038,
+      "chg": -1.34,
+      "chg_1d": -1.34,
+      "chg_5d": 1.46,
+      "chg_intraday": -1.38,
+      "last": 5.008,
       "role": "yield",
       "stale": false,
       "symbol": "^TNX",
-      "time_unix": 1796391834,
+      "time_unix": 1796395674,
       "unit": "%"
     },
     "美元指数 DXY": {
-      "chg": -0.22,
-      "chg_1d": -0.22,
-      "chg_5d": 0.76,
-      "chg_intraday": -0.3,
-      "last": 104.804,
+      "chg": -0.16,
+      "chg_1d": -0.16,
+      "chg_5d": 0.82,
+      "chg_intraday": -0.24,
+      "last": 104.868,
       "role": "dxy",
       "stale": false,
       "symbol": "DX-Y.NYB",
-      "time_unix": 1796392142,
+      "time_unix": 1796395979,
       "unit": ""
     },
     "贝莱德 IBIT": {
-      "chg": -12.01,
-      "chg_1d": -12.01,
-      "chg_5d": -12.91,
-      "chg_intraday": -0.55,
-      "last": 29.67,
+      "chg": -1.74,
+      "chg_1d": -1.74,
+      "chg_5d": -13.9,
+      "chg_intraday": -0.36,
+      "last": 29.155,
       "role": "crypto_eq",
       "stale": false,
       "symbol": "IBIT",
-      "time_unix": 1796331601,
+      "time_unix": 1796396581,
       "unit": ""
     }
   },
   "session": {
-    "code": "pre",
-    "label": "盘前"
+    "code": "open",
+    "label": "交易中"
   },
-  "updated": "2026-12-04T14:59:05+01:00",
-  "updated_unix": 1796392745
+  "updated": "2026-12-04T16:03:03+01:00",
+  "updated_unix": 1796396583
 }
