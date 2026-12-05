@@ -4,6 +4,75 @@
   ],
   "items": [
     {
+      "coins": [
+        "ETH"
+      ],
+      "desc": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
+      "first_seen": 1796505972,
+      "key": "nvidias10qdelayaddstoinvestoranxietyoverhuangtestimony",
+      "kind": "macro",
+      "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "CNBC 头条",
+      "tag": "中性",
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "title_zh": "Nvidia 的 10 季度延迟加剧了投资者对黄仁勋证词的焦虑",
+      "ts": 1796505516
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Michael Burry reacts to the Bitcoin selloff due to AI and quantum fears.",
+      "first_seen": 1796505972,
+      "key": "bigshortmichaelburryechoeswarrenbuffettamidbitcoincrash",
+      "kind": "macro",
+      "link": "https://www.thestreet.com/crypto/markets/big-short-michael-burry-echoes-warren-buffett-amid-bitcoin-crash?.tsrc=rss",
+      "reason": "利空词: 崩跌、抛售、恐慌",
+      "score": -4,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "'Big Short' Michael Burry echoes Warren Buffett amid Bitcoin crash",
+      "title_zh": "“大空头”迈克尔·伯里在比特币崩盘中呼应沃伦·巴菲特",
+      "ts": 1796504522
+    },
+    {
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "desc": "Bitcoin has shed two-thirds of its value since October, and a quantum computing scare is rattling holders. The math behind a single-coin retirement exposes a steep climb, and two catalysts could decide whether it ever happens.",
+      "first_seen": 1796505972,
+      "key": "predictionis1bitcoinbtcenoughtoretireonby2040",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/05/prediction-is-1-bitcoin-btc-enough-to-retire-on-by-2040/?.tsrc=rss",
+      "reason": "利多词: 攀升",
+      "score": 1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Prediction: Is 1 Bitcoin (BTC) Enough to Retire On by 2040?",
+      "title_zh": "预测：1 个比特币 (BTC) 足以在 2040 年退休吗？",
+      "ts": 1796504015
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "",
+      "first_seen": 1796505972,
+      "key": "bitcoinstaysdown11nearlowestsincejan2024asquantumfearsweigh",
+      "kind": "crypto",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
+      "reason": "利空词: 恐慌、新低",
+      "score": -4,
+      "source": "Investing.com 加密",
+      "tag": "利空",
+      "title": "Bitcoin stays down 11% near lowest since Jan 2024 as quantum fears weigh",
+      "title_zh": "由于量子担忧的影响，比特币价格下跌 11%，接近 2024 年 1 月以来的最低水平",
+      "ts": 1796502350
+    },
+    {
       "coins": [],
       "desc": "The fat dividend is one attraction, and the stock's valuation is another.",
       "first_seen": 1796502851,
@@ -223,23 +292,6 @@
     },
     {
       "coins": [
-        "BTC"
-      ],
-      "desc": "",
-      "first_seen": 1796496118,
-      "key": "bitcoinpareslossesafterhittinglowestsincejan2024onquantumfears",
-      "kind": "crypto",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
-      "reason": "利空词: 恐慌、新低、亏损",
-      "score": -6,
-      "source": "Investing.com 加密",
-      "tag": "利空",
-      "title": "Bitcoin pares losses after hitting lowest since Jan 2024 on quantum fears",
-      "title_zh": "因量子担忧，比特币跌至 2024 年 1 月以来最低水平后收复跌幅",
-      "ts": 1796493165
-    },
-    {
-      "coins": [
         "ETH"
       ],
       "desc": "Dogecoin and Shiba Inu just hit one-year lows after a quantum warning from Washington rattled the market. Two specific price lines will show whether the bounce is real or a trap, and neither coin has crossed them yet.",
@@ -284,24 +336,6 @@
       "title": "Fidelity Research Shows: 3 Reasons Why 2027 Could Be a Good Year for the Stock Market",
       "title_zh": "富达研究显示：2027 年可能成为股市好年头的 3 个原因",
       "ts": 1796490302
-    },
-    {
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "desc": "Bitcoin is hovering near its lowest level since the end of 2023 and Ethereum is at its lowest since the end of 2022. The sell-off is largely driven by recent news that AI could crack the cryptographic systems at the heart of cryptocurrencie",
-      "first_seen": 1796493177,
-      "key": "thebitcoincrashisshowingnosignsofabatingitisnowhoveringaroundthreeyearlows",
-      "kind": "macro",
-      "link": "https://www.ibtimes.com/bitcoin-falls-ai-quantum-crypto-security-fears-3810556?.tsrc=rss",
-      "reason": "利空词: 崩跌、抛售、新低",
-      "score": -4,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "The Bitcoin Crash Is Showing No Signs Of Abating. It Is Now Hovering Around Three-Year Lows.",
-      "title_zh": "比特币崩盘没有任何减弱的迹象。目前徘徊在三年低点附近。",
-      "ts": 1796490226
     },
     {
       "coins": [],
@@ -443,45 +477,13 @@
       "title": "Morgan Stanley’s bull signal: Why European stocks could be set for a rebound",
       "title_zh": "摩根士丹利的牛市信号：为何欧洲股市有望反弹",
       "ts": 1796479665
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection.",
-      "first_seen": 1796481225,
-      "key": "frombitcointozcashhowcryptoprojectsaremovingtogoquantumsafe",
-      "kind": "crypto",
-      "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
-      "reason": "利多词: 上调评级；利空词: 警告（多空相抵）",
-      "score": 0,
-      "source": "Decrypt",
-      "tag": "中性",
-      "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
-      "title_zh": "从比特币到 Zcash：加密项目如何走向量子安全",
-      "ts": 1796479264
-    },
-    {
-      "coins": [],
-      "desc": "",
-      "first_seen": 1796481225,
-      "key": "jensenhuangleftmanyquestionsunansweredwhenlawmakersqueriednvidiaceo",
-      "kind": "macro",
-      "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Investing.com 股市",
-      "tag": "中性",
-      "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
-      "title_zh": "当立法者询问英伟达首席执行官时，黄仁勋留下了许多未回答的问题",
-      "ts": 1796479222
     }
   ],
   "meta": {
     "count": 30,
     "kept_previous": false,
     "sources": {
-      "CNBC 头条": "ok 13",
+      "CNBC 头条": "ok 14",
       "CNBC 经济": "ok 23",
       "CNBC 金融": "ok 14",
       "CoinDesk": "失败: HTTPError: HTTP Error 429: Too Many Requests",
@@ -491,10 +493,10 @@
       "Investing.com 股市": "ok 5",
       "MarketWatch": "ok 2",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 15",
+      "Yahoo Finance": "ok 16",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-05T21:34:12+01:00",
-  "updated_unix": 1796502852
+  "updated": "2026-12-05T22:26:15+01:00",
+  "updated_unix": 1796505975
 }
