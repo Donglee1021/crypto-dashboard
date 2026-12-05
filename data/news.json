@@ -4,6 +4,55 @@
   ],
   "items": [
     {
+      "coins": [],
+      "desc": "Pressing pause on investments during a stock market sell-off can be risky for more than one reason.",
+      "first_seen": 1796452931,
+      "key": "theresonly1goodreasontopauseinvestingandeventhenbecareful",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/05/there-s-only-1-good-reason-to-pause-investing-and-even-then-be-careful/?.tsrc=rss",
+      "reason": "利空词: 抛售",
+      "score": -1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "There's Only 1 Good Reason to Pause Investing -- and Even Then, Be Careful",
+      "title_zh": "There's Only 1 Good Reason to Pause Investing -- and Even Then, Be Careful",
+      "ts": 1796452262
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "The Tesla CEO signaled he thinks the cryptocurrency can bounce back, and told holders there is no immediate risk from the AI security scare.",
+      "first_seen": 1796452931,
+      "key": "elonmuskagreesbitcoincanrecoverfromcrash",
+      "kind": "macro",
+      "link": "https://www.thestreet.com/crypto/markets/elon-musk-agrees-bitcoin-can-recover-from-crash?.tsrc=rss",
+      "reason": "利多词: 回升；利空词: 崩跌（多空相抵）",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Elon Musk agrees Bitcoin can recover from crash",
+      "title_zh": "Elon Musk agrees Bitcoin can recover from crash",
+      "ts": 1796452117
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Strategy’s chairman keeps telling investors never to sell, even as the price falls far below what his company paid.",
+      "first_seen": 1796452931,
+      "key": "saylorspaperlossonbitcoinhits27billion",
+      "kind": "macro",
+      "link": "https://www.thestreet.com/crypto/markets/saylors-paper-loss-on-bitcoin-hits-27-billion?.tsrc=rss",
+      "reason": "利空词: 下跌",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Saylor's paper loss on bitcoin hits $27 billion",
+      "title_zh": "Saylor's paper loss on bitcoin hits $27 billion",
+      "ts": 1796451495
+    },
+    {
       "coins": [
         "BTC"
       ],
@@ -318,53 +367,6 @@
       "ts": 1796429211
     },
     {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Strategy paid over $75K per bitcoin. With the token now trading under $50K, the company's' unrealized losses are massive.",
-      "first_seen": 1796429463,
-      "key": "michaelsaylorbrushesoffbitcoinquantumpanicasstrategys852500tokenportfoliosinks23",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-brushes-off-bitcoin-000000669.html?.tsrc=rss",
-      "reason": "利空词: 下沉、亏损",
-      "score": -3,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater",
-      "title_zh": "随着Strategy的852,500个代币投资组合陷入水下230亿美元，迈克尔·塞勒（Michael Saylor）对比特币量子恐慌置之不理",
-      "ts": 1796428800
-    },
-    {
-      "coins": [],
-      "desc": "Flex Ltd. builds products to order for other companies, from health-care and communications gear to the power and cooling equipment behind AI data centers. Its stock has beaten the S&P 500 in each of the last five years, and a record like t",
-      "first_seen": 1796435263,
-      "key": "couldflexstocksmarketbeatingstreakbeluck",
-      "kind": "macro",
-      "link": "https://www.trefis.com/stock/flex/articles/631032/could-flex-stock-s-market-beating-streak-be-luck/2026-12-04?.tsrc=rss",
-      "reason": "利多词: 降温",
-      "score": 1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Could Flex Stock's Market-Beating Streak Be Luck?",
-      "title_zh": "Flex 股票连续跑赢大盘是运气吗？",
-      "ts": 1796428616
-    },
-    {
-      "coins": [],
-      "desc": "Stanley Black & Decker shares returned about 65%, counting dividends, between December 1, 2025 and Wednesday's close on December 2, 2026, while the S&P 500 returned about 10%. The run came down to a business keeping far more profit from sal",
-      "first_seen": 1796429463,
-      "key": "couldyouhaveseenswkstocksruncoming",
-      "kind": "macro",
-      "link": "https://www.trefis.com/stock/swk/articles/631062/could-you-have-seen-swk-stock-s-run-coming/2026-12-04?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Could You Have Seen SWK Stock's Run Coming?",
-      "title_zh": "您能预见到 SWK 股票即将上涨吗？",
-      "ts": 1796427732
-    },
-    {
       "coins": [],
       "desc": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
       "first_seen": 1796442363,
@@ -490,6 +492,6 @@
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-05T06:43:16+01:00",
-  "updated_unix": 1796449396
+  "updated": "2026-12-05T07:42:20+01:00",
+  "updated_unix": 1796452940
 }
