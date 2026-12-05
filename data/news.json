@@ -1,9 +1,53 @@
 {
   "errors": [
-    "CoinDesk: 失败: HTTPError: HTTP Error 429: Too Many Requests",
-    "MarketWatch: 失败: HTTPError: HTTP Error 400: Bad Request"
+    "CoinDesk: 失败: HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "items": [
+    {
+      "coins": [],
+      "desc": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
+      "first_seen": 1796467341,
+      "key": "bronxmanchargedwith6mcryptotheftincoinbaseimpersonationfraud",
+      "kind": "crypto",
+      "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Cointelegraph",
+      "tag": "中性",
+      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "title_zh": "布朗克斯男子因冒充 Coinbase 诈骗而被控盗窃 600 万美元加密货币",
+      "ts": 1796466180
+    },
+    {
+      "coins": [],
+      "desc": "Jack Bogle told investors to stay the course for decades. Around the 2000 peak he cut his own stocks in half. Here is his age-in-bonds rule worked on $800,000 at 67.",
+      "first_seen": 1796467341,
+      "key": "iftheaiselloffhasfurthertogojackboglesonebigmoveatthedotcompeakshowswhata67yearo",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/2026/12/05/if-the-ai-sell-off-has-further-to-go-jack-bogles-one-big-move-at-the-dot-com-peak-shows-what-a-67-year-old-with-800000-can-do/?.tsrc=rss",
+      "reason": "利空词: 抛售",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "If the AI Sell-Off Has Further to Go, Jack Bogle’s One Big Move at the Dot-Com Peak Shows What a 67-Year-Old With $800,000 Can Do",
+      "title_zh": "如果人工智能抛售继续下去，杰克·博格尔在互联网泡沫顶峰的一大举措将展示一个拥有 80 万美元的 67 岁老人能做些什么",
+      "ts": 1796465520
+    },
+    {
+      "coins": [],
+      "desc": "",
+      "first_seen": 1796467341,
+      "key": "eosfalls14inrout",
+      "kind": "crypto",
+      "link": "https://www.investing.com/news/cryptocurrency-news/eos-falls-14-in-rout-5068783",
+      "reason": "利空词: 下跌",
+      "score": -4,
+      "source": "Investing.com 加密",
+      "tag": "利空",
+      "title": "EOS Falls 14% In Rout",
+      "title_zh": "EOS 暴跌 14%",
+      "ts": 1796464978
+    },
     {
       "coins": [
         "BTC"
@@ -19,7 +63,7 @@
       "tag": "利空",
       "title": "Bitcoin languishes below $45k as security fears shake institutional confidence",
       "title_zh": "由于安全担忧动摇了机构信心，比特币跌破 4.5 万美元",
-      "ts": 1796462845
+      "ts": 1796464401
     },
     {
       "coins": [],
@@ -33,7 +77,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "An Unlikely Catalyst Threatens to Upend President Donald Trump's Economy and the AI-Driven Bull Market",
-      "title_zh": "An Unlikely Catalyst Threatens to Upend President Donald Trump's Economy and the AI-Driven Bull Market",
+      "title_zh": "一种不太可能的催化剂可能会颠覆唐纳德·特朗普总统的经济和人工智能驱动的牛市",
       "ts": 1796462762
     },
     {
@@ -48,7 +92,7 @@
       "source": "Yahoo Finance",
       "tag": "利空",
       "title": "3 Dividend Stocks With 50-Year Streaks That Can Keep Raising Payouts, Even if the Sell-Off Worsens",
-      "title_zh": "3 Dividend Stocks With 50-Year Streaks That Can Keep Raising Payouts, Even if the Sell-Off Worsens",
+      "title_zh": "3只连续50年派息的股票，即使抛售恶化，仍能继续提高派息",
       "ts": 1796461502
     },
     {
@@ -65,7 +109,7 @@
       "source": "Yahoo Finance",
       "tag": "利空",
       "title": "Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens",
-      "title_zh": "Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens",
+      "title_zh": "随着比特币抛售加剧，加密货币公司纷纷采取抗量子策略",
       "ts": 1796458301
     },
     {
@@ -202,6 +246,21 @@
     },
     {
       "coins": [],
+      "desc": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+      "first_seen": 1796467341,
+      "key": "whynvidiasceosayshecutoffcontactwithalicehuangandothertakeawaysfromhishousetesti",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
+      "title_zh": "为什么英伟达首席执行官说他切断了与爱丽丝黄的联系——以及他在众议院证词中的其他要点",
+      "ts": 1796440020
+    },
+    {
+      "coins": [],
       "desc": "",
       "first_seen": 1796435263,
       "key": "nvidiadelays10qadmitsmanagementfailingsasscrutinyoverhuangmounts",
@@ -274,6 +333,21 @@
       "title": "Cheniere Energy (LNG) Joins The S&P 500 Index",
       "title_zh": "Cheniere Energy (LNG) 加入标准普尔 500 指数",
       "ts": 1796437033
+    },
+    {
+      "coins": [],
+      "desc": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+      "first_seen": 1796467341,
+      "key": "youwillsoonbeabletotradestocksalmostalldaylongwhattoknowaboutthenew235trading",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+      "title_zh": "您很快就可以几乎全天交易股票。关于新的 23/5 交易需要了解什么。",
+      "ts": 1796436120
     },
     {
       "coins": [],
@@ -354,21 +428,6 @@
     },
     {
       "coins": [],
-      "desc": "Behind the headline number sits an unusual gamble.",
-      "first_seen": 1796435263,
-      "key": "citiresets2027sp500targetpredictssecondhalffedpivot",
-      "kind": "macro",
-      "link": "https://www.thestreet.com/investing/stocks/citigroup-2027-sp-500-target-fed-pivot?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Citi resets 2027 S&P 500 target, predicts second-half Fed pivot",
-      "title_zh": "花旗重置 2027 年标准普尔 500 指数目标，预测下半年美联储转向",
-      "ts": 1796432580
-    },
-    {
-      "coins": [],
       "desc": "",
       "first_seen": 1796435263,
       "key": "cryptomarketvalueplungesbelow2trillionafterbigtechencryptionwarning",
@@ -383,100 +442,34 @@
       "ts": 1796430304
     },
     {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Twenty One has acquired 521.14 BTC across four purchases since mid-November.",
-      "first_seen": 1796426011,
-      "key": "twentyonecapitalleapfrogsmetaplanetassecondlargestbitcointreasuryasbtcsinksto480",
-      "kind": "crypto",
-      "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
-      "reason": "利空词: 下沉",
-      "score": -2,
-      "source": "The Block",
-      "tag": "利空",
-      "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
-      "title_zh": "随着 BTC 跌至 48,000 美元，二十一资本 (Twenty One Capital) 超越 Metaplanet 成为第二大比特币金库",
-      "ts": 1796424641
-    },
-    {
       "coins": [],
-      "desc": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
-      "first_seen": 1796426011,
-      "key": "jensenhuangtotestifyatcloseddoorhouseintelligencehearingdec10committeesays",
+      "desc": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
+      "first_seen": 1796467341,
+      "key": "thesp500isshakingupitsranksaddingthesestocksfromtheenergyandhealthcaresectors",
       "kind": "macro",
-      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
       "reason": "未命中方向关键词",
       "score": 0,
-      "source": "CNBC 头条",
+      "source": "MarketWatch",
       "tag": "中性",
-      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-      "title_zh": "委员会称，黄仁勋将在 12 月 10 日闭门众议院情报听证会上作证",
-      "ts": 1796424595
+      "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+      "title_zh": "标准普尔 500 指数正在调整其排名，纳入能源和医疗保健行业的股票",
+      "ts": 1796427480
     },
     {
       "coins": [],
-      "desc": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-      "first_seen": 1796464089,
-      "key": "oddsthatjensenhuangdepartsnvidiaagainriseaftercongressionaltestimony",
+      "desc": "The company says senior leaders “failed to set an appropriate tone.”",
+      "first_seen": 1796467341,
+      "key": "nvidiasstockfallsfurtheras10qfilingisdelayedduetomaterialweaknessesinitsprotocol",
       "kind": "macro",
-      "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-      "reason": "利多词: 上升",
-      "score": 2,
-      "source": "CNBC 金融",
-      "tag": "利多",
-      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "title_zh": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "ts": 1796424558
-    },
-    {
-      "coins": [],
-      "desc": "",
-      "first_seen": 1796464089,
-      "key": "cardanofalls11inselloff",
-      "kind": "crypto",
-      "link": "https://www.investing.com/news/cryptocurrency-news/cardano-falls-11-in-selloff-5068258",
-      "reason": "利空词: 下跌、抛售",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "reason": "利空词: 下跌、疲弱",
       "score": -6,
-      "source": "Investing.com 加密",
+      "source": "MarketWatch",
       "tag": "利空",
-      "title": "Cardano Falls 11% In Selloff",
-      "title_zh": "Cardano Falls 11% In Selloff",
-      "ts": 1796424480
-    },
-    {
-      "coins": [
-        "ETH"
-      ],
-      "desc": "",
-      "first_seen": 1796464089,
-      "key": "ethereumfalls11inrout",
-      "kind": "crypto",
-      "link": "https://www.investing.com/news/cryptocurrency-news/ethereum-falls-11-in-rout-5068257",
-      "reason": "利空词: 下跌",
-      "score": -4,
-      "source": "Investing.com 加密",
-      "tag": "利空",
-      "title": "Ethereum Falls 11% In Rout",
-      "title_zh": "Ethereum Falls 11% In Rout",
-      "ts": 1796424423
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
-      "first_seen": 1796464089,
-      "key": "whymetaplanetmightsellbitcointobuybackitsstock",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "利多词: 买入",
-      "score": 2,
-      "source": "Cointelegraph",
-      "tag": "利多",
-      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-      "title_zh": "Why Metaplanet might sell Bitcoin to buy back its stock",
-      "ts": 1796424366
+      "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+      "title_zh": "由于协议中的“重大缺陷”，英伟达的 10 季度报告被推迟，其股价进一步下跌",
+      "ts": 1796425680
     }
   ],
   "meta": {
@@ -491,12 +484,12 @@
       "Decrypt": "ok 37",
       "Investing.com 加密": "ok 10",
       "Investing.com 股市": "ok 5",
-      "MarketWatch": "失败: HTTPError: HTTP Error 400: Bad Request",
+      "MarketWatch": "ok 5",
       "The Block": "ok 20",
       "Yahoo Finance": "ok 15",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-05T10:48:14+01:00",
-  "updated_unix": 1796464094
+  "updated": "2026-12-05T11:42:26+01:00",
+  "updated_unix": 1796467346
 }
