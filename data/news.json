@@ -4,19 +4,36 @@
   ],
   "items": [
     {
-      "coins": [],
-      "desc": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
-      "first_seen": 1796490477,
-      "key": "rippleceosays2028nolongersoonenoughforquantumsafexrp",
-      "kind": "crypto",
-      "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Decrypt",
+      "coins": [
+        "ETH"
+      ],
+      "desc": "Dogecoin and Shiba Inu just hit one-year lows after a quantum warning from Washington rattled the market. Two specific price lines will show whether the bounce is real or a trap, and neither coin has crossed them yet.",
+      "first_seen": 1796493177,
+      "key": "memecoinpredictionthedogecoinandshibainupricesthatcouldsignalarecovery",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/05/meme-coin-prediction-the-dogecoin-and-shiba-inu-prices-that-could-signal-a-recovery/?.tsrc=rss",
+      "reason": "利多词: 回升；利空词: 警告（多空相抵）",
+      "score": 1,
+      "source": "Yahoo Finance",
       "tag": "中性",
-      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-      "title_zh": "Ripple首席执行官表示2028年对于量子安全XRP来说“还不够快”",
-      "ts": 1796490062
+      "title": "Meme Coin Prediction: The Dogecoin and Shiba Inu Prices That Could Signal a Recovery",
+      "title_zh": "Meme Coin Prediction: The Dogecoin and Shiba Inu Prices That Could Signal a Recovery",
+      "ts": 1796492270
+    },
+    {
+      "coins": [],
+      "desc": "Investors have been pricing in the worst-case scenario while ignoring the bigger bullish picture and forgetting that most of the recent sociopolitical rhetoric is just noise.",
+      "first_seen": 1796493177,
+      "key": "predictionthisconsumerstockwillbeatthesp500through2030hereswhyimbuying",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/05/prediction-this-consumer-stock-will-beat-the-sp-500-through-2030-heres-why-im-buying/?.tsrc=rss",
+      "reason": "利多词: 看涨、买入",
+      "score": 3,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Prediction: This Consumer Stock Will Beat the S&P 500 Through 2030. Here's Why I'm Buying.",
+      "title_zh": "Prediction: This Consumer Stock Will Beat the S&P 500 Through 2030. Here's Why I'm Buying.",
+      "ts": 1796491202
     },
     {
       "coins": [],
@@ -31,7 +48,55 @@
       "tag": "利多",
       "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
       "title_zh": "道琼斯期货：标准普尔 500 指数跌破支撑，英伟达推迟 10 季度业绩；四只股票处于买入区域",
-      "ts": 1796489659
+      "ts": 1796490343
+    },
+    {
+      "coins": [],
+      "desc": "The U.S. economy seems poised for continued growth in 2027 -- even if there’s a slowdown in AI investment.",
+      "first_seen": 1796493177,
+      "key": "fidelityresearchshows3reasonswhy2027couldbeagoodyearforthestockmarket",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/05/fidelity-research-shows-3-reasons-why-2027-could-be-a-good-year-for-the-stock-market/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Fidelity Research Shows: 3 Reasons Why 2027 Could Be a Good Year for the Stock Market",
+      "title_zh": "Fidelity Research Shows: 3 Reasons Why 2027 Could Be a Good Year for the Stock Market",
+      "ts": 1796490302
+    },
+    {
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "desc": "Bitcoin is hovering near its lowest level since the end of 2023 and Ethereum is at its lowest since the end of 2022. The sell-off is largely driven by recent news that AI could crack the cryptographic systems at the heart of cryptocurrencie",
+      "first_seen": 1796493177,
+      "key": "thebitcoincrashisshowingnosignsofabatingitisnowhoveringaroundthreeyearlows",
+      "kind": "macro",
+      "link": "https://www.ibtimes.com/bitcoin-falls-ai-quantum-crypto-security-fears-3810556?.tsrc=rss",
+      "reason": "利空词: 崩跌、抛售、新低",
+      "score": -4,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "The Bitcoin Crash Is Showing No Signs Of Abating. It Is Now Hovering Around Three-Year Lows.",
+      "title_zh": "The Bitcoin Crash Is Showing No Signs Of Abating. It Is Now Hovering Around Three-Year Lows.",
+      "ts": 1796490226
+    },
+    {
+      "coins": [],
+      "desc": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
+      "first_seen": 1796490477,
+      "key": "rippleceosays2028nolongersoonenoughforquantumsafexrp",
+      "kind": "crypto",
+      "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Decrypt",
+      "tag": "中性",
+      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+      "title_zh": "Ripple首席执行官表示2028年对于量子安全XRP来说“还不够快”",
+      "ts": 1796490062
     },
     {
       "coins": [],
@@ -310,83 +375,6 @@
     },
     {
       "coins": [],
-      "desc": "We just covered the 10 Oversold Dividend Stocks To Buy for 2027 and HF Sinclair Corporation (NYSE:DINO) ranks 6th on our list. Investors are looking for signs that the sharp selloff in US shares is drawing to a close, with the implication t",
-      "first_seen": 1796481225,
-      "key": "hfsinclairabeatendownenergystockwithgrowingshareholderreturns",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/energy/articles/hf-sinclair-beaten-down-energy-141958106.html?.tsrc=rss",
-      "reason": "利多词: 买入；利空词: 抛售（多空相抵）",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "HF Sinclair: A Beaten-Down Energy Stock With Growing Shareholder Returns",
-      "title_zh": "HF Sinclair：遭受重挫的能源股，股东回报不断增长",
-      "ts": 1796480398
-    },
-    {
-      "coins": [],
-      "desc": "We just covered the 10 Oversold Dividend Stocks To Buy for 2027 and UGI Corporation (NYSE:UGI) ranks 7th on our list. Investors are looking for signs that the sharp selloff in US shares is drawing to a close, with the implication that it ma",
-      "first_seen": 1796481225,
-      "key": "ugiadiversifiedenergybusinesswithastrongregionalpresence",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/energy/articles/ugi-diversified-energy-business-strong-141949300.html?.tsrc=rss",
-      "reason": "利多词: 买入；利空词: 抛售（多空相抵）",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "UGI: A Diversified Energy Business With a Strong Regional Presence",
-      "title_zh": "UGI：具有强大区域影响力的多元化能源业务",
-      "ts": 1796480389
-    },
-    {
-      "coins": [],
-      "desc": "We just covered the 10 Oversold Dividend Stocks To Buy for 2027 and Southern Copper Corporation (NYSE:SCCO) ranks 8th on our list. Investors are looking for signs that the sharp selloff in US shares is drawing to a close, with the implicati",
-      "first_seen": 1796481225,
-      "key": "southerncopperistradingatadiscountisnowthetimetobuy",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/southern-copper-trading-discount-now-141942524.html?.tsrc=rss",
-      "reason": "利多词: 买入；利空词: 抛售（多空相抵）",
-      "score": 1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Southern Copper Is Trading at a Discount. Is Now the Time to Buy?",
-      "title_zh": "南方铜业正在打折交易。现在是买入时机吗？",
-      "ts": 1796480382
-    },
-    {
-      "coins": [],
-      "desc": "We just covered the 10 Oversold Dividend Stocks To Buy for 2027 and Pan American Silver Corp. (NYSE:PAAS) ranks 9th on our list. Investors are looking for signs that the sharp selloff in US shares is drawing to a close, with the implication",
-      "first_seen": 1796481225,
-      "key": "panamericansilverabeatendownminerwithexposuretogoldandsilver",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/pan-american-silver-beaten-down-141934822.html?.tsrc=rss",
-      "reason": "利多词: 买入；利空词: 抛售（多空相抵）",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Pan American Silver: A Beaten-Down Miner With Exposure to Gold and Silver",
-      "title_zh": "泛美白银：一家接触黄金和白银的遭受重创的矿工",
-      "ts": 1796480374
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Bitcoin crash leads to Satoshi Nakamoto suffering a paper loss of $91 billion on their BTC holdings since the coin’s peak.",
-      "first_seen": 1796481225,
-      "key": "satoshinakamotogets91billionpoorersincebitcoinspeak",
-      "kind": "macro",
-      "link": "https://www.thestreet.com/crypto/markets/satoshi-nakamoto-gets-91-billion-poorer-since-bitcoins-peak?.tsrc=rss",
-      "reason": "利空词: 崩跌",
-      "score": -1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Satoshi Nakamoto gets $91 billion poorer since Bitcoin's peak",
-      "title_zh": "自比特币巅峰以来，中本聪的资产减少了 910 亿美元",
-      "ts": 1796479699
-    },
-    {
-      "coins": [],
       "desc": "",
       "first_seen": 1796481225,
       "key": "morganstanleysbullsignalwhyeuropeanstockscouldbesetforarebound",
@@ -476,6 +464,21 @@
       "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
       "title_zh": "传奇投资者和 MarketWatch 粉丝沃伦·巴菲特去世后，伯克希尔·哈撒韦公司将面临以下前景",
       "ts": 1796477040
+    },
+    {
+      "coins": [],
+      "desc": "The market might not be as overvalued as we thought, but it’s not all good news",
+      "first_seen": 1796493177,
+      "key": "whyhasthestockmarketsmostfamouspredictorfailed",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "Why has the stock market’s most famous predictor failed?",
+      "title_zh": "Why has the stock market’s most famous predictor failed?",
+      "ts": 1796476440
     }
   ],
   "meta": {
@@ -492,10 +495,10 @@
       "Investing.com 股市": "ok 4",
       "MarketWatch": "ok 3",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 15",
+      "Yahoo Finance": "ok 14",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-05T18:07:59+01:00",
-  "updated_unix": 1796490479
+  "updated": "2026-12-05T18:53:00+01:00",
+  "updated_unix": 1796493180
 }
