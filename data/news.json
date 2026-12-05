@@ -4,21 +4,19 @@
   ],
   "items": [
     {
-      "coins": [
-        "ETH"
-      ],
-      "desc": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
-      "first_seen": 1796505972,
-      "key": "nvidias10qdelayaddstoinvestoranxietyoverhuangtestimony",
-      "kind": "macro",
-      "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "CNBC 头条",
-      "tag": "中性",
-      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-      "title_zh": "Nvidia 的 10 季度延迟加剧了投资者对黄仁勋证词的焦虑",
-      "ts": 1796505516
+      "coins": [],
+      "desc": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
+      "first_seen": 1796508869,
+      "key": "openaianthropicsaytheiraimodelsfoundweaknessesininternetcryptographyasbinanceriv",
+      "kind": "crypto",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+      "reason": "利空词: 疲弱",
+      "score": -2,
+      "source": "The Block",
+      "tag": "利空",
+      "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+      "title_zh": "OpenAI、Anthropic 表示，随着币安、River 移动代币，他们的人工智能模型发现了互联网密码学的弱点",
+      "ts": 1796506288
     },
     {
       "coins": [
@@ -483,7 +481,7 @@
     "count": 30,
     "kept_previous": false,
     "sources": {
-      "CNBC 头条": "ok 14",
+      "CNBC 头条": "ok 13",
       "CNBC 经济": "ok 23",
       "CNBC 金融": "ok 14",
       "CoinDesk": "失败: HTTPError: HTTP Error 429: Too Many Requests",
@@ -497,6 +495,6 @@
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-05T22:26:15+01:00",
-  "updated_unix": 1796505975
+  "updated": "2026-12-05T23:14:29+01:00",
+  "updated_unix": 1796508869
 }
