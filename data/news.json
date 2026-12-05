@@ -4,6 +4,21 @@
   ],
   "items": [
     {
+      "coins": [],
+      "desc": "The fat dividend is one attraction, and the stock's valuation is another.",
+      "first_seen": 1796502851,
+      "key": "pepsicostocklaggedthesp500in2026hereswhyidbuyitbeforetheyearends",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/05/pepsico-stock-lagged-the-sp-500-in-2026-heres-why-id-buy-it-before-the-year-ends/?.tsrc=rss",
+      "reason": "利多词: 买入",
+      "score": 2,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "PepsiCo Stock Lagged the S&P 500 in 2026. Here's Why I'd Buy It Before the Year Ends.",
+      "title_zh": "2026 年，百事可乐股票落后于标准普尔 500 指数。这就是我在年底前买入它的原因。",
+      "ts": 1796500202
+    },
+    {
       "coins": [
         "BTC"
       ],
@@ -49,6 +64,21 @@
       "title": "3 ETFs I'm Loading Up on in 2027 and Holding for the Next 20 Years",
       "title_zh": "我将在 2027 年买入并在未来 20 年持有的 3 只 ETF",
       "ts": 1796498402
+    },
+    {
+      "coins": [],
+      "desc": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
+      "first_seen": 1796502851,
+      "key": "cybersecuritystockssurgenvidiasinksandsalesforcefailstoimpress",
+      "kind": "macro",
+      "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+      "reason": "利多词: 大涨；利空词: 下沉（多空相抵）",
+      "score": 0,
+      "source": "CNBC 头条",
+      "tag": "中性",
+      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "title_zh": "网络安全股飙升，英伟达下跌，Salesforce 未能给人留下深刻印象",
+      "ts": 1796498189
     },
     {
       "coins": [],
@@ -305,38 +335,6 @@
     },
     {
       "coins": [
-        "BTC"
-      ],
-      "desc": "On Saturday, Bitcoin fell some 17% from a day earlier to $42,300, around the lowest point since January 2024, according to CoinDesk data.",
-      "first_seen": 1796490477,
-      "key": "bitcoinplungestonearlythreeyearlowasaiandquantumwarningssparkencryptionfears",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/m/a5ec9f55-807b-33f6-b28e-b0ffd51f2c63/bitcoin-plunges-to-nearly.html?.tsrc=rss",
-      "reason": "利空词: 暴跌、恐慌、新低、警告",
-      "score": -7,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears",
-      "title_zh": "人工智能和量子警告引发加密担忧，比特币跌至近三年低点",
-      "ts": 1796488140
-    },
-    {
-      "coins": [],
-      "desc": "Key TakeawaysCrowdStrike is up 11% in the past month as fears of AI-powered attacks lifted cybersecurity stocks, but it still trails Palo Alto Networks. Its $43.",
-      "first_seen": 1796490477,
-      "key": "crowdstrikeisup11inamonthwhilepaloaltoisup34whichisthebetterbuy",
-      "kind": "macro",
-      "link": "https://www.tikr.com/blog/crowdstrike-is-up-11-in-a-month-while-palo-alto-is-up-34-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261205-6jwm6r64&.tsrc=rss",
-      "reason": "利多词: 买入；利空词: 恐慌（多空相抵）",
-      "score": 1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "CrowdStrike Is Up 11% in a Month While Palo Alto Is Up 34%: Which Is the Better Buy?",
-      "title_zh": "CrowdStrike 一个月内上涨 11%，Palo Alto 上涨 34%：哪个更好？",
-      "ts": 1796487638
-    },
-    {
-      "coins": [
         "ETH"
       ],
       "desc": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
@@ -483,7 +481,7 @@
     "count": 30,
     "kept_previous": false,
     "sources": {
-      "CNBC 头条": "ok 14",
+      "CNBC 头条": "ok 13",
       "CNBC 经济": "ok 23",
       "CNBC 金融": "ok 14",
       "CoinDesk": "失败: HTTPError: HTTP Error 429: Too Many Requests",
@@ -493,10 +491,10 @@
       "Investing.com 股市": "ok 5",
       "MarketWatch": "ok 2",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 16",
+      "Yahoo Finance": "ok 15",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-05T20:40:45+01:00",
-  "updated_unix": 1796499645
+  "updated": "2026-12-05T21:34:12+01:00",
+  "updated_unix": 1796502852
 }
