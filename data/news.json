@@ -4,6 +4,83 @@
   ],
   "items": [
     {
+      "coins": [],
+      "desc": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
+      "first_seen": 1796490477,
+      "key": "rippleceosays2028nolongersoonenoughforquantumsafexrp",
+      "kind": "crypto",
+      "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Decrypt",
+      "tag": "中性",
+      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+      "title_zh": "Ripple首席执行官表示2028年对于量子安全XRP来说“还不够快”",
+      "ts": 1796490062
+    },
+    {
+      "coins": [],
+      "desc": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
+      "first_seen": 1796478493,
+      "key": "dowjonesfuturessp500breakssupportnvidiadelays10qfourstocksinbuyareas",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+      "reason": "利多词: 上涨、买入",
+      "score": 3,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+      "title_zh": "道琼斯期货：标准普尔 500 指数跌破支撑，英伟达推迟 10 季度业绩；四只股票处于买入区域",
+      "ts": 1796489659
+    },
+    {
+      "coins": [],
+      "desc": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
+      "first_seen": 1796490477,
+      "key": "krakenparentpaywardwinsconditionaloccapprovalfornationaltrustbank",
+      "kind": "crypto",
+      "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+      "reason": "利多词: 获批；利空词: 禁令（多空相抵）",
+      "score": 0,
+      "source": "The Block",
+      "tag": "中性",
+      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+      "title_zh": "Kraken 母公司 Payward 获得 OCC 有条件批准成立国家信托银行",
+      "ts": 1796489196
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "On Saturday, Bitcoin fell some 17% from a day earlier to $42,300, around the lowest point since January 2024, according to CoinDesk data.",
+      "first_seen": 1796490477,
+      "key": "bitcoinplungestonearlythreeyearlowasaiandquantumwarningssparkencryptionfears",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/m/a5ec9f55-807b-33f6-b28e-b0ffd51f2c63/bitcoin-plunges-to-nearly.html?.tsrc=rss",
+      "reason": "利空词: 暴跌、恐慌、新低、警告",
+      "score": -7,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears",
+      "title_zh": "人工智能和量子警告引发加密担忧，比特币跌至近三年低点",
+      "ts": 1796488140
+    },
+    {
+      "coins": [],
+      "desc": "Key TakeawaysCrowdStrike is up 11% in the past month as fears of AI-powered attacks lifted cybersecurity stocks, but it still trails Palo Alto Networks. Its $43.",
+      "first_seen": 1796490477,
+      "key": "crowdstrikeisup11inamonthwhilepaloaltoisup34whichisthebetterbuy",
+      "kind": "macro",
+      "link": "https://www.tikr.com/blog/crowdstrike-is-up-11-in-a-month-while-palo-alto-is-up-34-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261205-6jwm6r64&.tsrc=rss",
+      "reason": "利多词: 买入；利空词: 恐慌（多空相抵）",
+      "score": 1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "CrowdStrike Is Up 11% in a Month While Palo Alto Is Up 34%: Which Is the Better Buy?",
+      "title_zh": "CrowdStrike 一个月内上涨 11%，Palo Alto 上涨 34%：哪个更好？",
+      "ts": 1796487638
+    },
+    {
       "coins": [
         "ETH"
       ],
@@ -292,21 +369,6 @@
       "ts": 1796480374
     },
     {
-      "coins": [],
-      "desc": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
-      "first_seen": 1796478493,
-      "key": "dowjonesfuturessp500breakssupportnvidiadelays10qfourstocksinbuyareas",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
-      "reason": "利多词: 上涨、买入",
-      "score": 3,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-      "title_zh": "道琼斯期货：标准普尔 500 指数跌破支撑，英伟达推迟 10 季度业绩；四只股票处于买入区域",
-      "ts": 1796479868
-    },
-    {
       "coins": [
         "BTC"
       ],
@@ -386,40 +448,6 @@
       "ts": 1796478750
     },
     {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Trump Media reportedly paid $25 million on a bitcoin margin call. The loan may still sit near 87% of its collateral.",
-      "first_seen": 1796481225,
-      "key": "trumpmediasbitcoinloanfacesa200millionrisk",
-      "kind": "macro",
-      "link": "https://beincrypto.com/trump-media-margin-call-not-enough/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Trump Media's Bitcoin Loan Faces a $200 Million Risk",
-      "title_zh": "特朗普媒体的比特币贷款面临2亿美元风险",
-      "ts": 1796478077
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Bloomberg News senior executive editor stacy-marie ishmael tells hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend how advances in artificial intelligence and quantum computing are fueling fears about cryptocurrency securit",
-      "first_seen": 1796481225,
-      "key": "bitcoinssecurityfacesatestfromnewtechnology",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/video/bitcoins-security-faces-test-technology-133646375.html?.tsrc=rss",
-      "reason": "利空词: 恐慌",
-      "score": -1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Bitcoin's Security Faces a Test From New Technology",
-      "title_zh": "比特币安全面临新技术考验",
-      "ts": 1796477806
-    },
-    {
       "coins": [],
       "desc": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
       "first_seen": 1796484073,
@@ -448,36 +476,6 @@
       "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
       "title_zh": "传奇投资者和 MarketWatch 粉丝沃伦·巴菲特去世后，伯克希尔·哈撒韦公司将面临以下前景",
       "ts": 1796477040
-    },
-    {
-      "coins": [],
-      "desc": "The market might not be as overvalued as we thought, but it’s not all good news",
-      "first_seen": 1796484073,
-      "key": "whyhasthestockmarketsmostfamouspredictorfailed",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "Why has the stock market’s most famous predictor failed?",
-      "title_zh": "为什么股市最著名的预测者失败了？",
-      "ts": 1796476440
-    },
-    {
-      "coins": [],
-      "desc": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
-      "first_seen": 1796474213,
-      "key": "hormuzdisruptionhascostqatarbillionsandbillionsofdollarsenergyministertellscnbc",
-      "kind": "macro",
-      "link": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "CNBC 头条",
-      "tag": "中性",
-      "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
-      "title_zh": "能源部长告诉 CNBC，霍尔木兹海峡的中断已使卡塔尔损失了“数十亿美元”",
-      "ts": 1796472949
     }
   ],
   "meta": {
@@ -498,6 +496,6 @@
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-05T17:15:18+01:00",
-  "updated_unix": 1796487318
+  "updated": "2026-12-05T18:07:59+01:00",
+  "updated_unix": 1796490479
 }
