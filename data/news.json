@@ -5,6 +5,40 @@
   "items": [
     {
       "coins": [
+        "BTC"
+      ],
+      "desc": "A government warning, a record day of selling and a Tokyo treasury firm have traders asking how low bitcoin can go.",
+      "first_seen": 1796449390,
+      "key": "bitcoincrashesbelow44000inworstweeksinceftx",
+      "kind": "macro",
+      "link": "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-44000-in-worst-week-since-ftx?.tsrc=rss",
+      "reason": "利空词: 崩跌、警告",
+      "score": -3,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Bitcoin crashes below $44,000 in worst week since FTX",
+      "title_zh": "Bitcoin crashes below $44,000 in worst week since FTX",
+      "ts": 1796447450
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
+      "first_seen": 1796449390,
+      "key": "stanchartslashesbitcoinpricetargetsmetaplanetcouldsell320millionofitsbtcandmore",
+      "kind": "crypto",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "The Block",
+      "tag": "中性",
+      "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+      "title_zh": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+      "ts": 1796445060
+    },
+    {
+      "coins": [
         "ETH"
       ],
       "desc": "MARA Holdings has gone through a steep reset in recent years, and with the stock now tied closely to cryptocurrency sentiment, the real question for you is whether today’s market value is still in line with the sales it produces. With such ",
@@ -346,40 +380,6 @@
       "ts": 1796427480
     },
     {
-      "coins": [
-        "ETH"
-      ],
-      "desc": "If you're holding $1 million in cash, you're probably asking whether to buy stocks now or wait. SPY, a fund that tracks the S&P 500, sits about 5% under the record it set in early October, so prices are lower than they were but nobody knows",
-      "first_seen": 1796429463,
-      "key": "buyingspyatoncewon38of47dips",
-      "kind": "macro",
-      "link": "https://www.trefis.com/stock/spy/articles/631316/buying-spy-at-once-won-38-of-47-dips/2026-12-04?.tsrc=rss",
-      "reason": "利多词: 买入",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Buying SPY At Once Won 38 Of 47 Dips",
-      "title_zh": "立即买入 SPY 在 47 次下跌中赢了 38 次",
-      "ts": 1796427371
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Bitcoin crashed to $42,000 on Binance late on Friday, its lowest since early February 2024, as forced selling hit traders who had borrowed to buy the dip.The flush came in two legs inside half an hour. The first, at 22:45 UTC, took bitcoin ",
-      "first_seen": 1796429463,
-      "key": "bitcoincrashesto42klowestsincefebruary2024asleverageddipbuyersgetwipedout",
-      "kind": "macro",
-      "link": "https://cryptonews.com/exclusives/bitcoin-crashes-42000-leveraged-dip-buyers-liquidated/?.tsrc=rss",
-      "reason": "利多词: 买入；利空词: 崩跌、新低",
-      "score": -2,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Bitcoin Crashes to $42K, Lowest Since February 2024, as Leveraged Dip Buyers Get Wiped Out",
-      "title_zh": "由于杠杆买家被淘汰，比特币暴跌至 4.2 万美元，为 2024 年 2 月以来的最低水平",
-      "ts": 1796426842
-    },
-    {
       "coins": [],
       "desc": "The company says senior leaders “failed to set an appropriate tone.”",
       "first_seen": 1796442363,
@@ -486,10 +486,10 @@
       "Investing.com 股市": "ok 5",
       "MarketWatch": "ok 5",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 15",
+      "Yahoo Finance": "ok 14",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-05T04:46:08+01:00",
-  "updated_unix": 1796442368
+  "updated": "2026-12-05T06:43:16+01:00",
+  "updated_unix": 1796449396
 }
