@@ -1,8 +1,24 @@
 {
   "errors": [
-    "CoinDesk: 失败: HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk: 失败: HTTPError: HTTP Error 429: Too Many Requests",
+    "MarketWatch: 失败: HTTPError: HTTP Error 400: Bad Request"
   ],
   "items": [
+    {
+      "coins": [],
+      "desc": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
+      "first_seen": 1796543972,
+      "key": "openaianthropicsaycryptographyhasweaknessesbutfacesnoimmediatethreat",
+      "kind": "crypto",
+      "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "reason": "利空词: 疲弱",
+      "score": -2,
+      "source": "Cointelegraph",
+      "tag": "利空",
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "title_zh": "OpenAI、Anthropic 表示密码学存在弱点，但不会面临直接威胁",
+      "ts": 1796542800
+    },
     {
       "coins": [
         "BTC"
@@ -17,8 +33,25 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market",
-      "title_zh": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market",
+      "title_zh": "随着安全改革和不断增加的损失席卷市场，比特币徘徊在 4.4 万美元附近",
       "ts": 1796537047
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Robert Kiyosaki says he bought Bitcoin at $230,000. Market data shows Bitcoin has never reached that price.",
+      "first_seen": 1796543972,
+      "key": "robertkiyosakicitesabitcoinpurchasepricemarketdatadoesnotsupport",
+      "kind": "macro",
+      "link": "https://beincrypto.com/kiyosaki-bitcoin-purchase-price-market-data/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Robert Kiyosaki Cites a Bitcoin Purchase Price Market Data Does Not Support",
+      "title_zh": "罗伯特清崎引用了市场数据不支持的比特币购买价格",
+      "ts": 1796536889
     },
     {
       "coins": [
@@ -34,7 +67,7 @@
       "source": "Yahoo Finance",
       "tag": "利空",
       "title": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take.",
-      "title_zh": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take.",
+      "title_zh": "比特币的量子恐慌是否被夸大了？ 100,000 美元的复出需要多少钱？",
       "ts": 1796533982
     },
     {
@@ -51,7 +84,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness",
-      "title_zh": "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness",
+      "title_zh": "罗伯特·清崎 (Robert Kiyosaki) 抛售所有加密货币，结束多年的比特币牛市",
       "ts": 1796532919
     },
     {
@@ -66,7 +99,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over That Line 3 Times",
-      "title_zh": "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over That Line 3 Times",
+      "title_zh": "凯文·奥利里 (Kevin O’Leary) 表示，在将每只股票的持股比例限制在 5% 之前，他“被宰了”。一位 66 岁的老人在标准普尔 500 指数基金中拥有 100 万美元，已超过该线 3 次",
       "ts": 1796530980
     },
     {
@@ -98,7 +131,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?",
-      "title_zh": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?",
+      "title_zh": "以太坊能否成为抵御量子威胁的最佳选择之一？",
       "ts": 1796528774
     },
     {
@@ -130,7 +163,7 @@
       "source": "Yahoo Finance",
       "tag": "利空",
       "title": "Bitcoin Plunges Below $51,000 on Quantum Fears as Developers Race to Draft Defenses by January",
-      "title_zh": "Bitcoin Plunges Below $51,000 on Quantum Fears as Developers Race to Draft Defenses by January",
+      "title_zh": "由于开发商竞相在一月份起草防御措施，比特币因量子恐惧而跌破 51,000 美元",
       "ts": 1796527805
     },
     {
@@ -341,23 +374,6 @@
       "ts": 1796508441
     },
     {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Bitcoin fell to $40,833 on Binance at 13:09 UTC on Saturday, December 5, its lowest price since January 2024, before recovering to $43,289 by 21:08 UTC.The drop follows a US government statement on advances in cryptography and a call by nin",
-      "first_seen": 1796511616,
-      "key": "bitcoinfallsto40833itslowestpricesincejanuary2024",
-      "kind": "macro",
-      "link": "https://cryptonews.com/exclusives/bitcoin-falls-40833-lowest-since-january-2024/?.tsrc=rss",
-      "reason": "利多词: 回升；利空词: 下跌、新低",
-      "score": -6,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Bitcoin Falls to $40,833, Its Lowest Price Since January 2024",
-      "title_zh": "比特币跌至 40,833 美元，为 2024 年 1 月以来的最低价格",
-      "ts": 1796506530
-    },
-    {
       "coins": [],
       "desc": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
       "first_seen": 1796508869,
@@ -465,23 +481,6 @@
       "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
       "title_zh": "如果人工智能帮助攻击你的公司，谁来付钱？大公司并不真正了解",
       "ts": 1796486462
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
-      "first_seen": 1796487314,
-      "key": "bitcointradesbelow41000cutinhalfinonemonthfromaiencryptionfears",
-      "kind": "macro",
-      "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-      "reason": "利空词: 恐慌",
-      "score": -2,
-      "source": "CNBC 头条",
-      "tag": "利空",
-      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-      "title_zh": "比特币交易价格跌破 41,000 美元，一个月内因人工智能加密担忧减半",
-      "ts": 1796484215
     }
   ],
   "meta": {
@@ -496,12 +495,12 @@
       "Decrypt": "ok 37",
       "Investing.com 加密": "ok 10",
       "Investing.com 股市": "ok 2",
-      "MarketWatch": "ok 2",
+      "MarketWatch": "失败: HTTPError: HTTP Error 400: Bad Request",
       "The Block": "ok 20",
       "Yahoo Finance": "ok 20",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-06T07:42:58+01:00",
-  "updated_unix": 1796539378
+  "updated": "2026-12-06T08:59:37+01:00",
+  "updated_unix": 1796543977
 }
