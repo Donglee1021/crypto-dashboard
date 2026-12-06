@@ -5,6 +5,53 @@
   "items": [
     {
       "coins": [],
+      "desc": "Kevin O'Leary caps every stock at 5% of a portfolio and every sector at 20%. An S&P 500 index fund is over both lines. Here is the math on $1 million at 66.",
+      "first_seen": 1796532535,
+      "key": "kevinolearysayshegotslaughteredbeforehecappedeverystockat5a66yearoldwith1million",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/2026/12/05/kevin-oleary-says-he-got-slaughtered-before-he-capped-every-stock-at-5-a-66-year-old-with-1-million-in-an-sp-500-index-fund-is-over-that-line-3-times/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over That Line 3 Times",
+      "title_zh": "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over That Line 3 Times",
+      "ts": 1796530980
+    },
+    {
+      "coins": [],
+      "desc": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
+      "first_seen": 1796478493,
+      "key": "dowjonesfuturessp500breakssupportnvidiadelays10qfourstocksinbuyareas",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+      "reason": "利多词: 上涨、买入",
+      "score": 3,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+      "title_zh": "道琼斯期货：标准普尔 500 指数跌破支撑，英伟达推迟 10 季度业绩；四只股票处于买入区域",
+      "ts": 1796528840
+    },
+    {
+      "coins": [
+        "ETH"
+      ],
+      "desc": "Fears about quantum computing are pushing blockchains to rethink the digital locks that protect their coins. Ethereum started early, but its biggest test is still ahead.",
+      "first_seen": 1796532535,
+      "key": "couldethereumbeamongthebestbetstosurvivethequantumthreat",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/05/could-ethereum-be-among-the-best-bets-to-survive-the-quantum-threat/?.tsrc=rss",
+      "reason": "利空词: 恐慌",
+      "score": -1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?",
+      "title_zh": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?",
+      "ts": 1796528774
+    },
+    {
+      "coins": [],
       "desc": "Ripple just moved up its deadline for protecting the XRP Ledger from quantum computers. That sounds like an edge, but the same risk hangs over most of crypto.",
       "first_seen": 1796528604,
       "key": "isxrpsquantumsafeupgradeplanareasontobuyit",
@@ -17,6 +64,23 @@
       "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It?",
       "title_zh": "XRP 的量子安全升级计划是购买它的理由吗？",
       "ts": 1796528120
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Quick Read Bitcoin Core developers are accelerating plans to protect the network against potential threats from quantum computing. The concern is that sufficiently powerful quantum computers could eventually break the cryptography used to s",
+      "first_seen": 1796532535,
+      "key": "bitcoinplungesbelow51000onquantumfearsasdevelopersracetodraftdefensesbyjanuary",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-below-51-000-033005860.html?.tsrc=rss",
+      "reason": "利空词: 暴跌、恐慌",
+      "score": -4,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Bitcoin Plunges Below $51,000 on Quantum Fears as Developers Race to Draft Defenses by January",
+      "title_zh": "Bitcoin Plunges Below $51,000 on Quantum Fears as Developers Race to Draft Defenses by January",
+      "ts": 1796527805
     },
     {
       "coins": [],
@@ -32,21 +96,6 @@
       "title": "Elon Musk has Tesla and SpaceX investors facing a big decision",
       "title_zh": "埃隆·马斯克让特斯拉和 SpaceX 投资者面临重大决定",
       "ts": 1796527020
-    },
-    {
-      "coins": [],
-      "desc": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
-      "first_seen": 1796478493,
-      "key": "dowjonesfuturessp500breakssupportnvidiadelays10qfourstocksinbuyareas",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
-      "reason": "利多词: 上涨、买入",
-      "score": 3,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-      "title_zh": "道琼斯期货：标准普尔 500 指数跌破支撑，英伟达推迟 10 季度业绩；四只股票处于买入区域",
-      "ts": 1796526890
     },
     {
       "coins": [
@@ -308,21 +357,6 @@
       "ts": 1796504015
     },
     {
-      "coins": [],
-      "desc": "The fat dividend is one attraction, and the stock's valuation is another.",
-      "first_seen": 1796502851,
-      "key": "pepsicostocklaggedthesp500in2026hereswhyidbuyitbeforetheyearends",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/05/pepsico-stock-lagged-the-sp-500-in-2026-heres-why-id-buy-it-before-the-year-ends/?.tsrc=rss",
-      "reason": "利多词: 买入",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "PepsiCo Stock Lagged the S&P 500 in 2026. Here's Why I'd Buy It Before the Year Ends.",
-      "title_zh": "2026 年，百事可乐股票落后于标准普尔 500 指数。这就是我在年底前买入它的原因。",
-      "ts": 1796500202
-    },
-    {
       "coins": [
         "BTC"
       ],
@@ -341,21 +375,6 @@
     },
     {
       "coins": [],
-      "desc": "A total market fund, a tech fund, and a Treasury bill fund each do different jobs. Here's what each might and might not do.",
-      "first_seen": 1796499642,
-      "key": "3etfsimloadinguponin2027andholdingforthenext20years",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/05/3-etfs-loading-up-on-2027-holding-for-next-20-years/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "3 ETFs I'm Loading Up on in 2027 and Holding for the Next 20 Years",
-      "title_zh": "我将在 2027 年买入并在未来 20 年持有的 3 只 ETF",
-      "ts": 1796498402
-    },
-    {
-      "coins": [],
       "desc": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
       "first_seen": 1796502851,
       "key": "cybersecuritystockssurgenvidiasinksandsalesforcefailstoimpress",
@@ -368,21 +387,6 @@
       "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
       "title_zh": "网络安全股飙升，英伟达下跌，Salesforce 未能给人留下深刻印象",
       "ts": 1796498189
-    },
-    {
-      "coins": [],
-      "desc": "When stock prices plunge, the secret isn't outsmarting the market; it's staying consistent.",
-      "first_seen": 1796499642,
-      "key": "ifthestockmarketcrashesimstickingwiththissimpleinvestingstrategy",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/05/if-the-stock-market-crashes-im-sticking-with-this-simple-investing-strategy/?.tsrc=rss",
-      "reason": "利空词: 暴跌、崩跌",
-      "score": -3,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "If the Stock Market Crashes, I'm Sticking With This Simple Investing Strategy.",
-      "title_zh": "如果股市崩盘，我会坚持这个简单的投资策略。",
-      "ts": 1796497502
     },
     {
       "coins": [],
@@ -497,6 +501,6 @@
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-06T04:43:27+01:00",
-  "updated_unix": 1796528607
+  "updated": "2026-12-06T05:48:57+01:00",
+  "updated_unix": 1796532537
 }
