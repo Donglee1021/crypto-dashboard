@@ -4,6 +4,51 @@
   ],
   "items": [
     {
+      "coins": [],
+      "desc": "Futures opened with Nvidia accounting adding to stock market concerns. 23-hour trading starting Sunday night.",
+      "first_seen": 1796600124,
+      "key": "dowjonesfuturesrisewithnvidiainfocus23hourtradingbegins",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-rise-with.html?.tsrc=rss",
+      "reason": "利多词: 上升",
+      "score": 2,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins.",
+      "title_zh": "道琼斯期货上涨，英伟达成为焦点。 23小时交易开始。",
+      "ts": 1796599615
+    },
+    {
+      "coins": [],
+      "desc": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
+      "first_seen": 1796600124,
+      "key": "cryptofightsbackdidaifindasecretnsabackdoorhodlersdigest",
+      "kind": "crypto",
+      "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Cointelegraph",
+      "tag": "中性",
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+      "title_zh": "加密货币反击！ AI 是否发现了 NSA 的秘密后门？霍德勒文摘",
+      "ts": 1796599098
+    },
+    {
+      "coins": [],
+      "desc": "Crypto rebounded after reassurances from leading AI developers eased fears about quantum security, but risks remain.",
+      "first_seen": 1796600124,
+      "key": "cryptomarkettodaydec6cryptorallyasopenaiandanthropiccalmcryptosecurityfears",
+      "kind": "macro",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/?.tsrc=rss",
+      "reason": "利多词: 反弹/上涨、反弹；利空词: 恐慌（多空相抵）",
+      "score": 1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears",
+      "title_zh": "今日加密货币市场，12 月 6 日：OpenAI 和 Anthropic Calm 加密安全担忧引发加密货币反弹",
+      "ts": 1796597865
+    },
+    {
       "coins": [
         "BTC"
       ],
@@ -49,21 +94,6 @@
       "title": "Prediction: Here's Where I Expect the Stock Market to Finish 2027",
       "title_zh": "预测：我预计 2027 年股市走势如下",
       "ts": 1796596022
-    },
-    {
-      "coins": [],
-      "desc": "Nvidia accounting adds to stock market concerns with 23-hour trading starting Sunday night.",
-      "first_seen": 1796567175,
-      "key": "dowjonesfuturesduewithnvidiaaccountinginfocus23hourtradingbeginstonight",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
-      "title_zh": "道琼斯期货到期，英伟达会计成为焦点。 23 小时交易今晚开始。",
-      "ts": 1796595762
     },
     {
       "coins": [],
@@ -449,38 +479,6 @@
       "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
       "title_zh": "这个 a16z 支持的项目表示，它可以通过笔记本电脑保护比特币免受量子攻击",
       "ts": 1796572863
-    },
-    {
-      "coins": [],
-      "desc": "",
-      "first_seen": 1796573134,
-      "key": "xrpclimbs10inagreenday",
-      "kind": "crypto",
-      "link": "https://www.investing.com/news/cryptocurrency-news/xrp-climbs-10-in-a-green-day-5069669",
-      "reason": "利多词: 攀升",
-      "score": 2,
-      "source": "Investing.com 加密",
-      "tag": "利多",
-      "title": "XRP Climbs 10% In a Green Day",
-      "title_zh": "XRP 在绿日上涨 10%",
-      "ts": 1796570886
-    },
-    {
-      "coins": [
-        "ETH"
-      ],
-      "desc": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
-      "first_seen": 1796573134,
-      "key": "tornadocashuserstoldtocalmlywithdrawfundsasethereumfoundationflagsbn254flaw",
-      "kind": "crypto",
-      "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Decrypt",
-      "tag": "中性",
-      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-      "title_zh": "以太坊基金会标记 BN254 缺陷，龙卷风现金用户被告知“冷静”提取资金",
-      "ts": 1796570300
     }
   ],
   "meta": {
@@ -495,12 +493,12 @@
       "Decrypt": "ok 37",
       "Investing.com 加密": "ok 10",
       "Investing.com 股市": "ok 3",
-      "MarketWatch": "ok 2",
+      "MarketWatch": "ok 1",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 17",
+      "Yahoo Finance": "ok 18",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-06T23:51:40+01:00",
-  "updated_unix": 1796597500
+  "updated": "2026-12-07T00:35:26+01:00",
+  "updated_unix": 1796600126
 }
