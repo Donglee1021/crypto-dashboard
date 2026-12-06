@@ -4,6 +4,100 @@
   ],
   "items": [
     {
+      "coins": [],
+      "desc": "Ripple just moved up its deadline for protecting the XRP Ledger from quantum computers. That sounds like an edge, but the same risk hangs over most of crypto.",
+      "first_seen": 1796528604,
+      "key": "isxrpsquantumsafeupgradeplanareasontobuyit",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/05/is-xrp-s-quantum-fix-a-reason-to-buy-it/?.tsrc=rss",
+      "reason": "利多词: 上调评级、买入",
+      "score": 4,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It?",
+      "title_zh": "XRP 的量子安全升级计划是购买它的理由吗？",
+      "ts": 1796528120
+    },
+    {
+      "coins": [],
+      "desc": "Elon Musk has a decision ahead that could leave a lasting mark on Wall Street.",
+      "first_seen": 1796528604,
+      "key": "elonmuskhasteslaandspacexinvestorsfacingabigdecision",
+      "kind": "macro",
+      "link": "https://www.thestreet.com/investing/stocks/elon-musk-has-tesla-and-spacex-investors-facing-a-big-decision?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Elon Musk has Tesla and SpaceX investors facing a big decision",
+      "title_zh": "埃隆·马斯克让特斯拉和 SpaceX 投资者面临重大决定",
+      "ts": 1796527020
+    },
+    {
+      "coins": [],
+      "desc": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
+      "first_seen": 1796478493,
+      "key": "dowjonesfuturessp500breakssupportnvidiadelays10qfourstocksinbuyareas",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+      "reason": "利多词: 上涨、买入",
+      "score": 3,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+      "title_zh": "道琼斯期货：标准普尔 500 指数跌破支撑，英伟达推迟 10 季度业绩；四只股票处于买入区域",
+      "ts": 1796526890
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Bitcoin has fallen by more than 40% since early September, while this AI-focused cryptocurrency has soared nearly 30%. But there's more to this story.",
+      "first_seen": 1796528604,
+      "key": "thisaicryptobeatbitcoinoverthepast90daysbutdoesthatmakeitabuy",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/05/this-ai-crypto-beat-bitcoin-over-the-past-90-days-but-does-that-make-it-a-buy/?.tsrc=rss",
+      "reason": "利多词: 飙升、买入；利空词: 下跌",
+      "score": 2,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy?",
+      "title_zh": "这个人工智能加密货币在过去 90 天内击败了比特币。但这是否值得买入？",
+      "ts": 1796525942
+    },
+    {
+      "coins": [],
+      "desc": "With the Nasdaq around 12% below its record, a first $1,000 can still go to work for about 43 cents a year in fees.",
+      "first_seen": 1796528604,
+      "key": "thebestindexfundstobuywithyourfirst1000in2027",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/05/the-best-index-funds-to-buy-with-your-first-usd1-000-in-2027/?.tsrc=rss",
+      "reason": "利多词: 买入",
+      "score": 2,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "The Best Index Funds to Buy With Your First $1,000 in 2027",
+      "title_zh": "2027 年首个 1,000 美元最值得购买的指数基金",
+      "ts": 1796525822
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Quick Read – Mark Cuban says Bitcoin and much of the crypto industry have \"lost their way,\" arguing that the technology has failed to deliver the everyday applications he once expected. – Cuban still holds millions in digital assets, but...",
+      "first_seen": 1796528604,
+      "key": "markcubansoldmostofhiscryptoandsaysbitcoinhaslostitswaybuthestillholdsmillions",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/mark-cuban-sold-most-crypto-023006223.html?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Mark Cuban Sold Most of His Crypto and Says Bitcoin Has Lost Its Way. But He Still Holds Millions",
+      "title_zh": "马克·库班卖掉了他的大部分加密货币，并表示比特币已经迷失了方向。但他仍然拥有数百万美元",
+      "ts": 1796524206
+    },
+    {
       "coins": [
         "BTC"
       ],
@@ -36,21 +130,6 @@
       "title": "Bitcoin’s 4-Year Cycle Looks Intact: How Low Could BTC Go Next?",
       "title_zh": "比特币的四年周期看起来完好无损：比特币接下来会跌到多低？",
       "ts": 1796520117
-    },
-    {
-      "coins": [],
-      "desc": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
-      "first_seen": 1796478493,
-      "key": "dowjonesfuturessp500breakssupportnvidiadelays10qfourstocksinbuyareas",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
-      "reason": "利多词: 上涨、买入",
-      "score": 3,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-      "title_zh": "道琼斯期货：标准普尔 500 指数跌破支撑，英伟达推迟 10 季度业绩；四只股票处于买入区域",
-      "ts": 1796518468
     },
     {
       "coins": [],
@@ -307,21 +386,6 @@
     },
     {
       "coins": [],
-      "desc": "Two crypto stakes cost almost exactly the same, and both have been battered this past month. But one coin's supply keeps swelling faster while the other has the ETF cash behind it. Which dilution risk matters more by 2031?",
-      "first_seen": 1796499642,
-      "key": "1000xrpor16500dogecoinwhichcouldbeworthmoreby2031",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/05/1000-xrp-or-16500-dogecoin-which-could-be-worth-more-by-2031/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "1,000 XRP or 16,500 Dogecoin: Which Could Be Worth More by 2031?",
-      "title_zh": "1,000 XRP 或 16,500 狗狗币：到 2031 年，哪个更值钱？",
-      "ts": 1796497415
-    },
-    {
-      "coins": [],
       "desc": "",
       "first_seen": 1796499642,
       "key": "openaianthropicspeedupeffortstopreventcryptographyattacks",
@@ -334,38 +398,6 @@
       "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
       "title_zh": "OpenAI 和 Anthropic 加快努力防止加密攻击",
       "ts": 1796496504
-    },
-    {
-      "coins": [],
-      "desc": "The Nvidia rally is mostly gone. Here's what it means for Cerebras investors.",
-      "first_seen": 1796496118,
-      "key": "whycerebrassystemsstocksurgedthisweek",
-      "kind": "macro",
-      "link": "https://www.fool.com/coverage/market-movers/2026/12/05/why-cerebras-systems-stock-surged-this-week/?.tsrc=rss",
-      "reason": "利多词: 大涨、反弹/上涨",
-      "score": 3,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Why Cerebras Systems Stock Surged This Week",
-      "title_zh": "为什么 Cerebras Systems 股票本周飙升",
-      "ts": 1796494572
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Bitcoin (CRYPTO: $BTC) fell as low as $40,906.74 early Saturday, before recovering to trade back above $42,000. The...",
-      "first_seen": 1796496118,
-      "key": "bitcoinbrieflyfallsbelow41000downabout50inamonthonaiencryptionfears",
-      "kind": "macro",
-      "link": "https://www.cryptoprowl.com/releases/bitcoin-briefly-falls-below-41000-down-about-50-in-a-month-on-ai-encryption-fears-8243?.tsrc=rss",
-      "reason": "利多词: 回升；利空词: 下跌、恐慌",
-      "score": -5,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears",
-      "title_zh": "由于人工智能加密担忧，比特币短暂跌破 41,000 美元，一个月内下跌约 50%",
-      "ts": 1796494560
     },
     {
       "coins": [],
@@ -445,38 +477,6 @@
       "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
       "title_zh": "比特币交易价格跌破 41,000 美元，一个月内因人工智能加密担忧减半",
       "ts": 1796484215
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "first_seen": 1796484073,
-      "key": "hereswhathappenedincryptotoday",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Cointelegraph",
-      "tag": "中性",
-      "title": "Here’s what happened in crypto today",
-      "title_zh": "这是今天加密货币领域发生的事情",
-      "ts": 1796481060
-    },
-    {
-      "coins": [],
-      "desc": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
-      "first_seen": 1796525175,
-      "key": "binanceannouncespostquantumupgradeforblockchainsecurity",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "利多词: 上调评级",
-      "score": 2,
-      "source": "Cointelegraph",
-      "tag": "利多",
-      "title": "Binance announces post-quantum upgrade for blockchain security",
-      "title_zh": "币安宣布对区块链安全进行后量子升级",
-      "ts": 1796480580
     }
   ],
   "meta": {
@@ -493,10 +493,10 @@
       "Investing.com 股市": "ok 3",
       "MarketWatch": "ok 2",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 17",
+      "Yahoo Finance": "ok 19",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-06T03:46:15+01:00",
-  "updated_unix": 1796525175
+  "updated": "2026-12-06T04:43:27+01:00",
+  "updated_unix": 1796528607
 }
