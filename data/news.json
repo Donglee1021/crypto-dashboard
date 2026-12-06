@@ -5,6 +5,87 @@
   "items": [
     {
       "coins": [],
+      "desc": "Nvidia accounting adds to stock market concerns with 23-hour trading starting Sunday night.",
+      "first_seen": 1796567175,
+      "key": "dowjonesfuturesduewithnvidiaaccountinginfocus23hourtradingbeginstonight",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
+      "title_zh": "道琼斯期货到期，英伟达会计成为焦点。 23 小时交易今晚开始。",
+      "ts": 1796580540
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Key TakeawaysBitcoin briefly fell below $41,000 on Saturday, Dec. 5, well under the $49,912 in cash Riot Platforms spent to mine each coin in the second quarter.",
+      "first_seen": 1796581454,
+      "key": "riotscosttomineabitcoinwas49912bitcoinjustfellintothe40ks",
+      "kind": "macro",
+      "link": "https://www.tikr.com/blog/riots-cost-to-mine-a-bitcoin-was-49912-bitcoin-just-fell-into-the-40ks?ref=yahoofinance&tlnk=yf-261206-2hx5f2v7&.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Riot’s Cost to Mine a Bitcoin Was $49,912. Bitcoin Just Fell Into the $40Ks",
+      "title_zh": "Riot 开采比特币的成本为 49,912 美元。比特币刚刚跌破 4 万美元",
+      "ts": 1796579431
+    },
+    {
+      "coins": [],
+      "desc": "Warren Buffett was one of the greatest stock pickers in history, but he knew how hard it was. See why he recommended S&P 500 index funds.",
+      "first_seen": 1796581454,
+      "key": "buffettsbethistoryshowswhyitssohardforprofessionalstockpickerstobeatthesp500",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/06/buffett-s-bet-history-shows-why-it-s-so-hard-for-professional-stock-pickers-to-beat-the-s-and-p-500/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Buffett's Bet: History Shows Why It's So Hard for Professional Stock Pickers to Beat the S&P 500",
+      "title_zh": "巴菲特的赌注：历史表明为什么专业选股者很难击败标准普尔 500 指数",
+      "ts": 1796578982
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Shark Tank investor Kevin O’Leary says a growing number of institutions are wary of one risk to Bitcoin.",
+      "first_seen": 1796581454,
+      "key": "kevinolearysaysbitcoinnotgoingtozerotomorrow",
+      "kind": "macro",
+      "link": "https://www.thestreet.com/crypto/markets/kevin-oleary-says-bitcoin-not-going-to-zero-tomorrow?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Kevin O'Leary says Bitcoin not going to zero tomorrow",
+      "title_zh": "凯文·奥利里表示比特币明天不会归零",
+      "ts": 1796578649
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Standard Chartered called the bottom, then watched Bitcoin crash straight through it. With ETF money fleeing, quantum fears spreading, and the Fed tightening, the bank's new forecast faces a brutal test before the year ends.",
+      "first_seen": 1796581454,
+      "key": "standardcharteredhalveditsbitcoinpricetargetcanbtcreach100000by2027",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/06/standard-chartered-halved-its-bitcoin-price-target-can-btc-reach-100000-by-2027/?.tsrc=rss",
+      "reason": "利空词: 崩跌、禁令、恐慌",
+      "score": -3,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Standard Chartered Halved Its Bitcoin Price Target: Can BTC Reach $100,000 by 2027?",
+      "title_zh": "渣打银行将比特币价格目标减半：2027年比特币能否达到10万美元？",
+      "ts": 1796578396
+    },
+    {
+      "coins": [],
       "desc": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
       "first_seen": 1796578651,
       "key": "dontsleeponthestockmarkettodaytradingwillgoonfor23hours",
@@ -100,21 +181,6 @@
       "title": "Strategy Trades at a 37% Discount to Its Bitcoin. Saylor Says It “Could Do Nothing for Three Years”",
       "title_zh": "Strategy 的交易价格比其比特币低 37%。塞勒称“三年内什么也做不了”",
       "ts": 1796574073
-    },
-    {
-      "coins": [],
-      "desc": "Nvidia accounting adds to stock market concerns with 23-hour trading starting Sunday night.",
-      "first_seen": 1796567175,
-      "key": "dowjonesfuturesduewithnvidiaaccountinginfocus23hourtradingbeginstonight",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
-      "title_zh": "道琼斯期货到期，英伟达会计成为焦点。 23 小时交易今晚开始。",
-      "ts": 1796573659
     },
     {
       "coins": [
@@ -306,23 +372,6 @@
       "coins": [
         "BTC"
       ],
-      "desc": "Bitcoin halted a four-day slide of nearly 30% that saw the original cryptocurrency tumble to almost a three-year low amid concerns that artificial intelligence and quantum computing could threaten the future of digital asset security.",
-      "first_seen": 1796576033,
-      "key": "bitcoinsteadiesafterreassurancesoveraiencryptionthreats",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-steadies-reassurances-over-ai-142408975.html?.tsrc=rss",
-      "reason": "利空词: 大跌、下滑",
-      "score": -2,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
-      "title_zh": "在人工智能加密威胁得到保证后，比特币稳定",
-      "ts": 1796567048
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "first_seen": 1796570143,
       "key": "hereswhathappenedincryptotoday",
@@ -367,23 +416,6 @@
       "ts": 1796566080
     },
     {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Key TakeawaysMark Cuban said on X that the crypto apps he expected smart contracts to create “never happened,” as bitcoin fell to its lowest price since January 2024 and Coinbase hit a 52-week low. Without those apps, Coinbase stays tied to",
-      "first_seen": 1796576033,
-      "key": "markcubanadmitsiwaswrongoncryptothatsaproblemforcoinbasesgrowthbeyondtrading",
-      "kind": "macro",
-      "link": "https://www.tikr.com/blog/mark-cuban-admits-i-was-wrong-on-crypto-thats-a-problem-for-coinbases-growth-beyond-trading?ref=yahoofinance&tlnk=yf-261206-wr62333p&.tsrc=rss",
-      "reason": "利空词: 新低",
-      "score": -1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Mark Cuban Admits “I Was Wrong” on Crypto. That’s a Problem for Coinbase’s Growth Beyond Trading",
-      "title_zh": "马克·库班承认在加密货币问题上“我错了”。这是 Coinbase 在交易之外发展的一个问题",
-      "ts": 1796565915
-    },
-    {
       "coins": [],
       "desc": "Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. Here's how it works and what it can do.",
       "first_seen": 1796567175,
@@ -397,21 +429,6 @@
       "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
       "title_zh": "什么是亚马逊尔格？为编码而构建的开放权重人工智能模型",
       "ts": 1796565662
-    },
-    {
-      "coins": [],
-      "desc": "A chaotic but increasingly familiar pattern is emerging around some of the biggest breakthroughs in artificial intelligence:",
-      "first_seen": 1796567175,
-      "key": "aisgrowingcrywolfproblemstrikesagainasencryptionfearsspark200bcryptorout",
-      "kind": "macro",
-      "link": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
-      "reason": "利空词: 恐慌",
-      "score": -2,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
-      "title_zh": "加密担忧引发 200B 美元加密货币溃败，人工智能日益严重的“狼来了”问题再次出现",
-      "ts": 1796565607
     },
     {
       "coins": [],
@@ -442,21 +459,6 @@
       "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
       "title_zh": "股市面临两大令人头疼的问题：新的人工智能疑虑和美联储的下一个利率决定",
       "ts": 1796565600
-    },
-    {
-      "coins": [],
-      "desc": "The long-term average return of 9.98% could make you a millionaire.",
-      "first_seen": 1796567175,
-      "key": "whatifyouonlyearnthestockmarketsaveragereturnyoucouldstillgetrichheresthemath",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/06/what-if-you-only-earn-the-stock-market-s-average-return-you-could-still-get-rich-here-s-the-math/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "What If You \"Only\" Earn the Stock Market's Average Return? You Could Still Get Rich. Here's the Math.",
-      "title_zh": "如果你“只”赚取股市的平均回报怎么办？你仍然可以致富。这是数学。",
-      "ts": 1796563862
     },
     {
       "coins": [],
@@ -492,6 +494,6 @@
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-06T18:37:34+01:00",
-  "updated_unix": 1796578654
+  "updated": "2026-12-06T19:24:17+01:00",
+  "updated_unix": 1796581457
 }
