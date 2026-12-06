@@ -5,6 +5,55 @@
   "items": [
     {
       "coins": [],
+      "desc": "Earnings are due from Adobe and Broadcom this week.",
+      "first_seen": 1796560187,
+      "key": "analystsseerecordsp500earningsnextyearbuthistoryshowstheytendtooverestimategrowt",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+      "title_zh": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+      "ts": 1796558400
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Elon Musk backs Bitcoin security as a quantum-proof test succeeds and the price falls 26% in a week. All you need to know.",
+      "first_seen": 1796560187,
+      "key": "elonmuskagreesbitcoinisextremelysafefromquantumandaiencryptionrisk",
+      "kind": "macro",
+      "link": "https://beincrypto.com/elon-musk-bitcoin-security-quantum-proof-test/?.tsrc=rss",
+      "reason": "利空词: 下跌",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Elon Musk Agrees Bitcoin is ‘Extremely Safe’ From Quantum and AI Encryption Risk",
+      "title_zh": "Elon Musk Agrees Bitcoin is ‘Extremely Safe’ From Quantum and AI Encryption Risk",
+      "ts": 1796558114
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+      "first_seen": 1796560187,
+      "key": "aifoundcryptographyweaknessesnotanimmediatethreatsayanthropicandopenai",
+      "kind": "crypto",
+      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+      "reason": "利空词: 疲弱、亏损",
+      "score": -3,
+      "source": "Decrypt",
+      "tag": "利空",
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "title_zh": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "ts": 1796557078
+    },
+    {
+      "coins": [],
       "desc": "December is usually one of the strongest months for the market; does this November change that?",
       "first_seen": 1796556990,
       "key": "stocksjusthadtheirworstnovembersince2008hereswhathistorysayshappensindecember",
@@ -311,38 +360,6 @@
     },
     {
       "coins": [],
-      "desc": "Ripple just moved up its deadline for protecting the XRP Ledger from quantum computers. That sounds like an edge, but the same risk hangs over most of crypto.",
-      "first_seen": 1796528604,
-      "key": "isxrpsquantumsafeupgradeplanareasontobuyit",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/05/is-xrp-s-quantum-fix-a-reason-to-buy-it/?.tsrc=rss",
-      "reason": "利多词: 上调评级、买入",
-      "score": 4,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It?",
-      "title_zh": "XRP 的量子安全升级计划是购买它的理由吗？",
-      "ts": 1796528120
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Quick Read Bitcoin Core developers are accelerating plans to protect the network against potential threats from quantum computing. The concern is that sufficiently powerful quantum computers could eventually break the cryptography used to s",
-      "first_seen": 1796532535,
-      "key": "bitcoinplungesbelow51000onquantumfearsasdevelopersracetodraftdefensesbyjanuary",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-below-51-000-033005860.html?.tsrc=rss",
-      "reason": "利空词: 暴跌、恐慌",
-      "score": -4,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Bitcoin Plunges Below $51,000 on Quantum Fears as Developers Race to Draft Defenses by January",
-      "title_zh": "由于开发商竞相在一月份起草防御措施，比特币因量子恐惧而跌破 51,000 美元",
-      "ts": 1796527805
-    },
-    {
-      "coins": [],
       "desc": "",
       "first_seen": 1796517092,
       "key": "these4driverswillsupporteuropeanstocksin2027hsbc",
@@ -466,21 +483,6 @@
       "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
       "title_zh": "Ripple首席执行官表示2028年对于量子安全XRP来说“还不够快”",
       "ts": 1796490062
-    },
-    {
-      "coins": [],
-      "desc": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
-      "first_seen": 1796490477,
-      "key": "krakenparentpaywardwinsconditionaloccapprovalfornationaltrustbank",
-      "kind": "crypto",
-      "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
-      "reason": "利多词: 获批；利空词: 禁令（多空相抵）",
-      "score": 0,
-      "source": "The Block",
-      "tag": "中性",
-      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
-      "title_zh": "Kraken 母公司 Payward 获得 OCC 有条件批准成立国家信托银行",
-      "ts": 1796489196
     }
   ],
   "meta": {
@@ -497,10 +499,10 @@
       "Investing.com 股市": "ok 2",
       "MarketWatch": "ok 2",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 18",
+      "Yahoo Finance": "ok 17",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-06T12:36:32+01:00",
-  "updated_unix": 1796556992
+  "updated": "2026-12-06T13:29:49+01:00",
+  "updated_unix": 1796560189
 }
