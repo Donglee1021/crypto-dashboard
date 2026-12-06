@@ -5,6 +5,68 @@
   "items": [
     {
       "coins": [],
+      "desc": "December is usually one of the strongest months for the market; does this November change that?",
+      "first_seen": 1796556990,
+      "key": "stocksjusthadtheirworstnovembersince2008hereswhathistorysayshappensindecember",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/06/stocks-just-had-their-worst-november-since-2008-here-s-what-history-says-happens-in-december/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Stocks Just Had Their Worst November Since 2008. Here's What History Says Happens in December.",
+      "title_zh": "股市刚刚经历了自 2008 年以来最糟糕的 11 月。以下是历史记载的 12 月发生的情况。",
+      "ts": 1796555522
+    },
+    {
+      "coins": [],
+      "desc": "Broadcom earnings and the Federal Reserve's December rate-setting decision will pull focus this week.",
+      "first_seen": 1796556990,
+      "key": "ahigherstakesfedmeetingchipearningsandmorenvidiafalloutwhattowatchthisweek",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html?.tsrc=rss",
+      "reason": "利空词: 下跌",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
+      "title_zh": "风险更高的美联储会议、芯片收益以及英伟达的更多影响：本周值得关注的内容",
+      "ts": 1796555280
+    },
+    {
+      "coins": [
+        "ETH"
+      ],
+      "desc": "Crypto's selloff has people asking whether shrinking stablecoins could hurt the Treasury bill market. Here’s what analysts say, at least for now.",
+      "first_seen": 1796556990,
+      "key": "stablecoinshit270bbutareunder4ofthe7ttbillmarketanalystssaycryptosselloffwontrat",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/stablecoins-hit-270b-under-4-104500944.html?.tsrc=rss",
+      "reason": "利空词: 抛售",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Stablecoins hit $270B but are under 4% of the $7T T-bill market — analysts say crypto's selloff won't rattle Treasuries",
+      "title_zh": "稳定币价格达到 270B 美元，但占 7T 国库券市场的 4% 以下——分析师表示，加密货币的抛售不会扰乱美国国债",
+      "ts": 1796553900
+    },
+    {
+      "coins": [],
+      "desc": "Regulations went into effect last December to address concerns about children’s health.",
+      "first_seen": 1796556990,
+      "key": "metahascut15mteenaccountsfollowingaustraliasocialmediabanreuters",
+      "kind": "crypto",
+      "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "reason": "利空词: 禁令",
+      "score": -2,
+      "source": "Cointelegraph",
+      "tag": "利空",
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "title_zh": "澳大利亚社交媒体禁令后，Meta 削减了 150 万个青少年账户：路透社",
+      "ts": 1796553600
+    },
+    {
+      "coins": [],
       "desc": "Stock market downturns have historically been excellent buying opportunities.",
       "first_seen": 1796553621,
       "key": "thestockmarketdroppedintocorrectionterritoryinvestorsshoulddothisrightnow",
@@ -153,23 +215,6 @@
       "coins": [
         "BTC"
       ],
-      "desc": "Investing.com -- Bitcoin traded around $44,000 on Sunday as cryptocurrency businesses accelerated security upgrades and mounting financial losses intensified pressure on miners and corporate Bitcoin holders.",
-      "first_seen": 1796539373,
-      "key": "bitcoinhoversnear44kassecurityoverhaulandmountinglossesgripmarket",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-hovers-near-44k-security-060407781.html?.tsrc=rss",
-      "reason": "利多词: 上调评级；利空词: 亏损（多空相抵）",
-      "score": -1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market",
-      "title_zh": "随着安全改革和不断增加的损失席卷市场，比特币徘徊在 4.4 万美元附近",
-      "ts": 1796537047
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
       "desc": "Robert Kiyosaki says he bought Bitcoin at $230,000. Market data shows Bitcoin has never reached that price.",
       "first_seen": 1796543972,
       "key": "robertkiyosakicitesabitcoinpurchasepricemarketdatadoesnotsupport",
@@ -298,53 +343,6 @@
     },
     {
       "coins": [],
-      "desc": "Elon Musk has a decision ahead that could leave a lasting mark on Wall Street.",
-      "first_seen": 1796528604,
-      "key": "elonmuskhasteslaandspacexinvestorsfacingabigdecision",
-      "kind": "macro",
-      "link": "https://www.thestreet.com/investing/stocks/elon-musk-has-tesla-and-spacex-investors-facing-a-big-decision?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Elon Musk has Tesla and SpaceX investors facing a big decision",
-      "title_zh": "埃隆·马斯克让特斯拉和 SpaceX 投资者面临重大决定",
-      "ts": 1796527020
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Bitcoin has fallen by more than 40% since early September, while this AI-focused cryptocurrency has soared nearly 30%. But there's more to this story.",
-      "first_seen": 1796528604,
-      "key": "thisaicryptobeatbitcoinoverthepast90daysbutdoesthatmakeitabuy",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/05/this-ai-crypto-beat-bitcoin-over-the-past-90-days-but-does-that-make-it-a-buy/?.tsrc=rss",
-      "reason": "利多词: 飙升、买入；利空词: 下跌",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy?",
-      "title_zh": "这个人工智能加密货币在过去 90 天内击败了比特币。但这是否值得买入？",
-      "ts": 1796525942
-    },
-    {
-      "coins": [],
-      "desc": "With the Nasdaq around 12% below its record, a first $1,000 can still go to work for about 43 cents a year in fees.",
-      "first_seen": 1796528604,
-      "key": "thebestindexfundstobuywithyourfirst1000in2027",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/05/the-best-index-funds-to-buy-with-your-first-usd1-000-in-2027/?.tsrc=rss",
-      "reason": "利多词: 买入",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "The Best Index Funds to Buy With Your First $1,000 in 2027",
-      "title_zh": "2027 年首个 1,000 美元最值得购买的指数基金",
-      "ts": 1796525822
-    },
-    {
-      "coins": [],
       "desc": "",
       "first_seen": 1796517092,
       "key": "these4driverswillsupporteuropeanstocksin2027hsbc",
@@ -389,6 +387,23 @@
       "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
       "title_zh": "OpenAI、Anthropic 表示，随着币安、River 移动代币，他们的人工智能模型发现了互联网密码学的弱点",
       "ts": 1796506288
+    },
+    {
+      "coins": [
+        "ETH"
+      ],
+      "desc": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
+      "first_seen": 1796556990,
+      "key": "nvidias10qdelayaddstoinvestoranxietyoverhuangtestimony",
+      "kind": "macro",
+      "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "CNBC 头条",
+      "tag": "中性",
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "title_zh": "Nvidia 的 10 季度延迟加剧了投资者对黄仁勋证词的焦虑",
+      "ts": 1796505516
     },
     {
       "coins": [
@@ -466,30 +481,13 @@
       "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
       "title_zh": "Kraken 母公司 Payward 获得 OCC 有条件批准成立国家信托银行",
       "ts": 1796489196
-    },
-    {
-      "coins": [
-        "ETH"
-      ],
-      "desc": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
-      "first_seen": 1796550303,
-      "key": "ifanaihelpshackyourcompanywhopaysbigcompaniesdontreallyknow",
-      "kind": "crypto",
-      "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
-      "reason": "利空词: 被黑",
-      "score": -2,
-      "source": "Decrypt",
-      "tag": "利空",
-      "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-      "title_zh": "如果人工智能帮助攻击你的公司，谁来付钱？大公司并不真正了解",
-      "ts": 1796486462
     }
   ],
   "meta": {
     "count": 30,
     "kept_previous": false,
     "sources": {
-      "CNBC 头条": "ok 11",
+      "CNBC 头条": "ok 13",
       "CNBC 经济": "ok 23",
       "CNBC 金融": "ok 14",
       "CoinDesk": "失败: HTTPError: HTTP Error 429: Too Many Requests",
@@ -503,6 +501,6 @@
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-06T11:40:25+01:00",
-  "updated_unix": 1796553625
+  "updated": "2026-12-06T12:36:32+01:00",
+  "updated_unix": 1796556992
 }
