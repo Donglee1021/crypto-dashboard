@@ -5,6 +5,38 @@
   "items": [
     {
       "coins": [],
+      "desc": "Wall Street's lowest and highest price targets for this S&P 500 stock are $2,639 apart.",
+      "first_seen": 1796570143,
+      "key": "micronisthemostdivisivestockinthesp500whythatcouldbebadnews",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/06/micron-is-the-most-divisive-stock-in-the-s-and-p-500-why-that-could-be-bad-news/?.tsrc=rss",
+      "reason": "利空词: 新低",
+      "score": -1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Micron Is the Most Divisive Stock in the S&P 500. Why That Could Be Bad News.",
+      "title_zh": "美光科技是标准普尔 500 指数中最具争议性的股票。为什么这可能是个坏消息。",
+      "ts": 1796569501
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "first_seen": 1796570143,
+      "key": "hereswhathappenedincryptotoday",
+      "kind": "crypto",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Cointelegraph",
+      "tag": "中性",
+      "title": "Here’s what happened in crypto today",
+      "title_zh": "这是今天加密货币领域发生的事情",
+      "ts": 1796566800
+    },
+    {
+      "coins": [],
       "desc": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
       "first_seen": 1796567175,
       "key": "usstockexchangesbegin235tradingmovingeverclosertocontinuousequitymarket",
@@ -15,7 +47,7 @@
       "source": "CNBC 头条",
       "tag": "中性",
       "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-      "title_zh": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "title_zh": "美国证券交易所开始23/5交易，离连续股票市场越来越近",
       "ts": 1796566773
     },
     {
@@ -30,7 +62,7 @@
       "source": "Cointelegraph",
       "tag": "中性",
       "title": "Payward wins conditional OCC approval for US national trust bank",
-      "title_zh": "Payward wins conditional OCC approval for US national trust bank",
+      "title_zh": "无限循环无限循环 (Payward) 获得美国国家信托银行有条件 OCC 批准",
       "ts": 1796566080
     },
     {
@@ -45,7 +77,7 @@
       "source": "Decrypt",
       "tag": "中性",
       "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
-      "title_zh": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+      "title_zh": "什么是亚马逊尔格？为编码而构建的开放权重人工智能模型",
       "ts": 1796565662
     },
     {
@@ -60,7 +92,7 @@
       "source": "Yahoo Finance",
       "tag": "利空",
       "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
-      "title_zh": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+      "title_zh": "加密担忧引发 200B 美元加密货币溃败，人工智能日益严重的“狼来了”问题再次出现",
       "ts": 1796565607
     },
     {
@@ -75,7 +107,7 @@
       "source": "Cointelegraph",
       "tag": "中性",
       "title": "France’s DeFi liability proposal could leave platforms paying",
-      "title_zh": "France’s DeFi liability proposal could leave platforms paying",
+      "title_zh": "法国的 DeFi 责任提案可能会让平台付出代价",
       "ts": 1796565600
     },
     {
@@ -90,7 +122,7 @@
       "source": "MarketWatch",
       "tag": "中性",
       "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-      "title_zh": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+      "title_zh": "股市面临两大令人头疼的问题：新的人工智能疑虑和美联储的下一个利率决定",
       "ts": 1796565600
     },
     {
@@ -105,7 +137,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
-      "title_zh": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
+      "title_zh": "道琼斯期货到期，英伟达会计成为焦点。 23 小时交易今晚开始。",
       "ts": 1796564932
     },
     {
@@ -120,7 +152,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "What If You \"Only\" Earn the Stock Market's Average Return? You Could Still Get Rich. Here's the Math.",
-      "title_zh": "What If You \"Only\" Earn the Stock Market's Average Return? You Could Still Get Rich. Here's the Math.",
+      "title_zh": "如果你“只”赚取股市的平均回报怎么办？你仍然可以致富。这是数学。",
       "ts": 1796563862
     },
     {
@@ -423,7 +455,7 @@
       "source": "Yahoo Finance",
       "tag": "利空",
       "title": "Bitcoin Sinks Into the $40Ks. MARA Freed Its Pledged Coins Just in Time. The 2027 Puts Are Next",
-      "title_zh": "Bitcoin Sinks Into the $40Ks. MARA Freed Its Pledged Coins Just in Time. The 2027 Puts Are Next",
+      "title_zh": "比特币跌至 4 万美元。 MARA 及时释放了其承诺的硬币。接下来是 2027 年看跌期权",
       "ts": 1796545099
     },
     {
@@ -443,47 +475,13 @@
       "title": "Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?",
       "title_zh": "为什么比特币在量子安全升级方面比以太坊更困难？",
       "ts": 1796544955
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Bitcoin investors realized a record $4 billion in losses on Thursday, December 3, analytics firm Glassnode said, surpassing the $3.2 billion bear-market peak of June 2022 by 25%. For holders, it is the biggest single-day realized-loss event",
-      "first_seen": 1796550303,
-      "key": "bitcoinholderslockinarecord4billioninsingledaylosses",
-      "kind": "macro",
-      "link": "https://99bitcoins.com/news/bitcoin-4b-record-realized-losses-glassnode/?.tsrc=rss",
-      "reason": "利空词: 亏损",
-      "score": -2,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Bitcoin holders lock in a record $4 billion in single-day losses",
-      "title_zh": "比特币持有者单日损失创纪录 40 亿美元",
-      "ts": 1796544861
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Nine Bitcoin Core developers have committed to drafting proposals for post-quantum signatures in Bitcoin by the end of January 2027, Matt Corallo said in a statement on X on Thursday.The signatories, including Corallo, Pieter Wuille, Tim Ru",
-      "first_seen": 1796547039,
-      "key": "ninebitcoincoredevspledgepostquantumproposalsbyendofjanuary2027",
-      "kind": "macro",
-      "link": "https://cryptonews.com/news/bitcoin-core-devs-post-quantum-proposals-january-2027/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Nine Bitcoin Core Devs Pledge Post-Quantum Proposals by End of January 2027",
-      "title_zh": "九位比特币核心开发者承诺在 2027 年 1 月底之前提出后量子提案",
-      "ts": 1796544834
     }
   ],
   "meta": {
     "count": 30,
     "kept_previous": false,
     "sources": {
-      "CNBC 头条": "ok 12",
+      "CNBC 头条": "ok 11",
       "CNBC 经济": "ok 23",
       "CNBC 金融": "ok 14",
       "CoinDesk": "失败: HTTPError: HTTP Error 429: Too Many Requests",
@@ -493,10 +491,10 @@
       "Investing.com 股市": "ok 1",
       "MarketWatch": "ok 3",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 16",
+      "Yahoo Finance": "ok 14",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-06T15:26:22+01:00",
-  "updated_unix": 1796567182
+  "updated": "2026-12-06T16:15:48+01:00",
+  "updated_unix": 1796570148
 }
