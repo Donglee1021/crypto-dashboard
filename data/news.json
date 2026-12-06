@@ -5,6 +5,21 @@
   "items": [
     {
       "coins": [],
+      "desc": "The report follows OpenAI and Anthropic's disclosure on Saturday that their unreleased models found weaknesses in some internet cryptography.",
+      "first_seen": 1796594711,
+      "key": "nsaweighsrestrictionsonaipoweredcryptographyresearchasgoogleopenaiandanthropicpa",
+      "kind": "crypto",
+      "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+      "reason": "利空词: 疲弱",
+      "score": -1,
+      "source": "The Block",
+      "tag": "中性",
+      "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+      "title_zh": "随着谷歌、OpenAI 和 Anthropic 暂停工作，美国国家安全局正在权衡对人工智能驱动的密码学研究的限制：路透社",
+      "ts": 1796594001
+    },
+    {
+      "coins": [],
       "desc": "Nvidia accounting adds to stock market concerns with 23-hour trading starting Sunday night.",
       "first_seen": 1796567175,
       "key": "dowjonesfuturesduewithnvidiaaccountinginfocus23hourtradingbeginstonight",
@@ -16,7 +31,41 @@
       "tag": "中性",
       "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
       "title_zh": "道琼斯期货到期，英伟达会计成为焦点。 23 小时交易今晚开始。",
-      "ts": 1796590762
+      "ts": 1796593891
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Crypto market fear gauges are at bearish extremes, but a market that runs on mood can turn quickly.",
+      "first_seen": 1796594711,
+      "key": "cryptosentimentjusthitarecordlowwhythatcouldbegoodnewsforbitcoininvestors",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/06/crypto-sentiment-just-hit-a-record-low-why-that-could-be-good-news-for-bitcoin-investors/?.tsrc=rss",
+      "reason": "利空词: 看跌、恐慌",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors.",
+      "title_zh": "加密货币情绪刚刚创下历史新低。为什么这对比特币投资者来说可能是个好消息。",
+      "ts": 1796592506
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Coinbase Global (NasdaqGS:COIN) subsidiary Coinbase Credit issued a large Bitcoin-backed loan to Trump Media & Technology Group in early December 2026. The financing is secured by Bitcoin pledged through Coinbase's platform, tying loan perf",
+      "first_seen": 1796594711,
+      "key": "coinbaseglobalcoinissueda250millionbitcoinbackedloanthatdrawsscrutiny",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-issued-250-210953982.html?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Coinbase Global (COIN) Issued A $250 Million Bitcoin Backed Loan That Draws Scrutiny",
+      "title_zh": "Coinbase Global (COIN) 发行了 2.5 亿美元的比特币支持贷款，引来密切关注",
+      "ts": 1796591393
     },
     {
       "coins": [],
@@ -309,55 +358,6 @@
     },
     {
       "coins": [],
-      "desc": "A double-digit payout looks like a gift until you check what happened to the original investment. Annaly's decade of reverse splits, dividend cuts, and a brutal recent quarter reveals what that income really cost shareholders.",
-      "first_seen": 1796585225,
-      "key": "annalycapitalnowyields169butits10yearannualizedreturnisjust42",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/2026/12/06/annaly-capital-now-yields-16-9-but-its-10-year-annualized-return-is-just-4-2/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Annaly Capital Now Yields 16.9%, but Its 10-Year Annualized Return Is Just 4.2%",
-      "title_zh": "Annaly Capital目前的收益率为16.9%，但其10年年化回报率仅为4.2%",
-      "ts": 1796581073
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Key TakeawaysBitcoin briefly fell below $41,000 on Saturday, Dec. 5, its lowest price since January 2024 and about 50% below where it traded a month ago.",
-      "first_seen": 1796585225,
-      "key": "forgetstrategycleansparkhasmoretolosefrombitcoinsslidebelow41000",
-      "kind": "macro",
-      "link": "https://www.tikr.com/blog/forget-strategy-cleanspark-has-more-to-lose-from-bitcoins-slide-below-41000?ref=yahoofinance&tlnk=yf-261206-64254fq4&.tsrc=rss",
-      "reason": "利空词: 下滑、新低",
-      "score": -3,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Forget Strategy: CleanSpark Has More to Lose From Bitcoin’s Slide Below $41,000",
-      "title_zh": "忘记策略：比特币跌破 41,000 美元后，CleanSpark 的损失会更大",
-      "ts": 1796580342
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Key TakeawaysBitcoin briefly fell below $41,000 on Saturday, Dec. 5, well under the $49,912 in cash Riot Platforms spent to mine each coin in the second quarter.",
-      "first_seen": 1796581454,
-      "key": "riotscosttomineabitcoinwas49912bitcoinjustfellintothe40ks",
-      "kind": "macro",
-      "link": "https://www.tikr.com/blog/riots-cost-to-mine-a-bitcoin-was-49912-bitcoin-just-fell-into-the-40ks?ref=yahoofinance&tlnk=yf-261206-2hx5f2v7&.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Riot’s Cost to Mine a Bitcoin Was $49,912. Bitcoin Just Fell Into the $40Ks",
-      "title_zh": "Riot 开采比特币的成本为 49,912 美元。比特币刚刚跌破 4 万美元",
-      "ts": 1796579431
-    },
-    {
-      "coins": [],
       "desc": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
       "first_seen": 1796578651,
       "key": "dontsleeponthestockmarkettodaytradingwillgoonfor23hours",
@@ -499,10 +499,10 @@
       "Investing.com 股市": "ok 2",
       "MarketWatch": "ok 2",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 17",
+      "Yahoo Finance": "ok 16",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-06T22:12:39+01:00",
-  "updated_unix": 1796591559
+  "updated": "2026-12-06T23:05:13+01:00",
+  "updated_unix": 1796594713
 }
