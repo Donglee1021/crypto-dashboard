@@ -4,6 +4,68 @@
   ],
   "items": [
     {
+      "coins": [],
+      "desc": "OpenAI and Anthropic (NASDAQ: $ANT) said Saturday that their researchers separately found weaknesses in some of the...",
+      "first_seen": 1796576033,
+      "key": "cryptographyfearsmountbutopenaiandanthropicseenoimmediatethreat",
+      "kind": "macro",
+      "link": "https://www.cryptoprowl.com/releases/cryptography-fears-mount-but-openai-and-anthropic-see-no-immediate-threat-8244?.tsrc=rss",
+      "reason": "利空词: 恐慌、疲弱",
+      "score": -3,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Cryptography Fears Mount, but OpenAI and Anthropic See No Immediate Threat",
+      "title_zh": "密码学担忧加剧，但 OpenAI 和 Anthropic 并未看到直接威胁",
+      "ts": 1796574360
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Key TakeawaysBitcoin fell another 3% early on Dec. 4 after a 12% drop the day before, and Strategy now trades at more than a 30% discount to the bitcoin behind each share.",
+      "first_seen": 1796576033,
+      "key": "strategytradesata37discounttoitsbitcoinsaylorsaysitcoulddonothingforthreeyears",
+      "kind": "macro",
+      "link": "https://www.tikr.com/blog/strategy-trades-at-a-37-discount-to-its-bitcoin-saylor-says-it-could-do-nothing-for-three-years?ref=yahoofinance&tlnk=yf-261206-wcgr4w6g&.tsrc=rss",
+      "reason": "利空词: 下跌",
+      "score": -1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Strategy Trades at a 37% Discount to Its Bitcoin. Saylor Says It “Could Do Nothing for Three Years”",
+      "title_zh": "Strategy 的交易价格比其比特币低 37%。塞勒称“三年内什么也做不了”",
+      "ts": 1796574073
+    },
+    {
+      "coins": [],
+      "desc": "Nvidia accounting adds to stock market concerns with 23-hour trading starting Sunday night.",
+      "first_seen": 1796567175,
+      "key": "dowjonesfuturesduewithnvidiaaccountinginfocus23hourtradingbeginstonight",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
+      "title_zh": "道琼斯期货到期，英伟达会计成为焦点。 23 小时交易今晚开始。",
+      "ts": 1796573659
+    },
+    {
+      "coins": [],
+      "desc": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026.",
+      "first_seen": 1796576033,
+      "key": "5bigthingswerewatchinginthestockmarketintheweekahead",
+      "kind": "macro",
+      "link": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "CNBC 头条",
+      "tag": "中性",
+      "title": "5 big things we're watching in the stock market in the week ahead",
+      "title_zh": "未来一周我们在股市中关注的 5 大事件",
+      "ts": 1796573354
+    },
+    {
       "coins": [
         "BTC"
       ],
@@ -97,21 +159,6 @@
     },
     {
       "coins": [],
-      "desc": "Nvidia accounting adds to stock market concerns with 23-hour trading starting Sunday night.",
-      "first_seen": 1796567175,
-      "key": "dowjonesfuturesduewithnvidiaaccountinginfocus23hourtradingbeginstonight",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
-      "title_zh": "道琼斯期货到期，英伟达会计成为焦点。 23 小时交易今晚开始。",
-      "ts": 1796571219
-    },
-    {
-      "coins": [],
       "desc": "",
       "first_seen": 1796573134,
       "key": "xrpclimbs10inagreenday",
@@ -176,6 +223,23 @@
       "coins": [
         "BTC"
       ],
+      "desc": "Bitcoin halted a four-day slide of nearly 30% that saw the original cryptocurrency tumble to almost a three-year low amid concerns that artificial intelligence and quantum computing could threaten the future of digital asset security.",
+      "first_seen": 1796576033,
+      "key": "bitcoinsteadiesafterreassurancesoveraiencryptionthreats",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-steadies-reassurances-over-ai-142408975.html?.tsrc=rss",
+      "reason": "利空词: 大跌、下滑",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
+      "title_zh": "在人工智能加密威胁得到保证后，比特币稳定",
+      "ts": 1796567048
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "first_seen": 1796570143,
       "key": "hereswhathappenedincryptotoday",
@@ -218,6 +282,23 @@
       "title": "Payward wins conditional OCC approval for US national trust bank",
       "title_zh": "无限循环无限循环 (Payward) 获得美国国家信托银行有条件 OCC 批准",
       "ts": 1796566080
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Key TakeawaysMark Cuban said on X that the crypto apps he expected smart contracts to create “never happened,” as bitcoin fell to its lowest price since January 2024 and Coinbase hit a 52-week low. Without those apps, Coinbase stays tied to",
+      "first_seen": 1796576033,
+      "key": "markcubanadmitsiwaswrongoncryptothatsaproblemforcoinbasesgrowthbeyondtrading",
+      "kind": "macro",
+      "link": "https://www.tikr.com/blog/mark-cuban-admits-i-was-wrong-on-crypto-thats-a-problem-for-coinbases-growth-beyond-trading?ref=yahoofinance&tlnk=yf-261206-wr62333p&.tsrc=rss",
+      "reason": "利空词: 新低",
+      "score": -1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Mark Cuban Admits “I Was Wrong” on Crypto. That’s a Problem for Coinbase’s Growth Beyond Trading",
+      "title_zh": "马克·库班承认在加密货币问题上“我错了”。这是 Coinbase 在交易之外发展的一个问题",
+      "ts": 1796565915
     },
     {
       "coins": [],
@@ -389,85 +470,6 @@
       "title": "Bitcoin Climbs 10% In a Green Day",
       "title_zh": "比特币在绿日上涨 10%",
       "ts": 1796560264
-    },
-    {
-      "coins": [],
-      "desc": "Earnings are due from Adobe and Broadcom this week.",
-      "first_seen": 1796560187,
-      "key": "analystsseerecordsp500earningsnextyearbuthistoryshowstheytendtooverestimategrowt",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
-      "title_zh": "分析师预计标普 500 指数明年的盈利将创历史新高。但历史表明他们往往高估增长。",
-      "ts": 1796558400
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Elon Musk backs Bitcoin security as a quantum-proof test succeeds and the price falls 26% in a week. All you need to know.",
-      "first_seen": 1796560187,
-      "key": "elonmuskagreesbitcoinisextremelysafefromquantumandaiencryptionrisk",
-      "kind": "macro",
-      "link": "https://beincrypto.com/elon-musk-bitcoin-security-quantum-proof-test/?.tsrc=rss",
-      "reason": "利空词: 下跌",
-      "score": -2,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Elon Musk Agrees Bitcoin is ‘Extremely Safe’ From Quantum and AI Encryption Risk",
-      "title_zh": "埃隆·马斯克（Elon Musk）同意比特币对于量子和人工智能加密风险“极其安全”",
-      "ts": 1796558114
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
-      "first_seen": 1796560187,
-      "key": "aifoundcryptographyweaknessesnotanimmediatethreatsayanthropicandopenai",
-      "kind": "crypto",
-      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-      "reason": "利空词: 疲弱、亏损",
-      "score": -3,
-      "source": "Decrypt",
-      "tag": "利空",
-      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-      "title_zh": "Anthropic 和 OpenAI 表示，人工智能发现的密码学弱点并非“直接威胁”",
-      "ts": 1796557078
-    },
-    {
-      "coins": [],
-      "desc": "December is usually one of the strongest months for the market; does this November change that?",
-      "first_seen": 1796556990,
-      "key": "stocksjusthadtheirworstnovembersince2008hereswhathistorysayshappensindecember",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/06/stocks-just-had-their-worst-november-since-2008-here-s-what-history-says-happens-in-december/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Stocks Just Had Their Worst November Since 2008. Here's What History Says Happens in December.",
-      "title_zh": "股市刚刚经历了自 2008 年以来最糟糕的 11 月。以下是历史记载的 12 月发生的情况。",
-      "ts": 1796555522
-    },
-    {
-      "coins": [],
-      "desc": "Broadcom earnings and the Federal Reserve's December rate-setting decision will pull focus this week.",
-      "first_seen": 1796556990,
-      "key": "ahigherstakesfedmeetingchipearningsandmorenvidiafalloutwhattowatchthisweek",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html?.tsrc=rss",
-      "reason": "利空词: 下跌",
-      "score": -2,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
-      "title_zh": "风险更高的美联储会议、芯片收益以及英伟达的更多影响：本周值得关注的内容",
-      "ts": 1796555280
     }
   ],
   "meta": {
@@ -488,6 +490,6 @@
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-06T17:05:40+01:00",
-  "updated_unix": 1796573140
+  "updated": "2026-12-06T17:53:57+01:00",
+  "updated_unix": 1796576037
 }
