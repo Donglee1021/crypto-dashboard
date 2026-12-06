@@ -1,9 +1,25 @@
 {
   "errors": [
-    "CoinDesk: 失败: HTTPError: HTTP Error 429: Too Many Requests",
-    "Decrypt: 失败: TimeoutError: The read operation timed out"
+    "CoinDesk: 失败: HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "items": [
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Schiff said the latest developments in AI cybersecurity research could accelerate Bitcoin's decline, while potentially restoring gold's appeal as the ultimate safe-haven asset.",
+      "first_seen": 1796550303,
+      "key": "peterschiffwarnsbitcoincouldbeheadedforzeroasaithreatenstocrackitsencryptionbegi",
+      "kind": "macro",
+      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/peter-schiff-warns-bitcoin-headed-for-zero-ai-threatens-encryption/cN5fPvwR9sx?.tsrc=rss",
+      "reason": "利空词: 下降、警告",
+      "score": -3,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Peter Schiff Warns Bitcoin Could Be Headed For Zero As AI Threatens To Crack Its Encryption: ‘Beginning Of The End’",
+      "title_zh": "Peter Schiff Warns Bitcoin Could Be Headed For Zero As AI Threatens To Crack Its Encryption: ‘Beginning Of The End’",
+      "ts": 1796546676
+    },
     {
       "coins": [
         "BTC",
@@ -21,6 +37,23 @@
       "title": "Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?",
       "title_zh": "为什么比特币在量子安全升级方面比以太坊更困难？",
       "ts": 1796544955
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Bitcoin investors realized a record $4 billion in losses on Thursday, December 3, analytics firm Glassnode said, surpassing the $3.2 billion bear-market peak of June 2022 by 25%. For holders, it is the biggest single-day realized-loss event",
+      "first_seen": 1796550303,
+      "key": "bitcoinholderslockinarecord4billioninsingledaylosses",
+      "kind": "macro",
+      "link": "https://99bitcoins.com/news/bitcoin-4b-record-realized-losses-glassnode/?.tsrc=rss",
+      "reason": "利空词: 亏损",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Bitcoin holders lock in a record $4 billion in single-day losses",
+      "title_zh": "Bitcoin holders lock in a record $4 billion in single-day losses",
+      "ts": 1796544861
     },
     {
       "coins": [
@@ -316,21 +349,6 @@
     },
     {
       "coins": [],
-      "desc": "The artificial intelligence industry will still exist and may even be more profitable than it is now. Investors’ standards, however, are apt to be much higher now that the sweeping euphoria is fading.",
-      "first_seen": 1796522077,
-      "key": "predictiontheaitradewilldothisbytheendof2027",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/05/prediction-the-ai-trade-will-do-this-by-the-end-of-2027/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Prediction: The AI Trade Will Do This by the End of 2027",
-      "title_zh": "预测：人工智能行业将在 2027 年底实现这一目标",
-      "ts": 1796516402
-    },
-    {
-      "coins": [],
       "desc": "",
       "first_seen": 1796517092,
       "key": "these4driverswillsupporteuropeanstocksin2027hsbc",
@@ -343,23 +361,6 @@
       "title": "These 4 drivers will support European stocks in 2027: HSBC",
       "title_zh": "汇丰银行：这 4 个驱动因素将在 2027 年支撑欧洲股市",
       "ts": 1796515127
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Cathie Wood addresses the potential of quantum and AI risks to Bitcoin.",
-      "first_seen": 1796539373,
-      "key": "cathiewoodsendscriticalbitcoinmessageamidredalert",
-      "kind": "macro",
-      "link": "https://www.thestreet.com/crypto/investing/cathie-wood-sends-critical-message-on-quantum-red-alert?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Cathie Wood sends critical Bitcoin message amid 'red alert'",
-      "title_zh": "凯茜·伍德（Cathie Wood）在“红色警报”中发送重要的比特币信息",
-      "ts": 1796512697
     },
     {
       "coins": [
@@ -442,6 +443,21 @@
     },
     {
       "coins": [],
+      "desc": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
+      "first_seen": 1796550303,
+      "key": "rippleceosays2028nolongersoonenoughforquantumsafexrp",
+      "kind": "crypto",
+      "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Decrypt",
+      "tag": "中性",
+      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+      "title_zh": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+      "ts": 1796490062
+    },
+    {
+      "coins": [],
       "desc": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
       "first_seen": 1796490477,
       "key": "krakenparentpaywardwinsconditionaloccapprovalfornationaltrustbank",
@@ -457,37 +473,20 @@
     },
     {
       "coins": [
-        "BTC"
+        "ETH"
       ],
-      "desc": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
-      "first_seen": 1796547039,
-      "key": "bitcointradesbelow41000cutinhalfinonemonthfromaiencryptionfears",
-      "kind": "macro",
-      "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-      "reason": "利空词: 恐慌",
-      "score": -2,
-      "source": "CNBC 头条",
-      "tag": "利空",
-      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-      "title_zh": "比特币交易价格跌破 41,000 美元，一个月内因人工智能加密担忧减半",
-      "ts": 1796484215
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "first_seen": 1796547039,
-      "key": "hereswhathappenedincryptotoday",
+      "desc": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
+      "first_seen": 1796550303,
+      "key": "ifanaihelpshackyourcompanywhopaysbigcompaniesdontreallyknow",
       "kind": "crypto",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Cointelegraph",
-      "tag": "中性",
-      "title": "Here’s what happened in crypto today",
-      "title_zh": "这是今天加密货币领域发生的事情",
-      "ts": 1796481060
+      "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+      "reason": "利空词: 被黑",
+      "score": -2,
+      "source": "Decrypt",
+      "tag": "利空",
+      "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+      "title_zh": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+      "ts": 1796486462
     }
   ],
   "meta": {
@@ -499,7 +498,7 @@
       "CNBC 金融": "ok 14",
       "CoinDesk": "失败: HTTPError: HTTP Error 429: Too Many Requests",
       "Cointelegraph": "ok 30",
-      "Decrypt": "失败: TimeoutError: The read operation timed out",
+      "Decrypt": "ok 37",
       "Investing.com 加密": "ok 10",
       "Investing.com 股市": "ok 2",
       "MarketWatch": "ok 2",
@@ -508,6 +507,6 @@
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-06T09:50:42+01:00",
-  "updated_unix": 1796547042
+  "updated": "2026-12-06T10:45:06+01:00",
+  "updated_unix": 1796550306
 }
