@@ -4,6 +4,352 @@
   ],
   "items": [
     {
+      "coins": [],
+      "desc": "DeFi Development added about 4,918 SOL, lifting holdings to 2.63 million SOL in its 13th straight week of buying, as DFDV shares fall 60% YTD.",
+      "first_seen": 1796669178,
+      "key": "defidevelopmentextendssolanabuyingstreakto13weeksasdfdvsharesfall",
+      "kind": "crypto",
+      "link": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
+      "reason": "利多词: 买入；利空词: 下跌（多空相抵）",
+      "score": 0,
+      "source": "The Block",
+      "tag": "中性",
+      "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
+      "title_zh": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
+      "ts": 1796668803
+    },
+    {
+      "coins": [],
+      "desc": "The Federal Reserve is widely expected to raise its benchmark interest rate by a quarter percentage point at its December meeting.",
+      "first_seen": 1796661982,
+      "key": "thefedislikelytoraiseinterestratesondec9hereswhatthatmeansforborrowers",
+      "kind": "macro",
+      "link": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "CNBC 头条",
+      "tag": "中性",
+      "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+      "title_zh": "美联储可能会在 12 月 9 日加息——这对借款人意味着什么",
+      "ts": 1796668772
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Bitcoin (CRYPTO: $BTC) miner and cloud-mining provider BitFuFu (NASDAQ: $FUFU) said Monday it mined 160 BTC in Nove...",
+      "first_seen": 1796669178,
+      "key": "bitfufuboostsbitcoinholdings24afterpausingsalesonlowerprices",
+      "kind": "macro",
+      "link": "https://www.cryptoprowl.com/releases/bitfufu-boosts-bitcoin-holdings-24-after-pausing-sales-on-lower-prices-8265?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "BitFuFu Boosts Bitcoin Holdings 24% After Pausing Sales on Lower Prices",
+      "title_zh": "BitFuFu Boosts Bitcoin Holdings 24% After Pausing Sales on Lower Prices",
+      "ts": 1796668200
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Scott Melker discusses Trump Media's (DJT) bitcoin (BTC-USD)-backed loan — taken out to pay off a convertible note used to buy bitcoin — reportedly hit a margin call during the cryptocurrency's recent fall. \"The Daily Wolf with Scott Melker",
+      "first_seen": 1796669178,
+      "key": "trumpmediahitwithmargincallonbitcoinbackedloan",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/video/trump-media-hit-margin-call-183000046.html?.tsrc=rss",
+      "reason": "利多词: 买入；利空词: 下跌（多空相抵）",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Trump Media hit with margin call on bitcoin-backed loan",
+      "title_zh": "Trump Media hit with margin call on bitcoin-backed loan",
+      "ts": 1796668200
+    },
+    {
+      "coins": [],
+      "desc": "Binance co-founder CZ urged clear quantum security deadlines, saying AI research curbs would only buy companies limited time to prepare.",
+      "first_seen": 1796669178,
+      "key": "czurgesclearquantumsecuritydeadlineswarnsofshorttermdisruption",
+      "kind": "crypto",
+      "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "reason": "利多词: 买入；利空词: 警告（多空相抵）",
+      "score": -1,
+      "source": "Cointelegraph",
+      "tag": "中性",
+      "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
+      "title_zh": "CZ urges clear quantum security deadlines, warns of short-term disruption",
+      "ts": 1796668177
+    },
+    {
+      "coins": [],
+      "desc": "(Updates with latest market prices and developments.) US benchmark equity indexes were lower intr",
+      "first_seen": 1796669178,
+      "key": "updateequitymarketsfallintradayasteslanvidiaweighontech",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equity-markets-fall-intraday-tesla-182919210.html?.tsrc=rss",
+      "reason": "利空词: 下跌",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Update: Equity Markets Fall Intraday as Tesla, Nvidia Weigh on Tech",
+      "title_zh": "Update: Equity Markets Fall Intraday as Tesla, Nvidia Weigh on Tech",
+      "ts": 1796668159
+    },
+    {
+      "coins": [],
+      "desc": "If you had put $1 million into the SPDR Dow Jones Industrial Average ETF (DIA) five years ago and reinvested every dividend, you would have had about $1.6 million at Friday's close. That's a solid result, but the same money in an S&P 500 fu",
+      "first_seen": 1796669178,
+      "key": "isdiassmallerfallworth120000ofgains",
+      "kind": "macro",
+      "link": "https://www.trefis.com/stock/dia/articles/631924/is-dia-s-smaller-fall-worth-120-000-of-gains/2026-12-07?.tsrc=rss",
+      "reason": "利多词: 上涨；利空词: 下跌（多空相抵）",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Is DIA's Smaller Fall Worth $120,000 Of Gains?",
+      "title_zh": "Is DIA's Smaller Fall Worth $120,000 Of Gains?",
+      "ts": 1796668087
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "CZ says he bought Bitcoin daily until his stablecoins ran out, as Willy Woo and Kiyosaki sold. See who else is buying.",
+      "first_seen": 1796669178,
+      "key": "howczhandledbitcoins37crashaswillywooandkiyosakiranfortheexits",
+      "kind": "macro",
+      "link": "https://beincrypto.com/cz-bitcoin-stablecoins-woo-kiyosaki-exit/?.tsrc=rss",
+      "reason": "利多词: 买入；利空词: 崩跌（多空相抵）",
+      "score": -1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits",
+      "title_zh": "How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits",
+      "ts": 1796668000
+    },
+    {
+      "coins": [],
+      "desc": "Key TakeawaysTeraWulf fell 6% today with IREN and Cipher Digital after Bloomberg Intelligence cut its neocloud spending forecast about 40%. TeraWulf plans about $5 billion of high-yield bonds for Anthropic’s Kentucky campus as lenders deman",
+      "first_seen": 1796669178,
+      "key": "terawulfsinks6asaiselloffdeepensandneocloudspendingforecastiscut40",
+      "kind": "macro",
+      "link": "https://www.tikr.com/blog/terawulf-sinks-6-as-ai-selloff-deepens-and-neocloud-spending-forecast-is-cut-40?ref=yahoofinance&tlnk=yf-261207-jx2v8xc4&.tsrc=rss",
+      "reason": "利空词: 下沉、抛售",
+      "score": -4,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "TeraWulf Sinks 6% as AI Selloff Deepens and Neocloud Spending Forecast Is Cut 40%",
+      "title_zh": "TeraWulf Sinks 6% as AI Selloff Deepens and Neocloud Spending Forecast Is Cut 40%",
+      "ts": 1796667832
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Elon Musk's dream of combining Tesla and SpaceX has fallen apart, leaving more than 30,000 Bitcoin split between two companies as the crypto market struggles to recover from its crash.",
+      "first_seen": 1796669178,
+      "key": "teslastockcrashesasspacexmergertalksendwhathappenstotheir14billioninbitcoin",
+      "kind": "crypto",
+      "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
+      "reason": "利多词: 回升；利空词: 崩跌、下跌",
+      "score": -2,
+      "source": "Decrypt",
+      "tag": "利空",
+      "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+      "title_zh": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+      "ts": 1796667363
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Saylor is the executive chair of the Bitcoin treasury firm, Strategy, and a key figure in crypto.",
+      "first_seen": 1796669178,
+      "key": "billionairemichaelsaylorjustpushedbackonconcernsthatquantumcomputingorartificial",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/07/billionaire-michael-saylor-just-pushed-back-on-concerns-that-quantum-computing-or-artificial-intelligence-could-break-bitcoin-s-cryptography/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Billionaire Michael Saylor Just Pushed Back on Concerns That Quantum Computing or Artificial Intelligence Could Break Bitcoin's Cryptography",
+      "title_zh": "Billionaire Michael Saylor Just Pushed Back on Concerns That Quantum Computing or Artificial Intelligence Could Break Bitcoin's Cryptography",
+      "ts": 1796667345
+    },
+    {
+      "coins": [],
+      "desc": "Adobe Inc (NASDAQ:ADBE) is likely to give a cautious first outlook for the 2027 financial year when it reports fourth-quarter results, according to Jefferies, which rates the shares 'hold' with a $250 price target. The broker expects initia",
+      "first_seen": 1796669178,
+      "key": "adobefacescautious2027outlookasdiscountingdeepensjefferiessays",
+      "kind": "macro",
+      "link": "https://www.proactiveinvestors.com/companies/news/1103087/adobe-faces-cautious-2027-outlook-as-discounting-deepens-jefferies-says-1103087.html?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Adobe faces cautious 2027 outlook as discounting deepens, Jefferies says",
+      "title_zh": "Adobe faces cautious 2027 outlook as discounting deepens, Jefferies says",
+      "ts": 1796667300
+    },
+    {
+      "coins": [
+        "ETH"
+      ],
+      "desc": "Bit Digital slips to No. 97 on the Roundtable 100.",
+      "first_seen": 1796669178,
+      "key": "majorethertreasuryslips2placesontheroundtable100",
+      "kind": "macro",
+      "link": "https://www.thestreet.com/crypto/markets/major-ether-treasury-slips-2-places-on-the-roundtable-100?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Major Ether treasury slips 2 places on the Roundtable 100",
+      "title_zh": "Major Ether treasury slips 2 places on the Roundtable 100",
+      "ts": 1796667089
+    },
+    {
+      "coins": [],
+      "desc": "Stock Market Today: The Dow slid Monday after Elon Musk's Tesla and SpaceX ended merger talks. President Trump spoke out on interest rates.",
+      "first_seen": 1796669178,
+      "key": "stockmarkettodaydowfallsnasdaqdivestrumpmakesthiscallretailstocktestsentryliveco",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow.html?.tsrc=rss",
+      "reason": "利空词: 下跌",
+      "score": -4,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Stock Market Today: Dow Falls, Nasdaq Dives; Trump Makes This Call; Retail Stock Tests Entry (Live Coverage)",
+      "title_zh": "Stock Market Today: Dow Falls, Nasdaq Dives; Trump Makes This Call; Retail Stock Tests Entry (Live Coverage)",
+      "ts": 1796667040
+    },
+    {
+      "coins": [],
+      "desc": "Opposing analyst notes on Micron underscore Wall Street's deep divide over the staying power of the AI-fueled memory boom.",
+      "first_seen": 1796669178,
+      "key": "micronhasbecomeabattlegroundstockhereswhatsdividingbullsandbears",
+      "kind": "macro",
+      "link": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "CNBC 头条",
+      "tag": "中性",
+      "title": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+      "title_zh": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+      "ts": 1796666984
+    },
+    {
+      "coins": [],
+      "desc": "Fortinet stock rose 8.3% on Friday, December 4, even as the S&P 500 fell 1.5%. That came on top of a gain of about 11% on Thursday, leaving the shares up about 20% in two days. Thursday's jump came as cybersecurity stocks rallied after the ",
+      "first_seen": 1796669178,
+      "key": "whydidfortinetstockjumpabout20intwodays",
+      "kind": "macro",
+      "link": "https://www.trefis.com/stock/ftnt/articles/631842/why-did-fortinet-stock-jump-again/2026-12-07?.tsrc=rss",
+      "reason": "利多词: 跳涨、上涨",
+      "score": 3,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Why Did Fortinet Stock Jump About 20% in Two Days?",
+      "title_zh": "Why Did Fortinet Stock Jump About 20% in Two Days?",
+      "ts": 1796666868
+    },
+    {
+      "coins": [],
+      "desc": "",
+      "first_seen": 1796669178,
+      "key": "wallstreetfallsasaijittersdeepennasdaqleadslossesaheadoffeddecision",
+      "kind": "macro",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
+      "reason": "利空词: 下跌、亏损",
+      "score": -6,
+      "source": "Investing.com 股市",
+      "tag": "利空",
+      "title": "Wall Street falls as AI jitters deepen, Nasdaq leads losses ahead of Fed decision",
+      "title_zh": "Wall Street falls as AI jitters deepen, Nasdaq leads losses ahead of Fed decision",
+      "ts": 1796666806
+    },
+    {
+      "coins": [],
+      "desc": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
+      "first_seen": 1796669178,
+      "key": "amdisunderscrutinyoverchinabutanalystssayitsnotanothernvidia",
+      "kind": "macro",
+      "link": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "CNBC 头条",
+      "tag": "中性",
+      "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+      "title_zh": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+      "ts": 1796666400
+    },
+    {
+      "coins": [],
+      "desc": "",
+      "first_seen": 1796669178,
+      "key": "uslawmakersquestionlutnicksoversightamidnvidiascandal",
+      "kind": "macro",
+      "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-5069771",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Investing.com 股市",
+      "tag": "中性",
+      "title": "US lawmakers question Lutnick’s oversight amid Nvidia scandal",
+      "title_zh": "US lawmakers question Lutnick’s oversight amid Nvidia scandal",
+      "ts": 1796666067
+    },
+    {
+      "coins": [],
+      "desc": "The past two months witnessed wild swings in the S&P 500 -- illustrating two valuable lessons for long-term investors.",
+      "first_seen": 1796669178,
+      "key": "stockmarketturmoilthelast2monthsoffer2timelesslessonsforinvestors",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/07/stock-market-turmoil-the-last-2-months-offer-2-timeless-lessons-for-investors/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Stock Market Turmoil: The Last 2 Months Offer 2 Timeless Lessons for Investors",
+      "title_zh": "Stock Market Turmoil: The Last 2 Months Offer 2 Timeless Lessons for Investors",
+      "ts": 1796665802
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Bitcoin has shed more than a third of its value in a month, and analyst Benjamin Cowen sees one weekly line that could trigger the next leg down. ChatGPT mapped three paths through 2027, and only one ends well soon.",
+      "first_seen": 1796669178,
+      "key": "couldbitcoinfalltothehigh30000schatgptrespondstobenjamincowen",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/07/could-bitcoin-fall-to-the-high-30000s-chatgpt-responds-to-benjamin-cowen/?.tsrc=rss",
+      "reason": "利空词: 下跌",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Could Bitcoin Fall to the High $30,000s? ChatGPT Responds to Benjamin Cowen",
+      "title_zh": "Could Bitcoin Fall to the High $30,000s? ChatGPT Responds to Benjamin Cowen",
+      "ts": 1796665740
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Scott Melker discusses how Elon Musk is framing bitcoin's (BTC-USD) recent crash and touting that the long-term future is good. \"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto",
+      "first_seen": 1796669178,
+      "key": "hereswhatelonmuskthinksofbitcoinslongtermfutureafterselloff",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/video/heres-what-elon-musk-thinks-of-bitcoins-long-term-future-after-sell-off-174826408.html?.tsrc=rss",
+      "reason": "利空词: 崩跌、抛售",
+      "score": -3,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Here's what Elon Musk thinks of bitcoin's long-term future after sell-off",
+      "title_zh": "Here's what Elon Musk thinks of bitcoin's long-term future after sell-off",
+      "ts": 1796665706
+    },
+    {
       "coins": [
         "BTC"
       ],
@@ -39,117 +385,6 @@
       "ts": 1796665500
     },
     {
-      "coins": [],
-      "desc": "",
-      "first_seen": 1796665648,
-      "key": "nvidiaopenaimicrosofttoformconsortiumtomakeaiagentsinteroperablebloombergnewsrep",
-      "kind": "macro",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports-5071503",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Investing.com 股市",
-      "tag": "中性",
-      "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports",
-      "title_zh": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports",
-      "ts": 1796664989
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Scott Melker discusses Strategy's (MSTR) latest bitcoin (BTC-USD) purchase of 500 tokens, bringing the crypto asset holder's total to 853,000 bitcoin. \"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily do",
-      "first_seen": 1796665648,
-      "key": "strategypurchases500bitcoinbringingtotalto853k",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/video/strategy-purchases-500-bitcoin-bringing-total-to-853k-173032323.html?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Strategy purchases 500 bitcoin, bringing total to 853K",
-      "title_zh": "Strategy purchases 500 bitcoin, bringing total to 853K",
-      "ts": 1796664632
-    },
-    {
-      "coins": [],
-      "desc": "",
-      "first_seen": 1796665648,
-      "key": "nvidiatapsrussellreynoldstofindfirstevercompliancechiefbloomberg",
-      "kind": "macro",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-taps-russell-reynolds-to-find-firstever-compliance-chief--bloomberg-5071492",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Investing.com 股市",
-      "tag": "中性",
-      "title": "Nvidia taps Russell Reynolds to find first-ever compliance chief - Bloomberg",
-      "title_zh": "Nvidia taps Russell Reynolds to find first-ever compliance chief - Bloomberg",
-      "ts": 1796664491
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "The leading digital asset manager expects Bitcoin to face near-term challenges.",
-      "first_seen": 1796665648,
-      "key": "coinsharespredictsbitcoinwillstruggletobreakthrough100kin2027hereswhytheyreright",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/07/coinshares-predicts-bitcoin-will-struggle-to-break-through-usd100k-in-2027-here-s-why-they-re-right/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "CoinShares Predicts Bitcoin Will Struggle to Break Through $100K in 2027. Here's Why They're Right.",
-      "title_zh": "CoinShares Predicts Bitcoin Will Struggle to Break Through $100K in 2027. Here's Why They're Right.",
-      "ts": 1796664122
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Strategy added 500 Bitcoin at a steep discount, but the filing shows its far bigger spend went somewhere else entirely.",
-      "first_seen": 1796665648,
-      "key": "microstrategybuysbitcoindipamidaifears",
-      "kind": "macro",
-      "link": "https://www.thestreet.com/crypto/markets/microstrategy-buys-bitcoin-dip-amid-ai-fears?.tsrc=rss",
-      "reason": "利多词: 买入；利空词: 恐慌",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "MicroStrategy buys Bitcoin dip amid AI fears",
-      "title_zh": "MicroStrategy buys Bitcoin dip amid AI fears",
-      "ts": 1796664071
-    },
-    {
-      "coins": [],
-      "desc": "If you own AST SpaceMobile, the past year has been painful. The shares closed at about $28 on Friday, December 4, down about 60% from a year earlier, while the S&P 500 gained about 8% over the same dates. That fall came in a year when the c",
-      "first_seen": 1796665648,
-      "key": "whatsentastspacemobilestocklower",
-      "kind": "macro",
-      "link": "https://www.trefis.com/stock/asts/articles/631869/what-sent-ast-spacemobile-stock-lower/2026-12-07?.tsrc=rss",
-      "reason": "利多词: 上涨；利空词: 下跌（多空相抵）",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "What Sent AST SpaceMobile Stock Lower?",
-      "title_zh": "What Sent AST SpaceMobile Stock Lower?",
-      "ts": 1796663915
-    },
-    {
-      "coins": [],
-      "desc": "S&P 500 third-quarter earnings growth remained above pre-season forecasts last week as the reporting",
-      "first_seen": 1796665648,
-      "key": "sp500thirdquarterearningsgrowthholdsaboveforecastsoppenheimersays",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-third-quarter-earnings-171819752.html?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "S&P 500 Third-Quarter Earnings Growth Holds Above Forecasts, Oppenheimer Says",
-      "title_zh": "S&P 500 Third-Quarter Earnings Growth Holds Above Forecasts, Oppenheimer Says",
-      "ts": 1796663899
-    },
-    {
       "coins": [
         "BTC"
       ],
@@ -167,152 +402,6 @@
       "ts": 1796663855
     },
     {
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "desc": "Scott Melker unpacks the biggest question in crypto: Is Bitcoin (BTC-USD) bottoming? Elon Musk weighs in on Bitcoin's (BTC-USD) safety; the Ethereum (ETH-USD) Foundation advises users to withdraw from Tornado Cash (TORN-USD); Michael Saylor",
-      "first_seen": 1796665648,
-      "key": "everybitcoinbottomsignalisflashingatonceheresthedata",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/video/every-bitcoin-bottom-signal-is-flashing-at-once-heres-the-data-172124021.html?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Every Bitcoin bottom signal is flashing at once: Here’s the data",
-      "title_zh": "Every Bitcoin bottom signal is flashing at once: Here’s the data",
-      "ts": 1796663670
-    },
-    {
-      "coins": [],
-      "desc": "",
-      "first_seen": 1796665648,
-      "key": "nasdaq100bearmarketstatusdeepcorrectionnotyetconfirmed",
-      "kind": "macro",
-      "link": "https://www.investing.com/news/stock-market-news/nasdaq-100-bear-market-status-deep-correction-not-yet-confirmed-93CH-5071480",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Investing.com 股市",
-      "tag": "中性",
-      "title": "Nasdaq 100 bear market status: deep correction, not yet confirmed",
-      "title_zh": "Nasdaq 100 bear market status: deep correction, not yet confirmed",
-      "ts": 1796663343
-    },
-    {
-      "coins": [],
-      "desc": "",
-      "first_seen": 1796665648,
-      "key": "ukstocksloweratcloseoftradeinvestingcomunitedkingdom100down005",
-      "kind": "macro",
-      "link": "https://www.investing.com/news/stock-market-news/uk-stocks-lower-at-close-of-trade-investingcom-united-kingdom-100-down-005-5071479",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Investing.com 股市",
-      "tag": "中性",
-      "title": "U.K. stocks lower at close of trade; Investing.com United Kingdom 100 down 0.05%",
-      "title_zh": "U.K. stocks lower at close of trade; Investing.com United Kingdom 100 down 0.05%",
-      "ts": 1796663342
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "A quantum scare hammered Bitcoin's biggest corporate holder while Michael Saylor urged patience, and peers like Coinbase and MARA barely flinched. What does Strategy's debt-heavy structure mean for anyone betting on a comeback?",
-      "first_seen": 1796665648,
-      "key": "michaelsaylordeclaredtheevidencenotthecalendarwilldecideanybitcoinquantummigrati",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/2026/12/07/michael-saylor-declared-the-evidence-not-the-calendar-will-decide-any-bitcoin-quantum-migration-strategy-is-down-21-over-the-past-week-can-it-climb-back-to-100/?.tsrc=rss",
-      "reason": "利多词: 攀升",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Michael Saylor Declared ‘The Evidence, Not the Calendar’ Will Decide Any Bitcoin Quantum Migration. Strategy Is Down 21% Over the Past Week. Can It Climb Back to $100?",
-      "title_zh": "Michael Saylor Declared ‘The Evidence, Not the Calendar’ Will Decide Any Bitcoin Quantum Migration. Strategy Is Down 21% Over the Past Week. Can It Climb Back to $100?",
-      "ts": 1796662936
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "A London-listed firm dumped a chunk of its Bitcoin stash to clear a loan that was never close to triggering. Trump Media, MARA and Strategy all carry debt too, but their terms differ sharply, and one filing could change everything.",
-      "first_seen": 1796665648,
-      "key": "abitcointreasurycompanyjustsold805btcatalosswhocouldbenext",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/07/a-bitcoin-treasury-company-just-sold-805-btc-at-a-loss-who-could-be-next/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "A Bitcoin Treasury Company Just Sold 805 BTC at a Loss. Who Could Be Next?",
-      "title_zh": "A Bitcoin Treasury Company Just Sold 805 BTC at a Loss. Who Could Be Next?",
-      "ts": 1796662904
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now, the price of Bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
-      "first_seen": 1796665648,
-      "key": "theplummetingpriceofbitcoinhasputtrumpmediainadifficultspot",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/plummeting-price-bitcoin-put-trump-170003646.html?.tsrc=rss",
-      "reason": "利空词: 下跌",
-      "score": -1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-      "title_zh": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-      "ts": 1796662803
-    },
-    {
-      "coins": [
-        "ETH"
-      ],
-      "desc": "Consumer staples are crushing tech as the AI trade unwinds, just like 2000. One number shows whether the run can last.",
-      "first_seen": 1796665648,
-      "key": "aitradeunwindcrownsonewinningsectorjustlikethe2000dotcombustdid",
-      "kind": "macro",
-      "link": "https://beincrypto.com/ai-unwind-consumer-staples-dot-com/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "AI Trade Unwind Crowns One Winning Sector Just Like the 2000 Dot-Com Bust Did",
-      "title_zh": "AI Trade Unwind Crowns One Winning Sector Just Like the 2000 Dot-Com Bust Did",
-      "ts": 1796662767
-    },
-    {
-      "coins": [],
-      "desc": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. In the latest quarter, the bond market dominated discussions as the 10-year Treasury yield rose t",
-      "first_seen": 1796665648,
-      "key": "berkshirehathawaybrkaleveragesfortressbalancesheetforopportunisticinvestments",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-leverages-fortress-165616701.html?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Berkshire Hathaway (BRK-A) Leverages Fortress Balance Sheet for Opportunistic Investments",
-      "title_zh": "Berkshire Hathaway (BRK-A) Leverages Fortress Balance Sheet for Opportunistic Investments",
-      "ts": 1796662576
-    },
-    {
-      "coins": [],
-      "desc": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. In the latest quarter, the bond market dominated discussions as the 10-year Treasury yield rose t",
-      "first_seen": 1796665648,
-      "key": "rogerscommunicationsrcicompletedfullacquisitionofmapleleafsportsentertainment",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/rogers-communications-rci-completed-full-165258382.html?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Rogers Communications (RCI) Completed Full Acquisition of Maple Leaf Sports & Entertainment",
-      "title_zh": "Rogers Communications (RCI) Completed Full Acquisition of Maple Leaf Sports & Entertainment",
-      "ts": 1796662378
-    },
-    {
       "coins": [],
       "desc": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventually on weekends.",
       "first_seen": 1796665648,
@@ -326,36 +415,6 @@
       "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
       "title_zh": "NYSE parent ICE to allow USDC as collateral for crypto futures",
       "ts": 1796662349
-    },
-    {
-      "coins": [],
-      "desc": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. In the latest quarter, the bond market dominated discussions as the 10-year Treasury yield rose t",
-      "first_seen": 1796665648,
-      "key": "hewlettpackardenterprisehpeleadsfundperformancebehindstrongaiinfrastructurespend",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/technology/ai/articles/hewlett-packard-enterprise-hpe-leads-164919025.html?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Hewlett Packard Enterprise (HPE) Leads Fund Performance Behind Strong AI Infrastructure Spend",
-      "title_zh": "Hewlett Packard Enterprise (HPE) Leads Fund Performance Behind Strong AI Infrastructure Spend",
-      "ts": 1796662159
-    },
-    {
-      "coins": [],
-      "desc": "The Dow slipped Monday after Elon Musk's Tesla and SpaceX ended merger talks. President Trump spoke out on interest rates.",
-      "first_seen": 1796665648,
-      "key": "stockmarkettodaydowdipsamidteslamergerdramaratehikeseendespitethistrumpcalllivec",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-dips.html?.tsrc=rss",
-      "reason": "利空词: 加息",
-      "score": -4,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Stock Market Today: Dow Dips Amid Tesla Merger Drama; Rate Hike Seen Despite This Trump Call (Live Coverage)",
-      "title_zh": "Stock Market Today: Dow Dips Amid Tesla Merger Drama; Rate Hike Seen Despite This Trump Call (Live Coverage)",
-      "ts": 1796662119
     },
     {
       "coins": [],
@@ -393,55 +452,6 @@
       "coins": [
         "BTC"
       ],
-      "desc": "A 667.85 BTC purchase made after the market closed on Dec. 4, plus 90 BTC over the past week, puts Strive narrowly ahead of Twenty One Capital and Metaplanet on BitcoinTreasuries.NET’s tracker.",
-      "first_seen": 1796665648,
-      "key": "striveclimbstono2amongpublicbitcointreasurycompaniesafter30millionbuy",
-      "kind": "macro",
-      "link": "https://unchainedcrypto.com/strive-climbs-to-no-2-among-public-bitcoin-treasury-companies-after-30-million-buy/?.tsrc=rss",
-      "reason": "利多词: 攀升、买入",
-      "score": 4,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Strive Climbs to No. 2 Among Public Bitcoin Treasury Companies After $30 Million Buy",
-      "title_zh": "Strive Climbs to No. 2 Among Public Bitcoin Treasury Companies After $30 Million Buy",
-      "ts": 1796661957
-    },
-    {
-      "coins": [],
-      "desc": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. Despite macroeconomic volatility and the 10-year Treasury yield reaching 5.3%, U.S. GDP growth ac",
-      "first_seen": 1796665648,
-      "key": "franklinbsprealtytrustfbrtfundamentalsimproveddespiteinterestrateindustryheadwin",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/real-estate/articles/franklin-bsp-realty-trust-fbrt-164446978.html?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Franklin BSP Realty Trust (FBRT) Fundamentals Improved Despite Interest Rate Industry Headwinds",
-      "title_zh": "Franklin BSP Realty Trust (FBRT) Fundamentals Improved Despite Interest Rate Industry Headwinds",
-      "ts": 1796661886
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Elon Musk says Bitcoin (CRYPTO: BTC) holders have little reason to panic over recent warnings about threats to cryp...",
-      "first_seen": 1796665648,
-      "key": "muskreassuresbitcoinholdersasteslaandspacexendmergertalks",
-      "kind": "macro",
-      "link": "https://www.cryptoprowl.com/releases/musk-reassures-bitcoin-holders-as-tesla-and-spacex-end-merger-talks-8263?.tsrc=rss",
-      "reason": "利空词: 警告",
-      "score": -1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Musk Reassures Bitcoin Holders as Tesla and SpaceX End Merger Talks",
-      "title_zh": "Musk Reassures Bitcoin Holders as Tesla and SpaceX End Merger Talks",
-      "ts": 1796661600
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
       "desc": "Strive added 758 BTC last week, bringing its total bitcoin holdings to 44,210 BTC once the purchase settles.",
       "first_seen": 1796661982,
       "key": "strivescoopsupanother758btcfor35millionbecomeslargestpubliccompanybitcoinholdera",
@@ -471,21 +481,6 @@
       "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
       "title_zh": "“开火，准备，瞄准”：Tom Lee 在量子崩溃期间买入以太坊下跌",
       "ts": 1796660706
-    },
-    {
-      "coins": [],
-      "desc": "The Federal Reserve is widely expected to raise its benchmark interest rate by a quarter percentage point at its December meeting.",
-      "first_seen": 1796661982,
-      "key": "thefedislikelytoraiseinterestratesondec9hereswhatthatmeansforborrowers",
-      "kind": "macro",
-      "link": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "CNBC 头条",
-      "tag": "中性",
-      "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-      "title_zh": "美联储可能会在 12 月 9 日加息——这对借款人意味着什么",
-      "ts": 1796660580
     }
   ],
   "meta": {
@@ -499,13 +494,13 @@
       "Cointelegraph": "ok 30",
       "Decrypt": "ok 36",
       "Investing.com 加密": "ok 10",
-      "Investing.com 股市": "ok 4",
-      "MarketWatch": "ok 2",
+      "Investing.com 股市": "ok 2",
+      "MarketWatch": "ok 1",
       "The Block": "ok 19",
-      "Yahoo Finance": "ok 19",
+      "Yahoo Finance": "ok 17",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-07T18:47:50+01:00",
-  "updated_unix": 1796665670
+  "updated": "2026-12-07T19:46:39+01:00",
+  "updated_unix": 1796669199
 }
