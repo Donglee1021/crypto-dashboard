@@ -175,12 +175,12 @@
     }
   ],
   "influence": {
-    "bias": -0.085,
+    "bias": -0.095,
     "corr": 0.149,
     "corr_label": "弱",
-    "equity_chg": -0.3,
+    "equity_chg": -0.39,
     "equity_name": "纳指期货",
-    "line": "美股休市，纳指期货跌0.3%、VIX上升、美债收益率下降，相关性低，对加密影响有限",
+    "line": "美股休市，纳指期货跌0.4%、VIX上升、美债收益率下降，相关性低，对加密影响有限",
     "session": "closed",
     "stale": false
   },
@@ -234,27 +234,27 @@
       "unit": ""
     },
     "标普期货 ES": {
-      "chg": -0.21,
-      "chg_1d": -0.21,
+      "chg": -0.22,
+      "chg_1d": -0.22,
       "chg_5d": -0.84,
-      "chg_intraday": -0.14,
-      "last": 7289.5,
+      "chg_intraday": -0.15,
+      "last": 7289.0,
       "role": "equity_fut",
       "stale": false,
       "symbol": "ES=F",
-      "time_unix": 1796607722,
+      "time_unix": 1796611362,
       "unit": ""
     },
     "纳指期货 NQ": {
-      "chg": -0.3,
-      "chg_1d": -0.3,
-      "chg_5d": -0.9,
-      "chg_intraday": -0.25,
-      "last": 26855.75,
+      "chg": -0.39,
+      "chg_1d": -0.39,
+      "chg_5d": -0.98,
+      "chg_intraday": -0.33,
+      "last": 26833.75,
       "role": "equity_fut",
       "stale": false,
       "symbol": "NQ=F",
-      "time_unix": 1796607722,
+      "time_unix": 1796611362,
       "unit": ""
     },
     "纳斯达克100": {
@@ -282,15 +282,15 @@
       "unit": "%"
     },
     "美元指数 DXY": {
-      "chg": 0.12,
-      "chg_1d": 0.12,
-      "chg_5d": 0.61,
-      "chg_intraday": 0.08,
-      "last": 105.028,
+      "chg": 0.13,
+      "chg_1d": 0.13,
+      "chg_5d": 0.62,
+      "chg_intraday": 0.09,
+      "last": 105.037,
       "role": "dxy",
       "stale": false,
       "symbol": "DX-Y.NYB",
-      "time_unix": 1796607723,
+      "time_unix": 1796611361,
       "unit": ""
     },
     "贝莱德 IBIT": {
@@ -310,6 +310,6 @@
     "code": "closed",
     "label": "休市"
   },
-  "updated": "2026-12-07T02:52:05+01:00",
-  "updated_unix": 1796608325
+  "updated": "2026-12-07T03:52:45+01:00",
+  "updated_unix": 1796611965
 }
