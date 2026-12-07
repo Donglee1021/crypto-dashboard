@@ -6,17 +6,79 @@
     {
       "coins": [],
       "desc": "Futures opened with Nvidia accounting adding to stock market concerns. 23-hour trading starting Sunday night.",
-      "first_seen": 1796600124,
-      "key": "dowjonesfuturesrisewithnvidiainfocus23hourtradingbegins",
+      "first_seen": 1796603022,
+      "key": "dowjonesfuturesrisewithnvidiainfocus23hourtradingbeginstonight",
       "kind": "macro",
       "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-rise-with.html?.tsrc=rss",
       "reason": "利多词: 上升",
       "score": 2,
       "source": "Yahoo Finance",
       "tag": "利多",
-      "title": "Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins.",
-      "title_zh": "道琼斯期货上涨，英伟达成为焦点。 23小时交易开始。",
-      "ts": 1796599615
+      "title": "Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
+      "title_zh": "道琼斯期货上涨，英伟达成为焦点。 23 小时交易今晚开始。",
+      "ts": 1796602714
+    },
+    {
+      "coins": [],
+      "desc": "",
+      "first_seen": 1796603022,
+      "key": "usstockindexfuturesriseonnvidiarelieffedratehikeinfocus",
+      "kind": "macro",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
+      "reason": "利多词: 上升；利空词: 加息",
+      "score": -2,
+      "source": "Investing.com 股市",
+      "tag": "利空",
+      "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
+      "title_zh": "英伟达解困，美国股指期货上涨；美联储加息成为焦点",
+      "ts": 1796601606
+    },
+    {
+      "coins": [],
+      "desc": "",
+      "first_seen": 1796603022,
+      "key": "usstockssteptowarderaofendlesstrade",
+      "kind": "macro",
+      "link": "https://www.investing.com/news/stock-market-news/us-stocks-step-toward-era-of-endless-trade-5069803",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Investing.com 股市",
+      "tag": "中性",
+      "title": "US stocks step toward era of endless trade",
+      "title_zh": "美股迈向无限交易时代",
+      "ts": 1796601277
+    },
+    {
+      "coins": [
+        "ETH"
+      ],
+      "desc": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.",
+      "first_seen": 1796603022,
+      "key": "cryptographybehindtornadocashcannolongerbetrustedefsays",
+      "kind": "crypto",
+      "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "reason": "利空词: 警告",
+      "score": -1,
+      "source": "Cointelegraph",
+      "tag": "中性",
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "title_zh": "EF 表示，Tornado Cash 背后的加密技术“不再可信”",
+      "ts": 1796600971
+    },
+    {
+      "coins": [],
+      "desc": "Futures are staying, 23-hour trading starts for five exchanges, the Fed meets, and Nvidia’s CEO Jensen Huang heads back to Capitol Hill.",
+      "first_seen": 1796603022,
+      "key": "stockfuturesedgehigheraheadofhistoric23hourtradinglaunchandfedweek",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/m/6e85b09d-85c4-334b-8bf3-297f89687160/stock-futures-edge-higher.html?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
+      "title_zh": "在历史性的 23 小时交易启动和美联储周到来之前，股票期货小幅走高",
+      "ts": 1796599620
     },
     {
       "coins": [],
@@ -178,21 +240,6 @@
     },
     {
       "coins": [],
-      "desc": "Futures are staying, 23-hour trading starts for five exchanges, the Fed meets, and Nvidia’s CEO Jensen Huang heads back to Capitol Hill.",
-      "first_seen": 1796597497,
-      "key": "stockfutures23hourtradingthefednvidiashuangandmuchmore",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/m/6e85b09d-85c4-334b-8bf3-297f89687160/stock-futures%2C-23-hour.html?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Stock Futures, 23-Hour Trading, the Fed, Nvidia’s Huang, and Much More",
-      "title_zh": "股票期货、23 小时交易、美联储、Nvidia 的黄仁勋等等",
-      "ts": 1796591040
-    },
-    {
-      "coins": [],
       "desc": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
       "first_seen": 1796591556,
       "key": "jensenhuangscongressionaltestimonydeepensthenvidiaquandarythisismyplanforthestoc",
@@ -252,36 +299,6 @@
       "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
       "title_zh": "Vitalik Buterin 表示以太坊验证器背后的加密技术“不再安全”",
       "ts": 1796588020
-    },
-    {
-      "coins": [],
-      "desc": "",
-      "first_seen": 1796591556,
-      "key": "exclusiveusnsaweighingrestrictionsonaipoweredcryptographywork",
-      "kind": "macro",
-      "link": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Investing.com 股市",
-      "tag": "中性",
-      "title": "Exclusive-US NSA weighing restrictions on AI-powered cryptography work",
-      "title_zh": "美国国家安全局独家考虑限制人工智能加密工作",
-      "ts": 1796587941
-    },
-    {
-      "coins": [],
-      "desc": "",
-      "first_seen": 1796591556,
-      "key": "couldteslasrobotaxisbecomeamultibilliondollarcashmachine",
-      "kind": "macro",
-      "link": "https://www.investing.com/news/stock-market-news/could-teslas-robotaxis-become-a-multibilliondollar-cash-machine-5069729",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Investing.com 股市",
-      "tag": "中性",
-      "title": "Could Tesla’s robotaxis become a multibillion-dollar cash machine?",
-      "title_zh": "特斯拉的机器人出租车能否成为价值数十亿美元的提款机？",
-      "ts": 1796587598
     },
     {
       "coins": [
@@ -462,30 +479,13 @@
       "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
       "title_zh": "以太坊基金会表示广泛使用的加密技术很弱，敦促 Tornado Cash 用户提取资金",
       "ts": 1796577284
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
-      "first_seen": 1796573134,
-      "key": "thisa16zbackedprojectsaysitcanshieldbitcoinfromquantumattackstodaywithalaptop",
-      "kind": "crypto",
-      "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
-      "reason": "利多词: 上调评级",
-      "score": 1,
-      "source": "Decrypt",
-      "tag": "中性",
-      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-      "title_zh": "这个 a16z 支持的项目表示，它可以通过笔记本电脑保护比特币免受量子攻击",
-      "ts": 1796572863
     }
   ],
   "meta": {
     "count": 30,
     "kept_previous": false,
     "sources": {
-      "CNBC 头条": "ok 10",
+      "CNBC 头条": "ok 9",
       "CNBC 经济": "ok 23",
       "CNBC 金融": "ok 14",
       "CoinDesk": "失败: HTTPError: HTTP Error 429: Too Many Requests",
@@ -499,6 +499,6 @@
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-07T00:35:26+01:00",
-  "updated_unix": 1796600126
+  "updated": "2026-12-07T01:23:44+01:00",
+  "updated_unix": 1796603024
 }
