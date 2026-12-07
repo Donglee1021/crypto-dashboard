@@ -5,6 +5,299 @@
   "items": [
     {
       "coins": [],
+      "desc": "",
+      "first_seen": 1796658589,
+      "key": "healthcarestocksproveanantidotetotechtremors",
+      "kind": "macro",
+      "link": "https://www.investing.com/news/stock-market-news/healthcare-stocks-prove-an-antidote-to-tech-tremors-5069940",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Investing.com 股市",
+      "tag": "中性",
+      "title": "Healthcare stocks prove an antidote to tech tremors",
+      "title_zh": "Healthcare stocks prove an antidote to tech tremors",
+      "ts": 1796658164
+    },
+    {
+      "coins": [],
+      "desc": "Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing.",
+      "first_seen": 1796658589,
+      "key": "nvidiasstockdropsas10qdelayraisesfreshquestionsforinvestors",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
+      "reason": "利空词: 下跌",
+      "score": -2,
+      "source": "MarketWatch",
+      "tag": "利空",
+      "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+      "title_zh": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+      "ts": 1796657940
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Elon Musk said Bitcoin had time to upgrade its cryptography and forecast \"universal epic income\" within five to 10 years.",
+      "first_seen": 1796658589,
+      "key": "elonmusksaysbitcoinhasplentyoftimetoaddresscryptographicthreatsasteslaspacexmerg",
+      "kind": "crypto",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
+      "reason": "利多词: 上调评级",
+      "score": 1,
+      "source": "The Block",
+      "tag": "中性",
+      "title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end",
+      "title_zh": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end",
+      "ts": 1796657934
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "No one can order bitcoin's fix, and few can check its math, which is how a quantum scare turned into a fire sale.",
+      "first_seen": 1796658589,
+      "key": "bitcoins16trillionroutshowshowitstwogreateststrengthsbecameitsbiggestweaknesses",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/markets/article/bitcoins-16-trillion-rout-shows-how-its-two-greatest-strengths-became-its-biggest-weaknesses-153456892.html?.tsrc=rss",
+      "reason": "利空词: 疲弱",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Bitcoin's $1.6 trillion rout shows how its two greatest strengths became its biggest weaknesses",
+      "title_zh": "Bitcoin's $1.6 trillion rout shows how its two greatest strengths became its biggest weaknesses",
+      "ts": 1796657696
+    },
+    {
+      "coins": [],
+      "desc": "Stock Market Today: The Dow slipped and the Nasdaq fell Monday after Elon Musk's Tesla and SpaceX ended merger talks. Chip plays skid.",
+      "first_seen": 1796658589,
+      "key": "stockmarkettodaydowdipsamidteslamergerdramachipsslideasnvidiadivesonthisissueliv",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-dips.html?.tsrc=rss",
+      "reason": "利空词: 下滑",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Stock Market Today: Dow Dips Amid Tesla Merger Drama; Chips Slide As Nvidia Dives On This Issue (Live Coverage)",
+      "title_zh": "Stock Market Today: Dow Dips Amid Tesla Merger Drama; Chips Slide As Nvidia Dives On This Issue (Live Coverage)",
+      "ts": 1796657512
+    },
+    {
+      "coins": [],
+      "desc": "",
+      "first_seen": 1796658589,
+      "key": "turkeystocksloweratcloseoftradebist100down211",
+      "kind": "macro",
+      "link": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-211-5071388",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Investing.com 股市",
+      "tag": "中性",
+      "title": "Turkey stocks lower at close of trade; BIST 100 down 2.11%",
+      "title_zh": "Turkey stocks lower at close of trade; BIST 100 down 2.11%",
+      "ts": 1796657404
+    },
+    {
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "desc": "The Fed hike is priced in. Warsh's silence on January now decides whether stocks and Bitcoin rally into year-end.",
+      "first_seen": 1796658589,
+      "key": "thehikeispricedclarityisntwhywarshssilenceistherealyearendrisk",
+      "kind": "macro",
+      "link": "https://beincrypto.com/warsh-fed-hike-guidance-year-end-rally/?.tsrc=rss",
+      "reason": "利多词: 反弹/上涨；利空词: 加息（多空相抵）",
+      "score": -1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "The Hike Is Priced, Clarity Isn't: Why Warsh's Silence Is the Real Year-End Risk",
+      "title_zh": "The Hike Is Priced, Clarity Isn't: Why Warsh's Silence Is the Real Year-End Risk",
+      "ts": 1796656889
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "The main digital asset went back above $48,000 on Monday after falling as low as $41,000.",
+      "first_seen": 1796658589,
+      "key": "bitcoinplungedasaithreatsparkedcryptoselloffitreboundedafterpanicsubsidedsomewha",
+      "kind": "macro",
+      "link": "https://www.ibtimes.com/bitcoin-falls-below-50000-security-fears-3810543?.tsrc=rss",
+      "reason": "利多词: 反弹；利空词: 暴跌、下跌、抛售",
+      "score": -3,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Bitcoin Plunged as AI Threat Sparked Crypto Sell-Off. It Rebounded After Panic Subsided Somewhat.",
+      "title_zh": "Bitcoin Plunged as AI Threat Sparked Crypto Sell-Off. It Rebounded After Panic Subsided Somewhat.",
+      "ts": 1796656858
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Key TakeawaysElon Musk told Tim Pool that bitcoin can handle AI-driven threats to its cryptography with much longer keys, at the cost of more bandwidth and compute. Changing Bitcoin’s signatures takes agreement across the whole network, so ",
+      "first_seen": 1796658589,
+      "key": "muskplentyoftimeforbitcoinhisfixisbiggerkeysstrategyneedsallthehelpitcanget",
+      "kind": "macro",
+      "link": "https://www.tikr.com/blog/musk-plenty-of-time-for-bitcoin-his-fix-is-bigger-keys-strategy-needs-all-the-help-it-can-get?ref=yahoofinance&tlnk=yf-261207-6pjwhw8f&.tsrc=rss",
+      "reason": "利空词: 禁令",
+      "score": -1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Musk: “Plenty of Time for Bitcoin.” His Fix Is Bigger Keys. Strategy Needs All the Help It Can Get",
+      "title_zh": "Musk: “Plenty of Time for Bitcoin.” His Fix Is Bigger Keys. Strategy Needs All the Help It Can Get",
+      "ts": 1796656626
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Bitcoin rebounded on Monday after a week of heavy losses sparked by a US warning that AI discoveries threaten encryption currently in use. Banks and payment systems face the same issue. Only 8% of European banks surveyed by the EU's banking",
+      "first_seen": 1796658589,
+      "key": "bitcoinandbanksfaceaiencryptionthreatwhichassetsaremostatrisk",
+      "kind": "macro",
+      "link": "https://www.euronews.com/2026/12/07/bitcoin-and-banks-face-ai-encryption-threat-which-assets-are-most-at-risk?.tsrc=rss",
+      "reason": "利多词: 反弹；利空词: 禁令、亏损、警告",
+      "score": -3,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Bitcoin and banks face AI encryption threat: Which assets are most at risk?",
+      "title_zh": "Bitcoin and banks face AI encryption threat: Which assets are most at risk?",
+      "ts": 1796656031
+    },
+    {
+      "coins": [],
+      "desc": "The business's fundamentals and stock valuation provide insight into the investment opportunity.",
+      "first_seen": 1796658589,
+      "key": "cocacolaisup36makingitoneofthebestperformingdowjonesstocksthisyearistheremoreroo",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/07/coca-cola-is-up-36-making-it-one-of-the-best-performing-dow-jones-stocks-this-year-is-there-more-room-to-run/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Coca-Cola Is Up 36%, Making It One of the Best-Performing Dow Jones Stocks This Year. Is There More Room to Run?",
+      "title_zh": "Coca-Cola Is Up 36%, Making It One of the Best-Performing Dow Jones Stocks This Year. Is There More Room to Run?",
+      "ts": 1796655902
+    },
+    {
+      "coins": [],
+      "desc": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
+      "first_seen": 1796654456,
+      "key": "micronisthecanaryintheaicoalmineraisingthestakesfornextweeksearnings",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+      "reason": "利空词: 下跌",
+      "score": -1,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+      "title_zh": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+      "ts": 1796655720
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Binance co-CEO Richard Teng told CNBC that Bitcoin was either at or near its bottom when trading at around $40,000 over the weekend.",
+      "first_seen": 1796658589,
+      "key": "etorobinanceceospushbackonbitcoinquantumfearsanthonyscaramuccisaysitsaleveragest",
+      "kind": "macro",
+      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/etoro-binance-ceos-push-back-on-bitcoin-quantum-fears-anthony-scaramucci-says-its-a-leverage-story/cN5WZP9R9Mm?.tsrc=rss",
+      "reason": "利空词: 恐慌",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "eToro, Binance CEOs Push Back On Bitcoin Quantum Fears: Anthony Scaramucci Says 'It's a Leverage Story'",
+      "title_zh": "eToro, Binance CEOs Push Back On Bitcoin Quantum Fears: Anthony Scaramucci Says 'It's a Leverage Story'",
+      "ts": 1796655677
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Bitcoin pulled back from a fresh two-year low hit over the weekend and analysts are looking at what’s next, as well as its relation to the S&P 500.",
+      "first_seen": 1796658589,
+      "key": "whatbitcoinsworsttwodaylossonrecordsignalsforthesp500snextmove",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
+      "title_zh": "What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
+      "ts": 1796655660
+    },
+    {
+      "coins": [],
+      "desc": "Microsoft closed at $450 on Friday, about 19% below its November 4 high, while the S&P 500 lost about 5% over the same month. Most of this drop is Microsoft's own, and a market-wide sell-off would come on top of it. So it helps to know how ",
+      "first_seen": 1796658589,
+      "key": "howmuchcouldyouloseinmicrosoftstock",
+      "kind": "macro",
+      "link": "https://www.trefis.com/stock/msft/articles/631746/how-much-could-you-lose-in-microsoft-stock/2026-12-07?.tsrc=rss",
+      "reason": "利空词: 下跌、抛售",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "How Much Could You Lose In Microsoft Stock?",
+      "title_zh": "How Much Could You Lose In Microsoft Stock?",
+      "ts": 1796655425
+    },
+    {
+      "coins": [
+        "ETH"
+      ],
+      "desc": "Bitmine bought 8,623 ETH, bringing its treasury to 6.1 million ETH as Tom Lee criticized quantum-related market selling.",
+      "first_seen": 1796658589,
+      "key": "tomleecallscryptoselloffoveraiandquantumfearsafirereadyaimreactionasbitmineadds8",
+      "kind": "crypto",
+      "link": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
+      "reason": "利空词: 抛售、恐慌",
+      "score": -4,
+      "source": "The Block",
+      "tag": "利空",
+      "title": "Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH",
+      "title_zh": "Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH",
+      "ts": 1796655419
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "",
+      "first_seen": 1796658589,
+      "key": "bitcoinreboundsto465kafteraiencryptionfearssparkcryptocrash",
+      "kind": "crypto",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-to-465k-after-encryption-fears-spark-crypto-crash-5069812",
+      "reason": "利多词: 反弹；利空词: 崩跌、恐慌",
+      "score": -2,
+      "source": "Investing.com 加密",
+      "tag": "利空",
+      "title": "Bitcoin rebounds to $46.5k after AI, encryption fears spark crypto crash",
+      "title_zh": "Bitcoin rebounds to $46.5k after AI, encryption fears spark crypto crash",
+      "ts": 1796655122
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "BTQ Technologies Corp. (NASDAQ:BTQ) announced the completion of an external security audit of its Bitcoin Quantum blockchain network by Quarkslab, a subsidiary of Airbus Defence and Space, and established a target of the first quarter of 20",
+      "first_seen": 1796658589,
+      "key": "btqtechnologiescompletesexternalsecurityauditofbitcoinquantumandtargetsq12027mai",
+      "kind": "macro",
+      "link": "https://investorshub.advfn.com/market-news/article/41359/btq-technologies-completes-external-security-audit-of-bitcoin-quantum-and-targets-q1-2027-mainnet-launch?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "BTQ Technologies Completes External Security Audit of Bitcoin Quantum and Targets Q1 2027 Mainnet Launch",
+      "title_zh": "BTQ Technologies Completes External Security Audit of Bitcoin Quantum and Targets Q1 2027 Mainnet Launch",
+      "ts": 1796654787
+    },
+    {
+      "coins": [],
       "desc": "Crypto prices fell off a cliff on Friday, largely due to the “cryptography is cracked” rumor mill. Now the NSA is stepping in...",
       "first_seen": 1796654456,
       "key": "morningminutethensawantsclearancesforaicryptographyresearch",
@@ -34,6 +327,38 @@
       "ts": 1796654220
     },
     {
+      "coins": [],
+      "desc": "Wall Street shunned Apple in 2016 while Buffett quietly bought. A decade later, the stock has lapped the S&P 500, yet the author still refuses to buy today. What does the market's favorite winner now demand from investors?",
+      "first_seen": 1796658589,
+      "key": "ifyouinvested10000inapplewhenwarrenbuffettdidhereswhatyoudhavetoday",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/2026/12/07/if-you-invested-10000-in-apple-when-warren-buffett-did-heres-what-youd-have-today/?.tsrc=rss",
+      "reason": "利多词: 买入",
+      "score": 1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "If You Invested $10,000 in Apple When Warren Buffett Did, Here’s What You’d Have Today",
+      "title_zh": "If You Invested $10,000 in Apple When Warren Buffett Did, Here’s What You’d Have Today",
+      "ts": 1796654220
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Strategy balances its Bitcoin accumulation with major preferred stock buybacks, expanded repurchase authorization and changes to dividend payments.",
+      "first_seen": 1796658589,
+      "key": "mstrs227mpreferredbuybackisitscapitalstrategyshifting",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mstrs-227m-preferred-buyback-capital-143700650.html?.tsrc=rss",
+      "reason": "利多词: 增持、买入",
+      "score": 3,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "MSTR's $227M Preferred Buyback: Is Its Capital Strategy Shifting?",
+      "title_zh": "MSTR's $227M Preferred Buyback: Is Its Capital Strategy Shifting?",
+      "ts": 1796654220
+    },
+    {
       "coins": [
         "BTC"
       ],
@@ -51,34 +376,36 @@
       "ts": 1796653958
     },
     {
-      "coins": [],
-      "desc": "Dow futures were steady but Nasdaq futures fell as Elon Musk's Tesla and SpaceX ended merger talks. Nvidia dropped.",
-      "first_seen": 1796654456,
-      "key": "stockmarkettodaydowsteadynasdaqfallsasteslaspacexendmergertalksnvidiaslideslivec",
+      "coins": [
+        "BTC"
+      ],
+      "desc": "A quantum computing demo from NVIDIA sent crypto into a tailspin, and Michael Burry and Michael Saylor now read the wreckage in opposite ways. Which side should a retiree holding Strategy trust before the Fed speaks?",
+      "first_seen": 1796658589,
+      "key": "istilldonotbelievebitcoinisworthanywherenear40000oreven1000saysmichaelburrystrat",
       "kind": "macro",
-      "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow.html?.tsrc=rss",
-      "reason": "利空词: 下滑、下跌",
-      "score": -7,
+      "link": "https://247wallst.com/investing/2026/12/07/i-still-do-not-believe-bitcoin-is-worth-anywhere-near-40000-or-even-1000-says-michael-burry-strategy-lost-55-in-a-month-heres-whats-left-of-a-65-year-olds-100000/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
       "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Stock Market Today: Dow Steady, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Slides (Live Coverage)",
-      "title_zh": "Stock Market Today: Dow Steady, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Slides (Live Coverage)",
-      "ts": 1796653633
+      "tag": "中性",
+      "title": "‘I Still Do Not Believe Bitcoin Is Worth Anywhere Near $40,000. Or Even $1,000,’ Says Michael Burry. Strategy Lost 55% in a Month. Here’s What’s Left of a 65-Year-Old’s $100,000",
+      "title_zh": "‘I Still Do Not Believe Bitcoin Is Worth Anywhere Near $40,000. Or Even $1,000,’ Says Michael Burry. Strategy Lost 55% in a Month. Here’s What’s Left of a 65-Year-Old’s $100,000",
+      "ts": 1796653478
     },
     {
       "coins": [],
-      "desc": "",
-      "first_seen": 1796654456,
-      "key": "wallstfuturesslideonanthropicslowdowncallfeddecisionlooms",
+      "desc": "A collapsed mega-merger, a DOJ probe and a heavyweight chip stock in freefall have the index starting the week bruised. Yet one quiet signal suggests the panic may be smaller than it looks, and a 2 p.m. Fed statement could change the pictur",
+      "first_seen": 1796658589,
+      "key": "sp500todaywhatinvestorsneedtoknowbeforethestockmarketopens",
       "kind": "macro",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
-      "reason": "利空词: 下滑",
-      "score": -2,
-      "source": "Investing.com 股市",
-      "tag": "利空",
-      "title": "Wall St futures slide on Anthropic slowdown call; Fed decision looms",
-      "title_zh": "Wall St futures slide on Anthropic slowdown call; Fed decision looms",
-      "ts": 1796653295
+      "link": "https://247wallst.com/investing/2026/12/07/sp-500-today-what-investors-need-to-know-before-the-stock-market-opens-2/?.tsrc=rss",
+      "reason": "利空词: 调查",
+      "score": -1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+      "title_zh": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+      "ts": 1796653221
     },
     {
       "coins": [],
@@ -97,36 +424,6 @@
     },
     {
       "coins": [],
-      "desc": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.3% and the actively tr",
-      "first_seen": 1796654456,
-      "key": "exchangetradedfundsequityfutureslowerprebellmondayasdelayednvidiafilingaddstoaic",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141801128.html?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Delayed Nvidia Filing Adds to AI Concerns",
-      "title_zh": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Delayed Nvidia Filing Adds to AI Concerns",
-      "ts": 1796653081
-    },
-    {
-      "coins": [],
-      "desc": "Investing.com -- U.S. stocks fell Friday as selling in artificial intelligence names intensified, leaving the major averages roughly flat for the week heading into a pivotal Federal Reserve meeting.",
-      "first_seen": 1796654456,
-      "key": "dowjonesnasdaqsp500weeklypreviewfeddecisionloomsafterailedselloff",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-nasdaq-p-500-141634754.html?.tsrc=rss",
-      "reason": "利空词: 抛售",
-      "score": -2,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Dow Jones, Nasdaq, S&P 500 weekly preview: Fed decision looms after AI-led selloff",
-      "title_zh": "Dow Jones, Nasdaq, S&P 500 weekly preview: Fed decision looms after AI-led selloff",
-      "ts": 1796652994
-    },
-    {
-      "coins": [],
       "desc": "",
       "first_seen": 1796654456,
       "key": "trydexlaunchesmultimarkettradingplatformbringingcryptoperpetualsandtradfiinonete",
@@ -139,53 +436,6 @@
       "title": "Trydex Launches Multi-Market Trading Platform Bringing Crypto, Perpetuals, and TradFi in One Terminal",
       "title_zh": "Trydex Launches Multi-Market Trading Platform Bringing Crypto, Perpetuals, and TradFi in One Terminal",
       "ts": 1796652962
-    },
-    {
-      "coins": [],
-      "desc": "AI stocks are under pressure, and Tesla and SpaceX called off their merger talks.",
-      "first_seen": 1796654456,
-      "key": "ourtop10thingstowatchinthestockmarketmonday",
-      "kind": "macro",
-      "link": "https://www.cnbc.com/investingclub/2026/12/07/our-top-10-things-to-watch-in-the-stock-market-monday.html",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "CNBC 头条",
-      "tag": "中性",
-      "title": "Our top 10 things to watch in the stock market Monday",
-      "title_zh": "Our top 10 things to watch in the stock market Monday",
-      "ts": 1796652921
-    },
-    {
-      "coins": [],
-      "desc": "Stock Preachers News Commentary - A sharp Friday, December 4 selloff reshuffled the scoreboard, with major indexes falling hard on the day even as their weekly tallies told a more mixed story. The Nasdaq Composite and Russell 2000 held onto",
-      "first_seen": 1796654456,
-      "key": "fridayselloffscramblesscoreboardwhileweeklyindexlevelsstaymixed",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/friday-selloff-scrambles-scoreboard-while-141400031.html?.tsrc=rss",
-      "reason": "利空词: 下跌、抛售",
-      "score": -3,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Friday Selloff Scrambles Scoreboard While Weekly Index Levels Stay Mixed",
-      "title_zh": "Friday Selloff Scrambles Scoreboard While Weekly Index Levels Stay Mixed",
-      "ts": 1796652840
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Cryptocurrency treasury firm Strategy (NASDAQ: $MSTR) continued to purchase Bitcoin (CRYPTO: $BTC) over the past we...",
-      "first_seen": 1796654456,
-      "key": "strategybuysbitcoinasunrealizedlosseshit24billion",
-      "kind": "macro",
-      "link": "https://www.cryptoprowl.com/releases/strategy-buys-bitcoin-as-unrealized-losses-hit-24-billion-8255?.tsrc=rss",
-      "reason": "利多词: 买入；利空词: 亏损",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Strategy Buys Bitcoin As Unrealized Losses Hit $24 Billion",
-      "title_zh": "Strategy Buys Bitcoin As Unrealized Losses Hit $24 Billion",
-      "ts": 1796652720
     },
     {
       "coins": [
@@ -203,72 +453,6 @@
       "title": "Here’s what happened in crypto today",
       "title_zh": "Here’s what happened in crypto today",
       "ts": 1796652609
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Cryptocurrency exchange Binance has moved 248,000 Bitcoin (CRYPTO: $BTC) to new digital wallets after warning about...",
-      "first_seen": 1796654456,
-      "key": "binancemoves11billionofbitcointonewwallets",
-      "kind": "macro",
-      "link": "https://www.cryptoprowl.com/releases/binance-moves-11-billion-of-bitcoin-to-new-wallets-8251?.tsrc=rss",
-      "reason": "利空词: 警告",
-      "score": -1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Binance Moves $11 Billion Of Bitcoin To New Wallets",
-      "title_zh": "Binance Moves $11 Billion Of Bitcoin To New Wallets",
-      "ts": 1796652120
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Bitcoin prices (BTC-USD) have seemingly stabilized after falling below $41,000 per token over the weekend. The 8:30 Hosts Jake Conley, Julie Hyman, and Pras Subramanian discuss the National Security Agency's (NSA) report outlining how AI ad",
-      "first_seen": 1796654456,
-      "key": "asbitcoinpricessteadycouldaithreatenthecryptoassetscryptography",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/video/as-bitcoin-prices-steady-could-ai-threaten-the-crypto-assets-cryptography-140054675.html?.tsrc=rss",
-      "reason": "利空词: 下跌",
-      "score": -1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "As bitcoin prices steady, could AI threaten the crypto asset's cryptography?",
-      "title_zh": "As bitcoin prices steady, could AI threaten the crypto asset's cryptography?",
-      "ts": 1796652054
-    },
-    {
-      "coins": [],
-      "desc": "(Updates with economic data, recent oil price movement, world markets' overview and corporate stock",
-      "first_seen": 1796654456,
-      "key": "updateusequityfuturesmostlylowerprebellastradersanticipatefedratedecisionthiswee",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-135415412.html?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Update: US Equity Futures Mostly Lower Pre-Bell as Traders Anticipate Fed Rate Decision This Week",
-      "title_zh": "Update: US Equity Futures Mostly Lower Pre-Bell as Traders Anticipate Fed Rate Decision This Week",
-      "ts": 1796651655
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "ARK piled into Coinbase, Circle and a bitcoin ETF while all three were already sliding, and the selling was nowhere near done. Cathie Wood gave no explanation, but the businesses behind those tickers may tell the real story.",
-      "first_seen": 1796654456,
-      "key": "cathiewoodbought35millionofcryptostocksthedaybeforebitcoincrashed",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/2026/12/07/cathie-wood-bought-35-million-of-crypto-stocks-the-day-before-bitcoin-crashed/?.tsrc=rss",
-      "reason": "利空词: 崩跌",
-      "score": -2,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Cathie Wood Bought $35 Million of Crypto Stocks the Day Before Bitcoin Crashed",
-      "title_zh": "Cathie Wood Bought $35 Million of Crypto Stocks the Day Before Bitcoin Crashed",
-      "ts": 1796651616
     },
     {
       "coins": [
@@ -301,206 +485,26 @@
       "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
       "title_zh": "UK to extend digital securities sandbox to 2032 under Project Athena",
       "ts": 1796651467
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "A government notice about encryption sent Bitcoin into a week of forced liquidations and ETF exits. Now traders are eyeing one price level where hundreds of millions in margin calls could trigger the next wave of selling.",
-      "first_seen": 1796654456,
-      "key": "bitcoinplungedbelow41000overtheweekendhereswhatsdrivingthecryptocurrencyscollaps",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/2026/12/07/bitcoin-plunged-below-41000-over-the-weekend-heres-whats-driving-the-cryptocurrencys-collapse/?.tsrc=rss",
-      "reason": "利空词: 暴跌、爆仓",
-      "score": -3,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Bitcoin Plunged Below $41,000 Over the Weekend. Here’s What’s Driving the Cryptocurrency’s Collapse.",
-      "title_zh": "Bitcoin Plunged Below $41,000 Over the Weekend. Here’s What’s Driving the Cryptocurrency’s Collapse.",
-      "ts": 1796651281
-    },
-    {
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "desc": "Strategy's stock has lost more than half its value this year, yet Wall Street still hunts for a massive rebound. A cash cushion, a bold credit business, and one volatile bet could decide whether 2027 rewards the believers.",
-      "first_seen": 1796654456,
-      "key": "bitcoincrashedto41kitslowestsince2024whybullssee222forstrategy",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/2026/12/07/bitcoin-crashed-to-41k-its-lowest-since-2024-why-bulls-see-222-for-strategy/?.tsrc=rss",
-      "reason": "利多词: 反弹；利空词: 崩跌、新低",
-      "score": -3,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Bitcoin Crashed to $41K, Its Lowest Since 2024—Why Bulls See $222+ for Strategy",
-      "title_zh": "Bitcoin Crashed to $41K, Its Lowest Since 2024—Why Bulls See $222+ for Strategy",
-      "ts": 1796651137
-    },
-    {
-      "coins": [],
-      "desc": "The Federal Reserve and its Chair, Kevin Warsh, have all but boxed themselves in. Rates aren't coming down on Wednesday. In fact, they are almost certainly going up, and inflation risk isn't gone yet.",
-      "first_seen": 1796654456,
-      "key": "willthesp500survivethefedsnextsurprise",
-      "kind": "macro",
-      "link": "https://www.trefis.com/stock/spy/articles/631936/will-the-sp-500-survive-the-feds-next-surprise/2026-12-07?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Will the S&P 500 Survive the Fed’s Next Surprise?",
-      "title_zh": "Will the S&P 500 Survive the Fed’s Next Surprise?",
-      "ts": 1796650868
-    },
-    {
-      "coins": [],
-      "desc": "If you have cash set aside for the stock market, the S&P 500's slide from its October record and the Fed's decision on Wednesday make it tempting to hold on to that cash a little longer. The SPDR S&P 500 ETF (SPY) was nearly 7% below its Oc",
-      "first_seen": 1796654456,
-      "key": "waitingforacheaperspyusuallylosttobuying",
-      "kind": "macro",
-      "link": "https://www.trefis.com/stock/spy/articles/631901/waiting-for-a-cheaper-spy-usually-lost-to-buying/2026-12-07?.tsrc=rss",
-      "reason": "利多词: 买入；利空词: 下滑（多空相抵）",
-      "score": 1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Waiting For A Cheaper SPY Usually Lost To Buying",
-      "title_zh": "Waiting For A Cheaper SPY Usually Lost To Buying",
-      "ts": 1796650743
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Strategy’s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybacks.",
-      "first_seen": 1796654456,
-      "key": "strategybuys500bitcoindespite24binunrealizedlosses",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "利多词: 买入；利空词: 亏损",
-      "score": 2,
-      "source": "Cointelegraph",
-      "tag": "利多",
-      "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
-      "title_zh": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
-      "ts": 1796650185
-    },
-    {
-      "coins": [],
-      "desc": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
-      "first_seen": 1796654456,
-      "key": "micronisthecanaryintheaicoalmineraisingthestakesfornextweeksearnings",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
-      "reason": "利空词: 下跌",
-      "score": -1,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
-      "title_zh": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
-      "ts": 1796649960
-    },
-    {
-      "coins": [],
-      "desc": "Wall Street closed sharply lower on Friday, pulled down by tech stocks.",
-      "first_seen": 1796654456,
-      "key": "stockmarketnewsfordec72026",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-7-132100787.html?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Stock Market News for Dec 7, 2026",
-      "title_zh": "Stock Market News for Dec 7, 2026",
-      "ts": 1796649660
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Mike McGlone says Bitcoin could test $28,000 if stocks fall and liquidity weakens, roughly 35% below its Dec. 5 level of $43,000. Real Vision’s Jamie…",
-      "first_seen": 1796654456,
-      "key": "mikemcglonewarnsbitcoincouldtest28000asstockmarketrisksmount",
-      "kind": "macro",
-      "link": "https://www.ccn.com/news/crypto/bitcoin-28000-price-target-mike-mcglone/?.tsrc=rss",
-      "reason": "利空词: 下跌、疲弱、警告",
-      "score": -4,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Mike McGlone Warns Bitcoin Could Test $28,000 as Stock Market Risks Mount",
-      "title_zh": "Mike McGlone Warns Bitcoin Could Test $28,000 as Stock Market Risks Mount",
-      "ts": 1796649436
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Strategy's total holdings account for more than 4% of bitcoin's supply cap, but $24.4 billion in paper losses.",
-      "first_seen": 1796649833,
-      "key": "michaelsaylorsstrategybuysanother500btcdespite24billioninunrealizedbitcoinlosses",
-      "kind": "crypto",
-      "link": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
-      "reason": "利多词: 买入；利空词: 恐慌、亏损（多空相抵）",
-      "score": 0,
-      "source": "The Block",
-      "tag": "中性",
-      "title": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
-      "title_zh": "尽管因人工智能担忧而造成 240 亿美元的未实现比特币损失，Michael Saylor 的策略仍购买了 500 个 BTC",
-      "ts": 1796648983
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.",
-      "first_seen": 1796649833,
-      "key": "bitcoinsaisecurityrisksarehardertopredictthanquantumthreats",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "利空词: 疲弱",
-      "score": -1,
-      "source": "Cointelegraph",
-      "tag": "中性",
-      "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
-      "title_zh": "比特币的人工智能安全风险比量子威胁更难预测",
-      "ts": 1796648926
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "",
-      "first_seen": 1796649833,
-      "key": "strategysellsmstrsharesbuysbitcoinandrepurchasesstrcstock",
-      "kind": "crypto",
-      "link": "https://www.investing.com/news/cryptocurrency-news/strategy-sells-mstr-shares-buys-bitcoin-and-repurchases-strc-stock-432SI-5070857",
-      "reason": "利多词: 买入",
-      "score": 4,
-      "source": "Investing.com 加密",
-      "tag": "利多",
-      "title": "Strategy sells MSTR shares, buys bitcoin, and repurchases STRC stock",
-      "title_zh": "Strategy 出售 MSTR 股票，购买比特币，并回购 STRC 股票",
-      "ts": 1796648587
     }
   ],
   "meta": {
     "count": 30,
     "kept_previous": false,
     "sources": {
-      "CNBC 头条": "ok 7",
+      "CNBC 头条": "ok 6",
       "CNBC 经济": "ok 22",
       "CNBC 金融": "ok 14",
       "CoinDesk": "失败: HTTPError: HTTP Error 429: Too Many Requests",
       "Cointelegraph": "ok 30",
       "Decrypt": "ok 37",
       "Investing.com 加密": "ok 10",
-      "Investing.com 股市": "ok 1",
-      "MarketWatch": "ok 6",
+      "Investing.com 股市": "ok 2",
+      "MarketWatch": "ok 4",
       "The Block": "ok 19",
-      "Yahoo Finance": "ok 18",
+      "Yahoo Finance": "ok 16",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-07T15:41:17+01:00",
-  "updated_unix": 1796654477
+  "updated": "2026-12-07T16:50:13+01:00",
+  "updated_unix": 1796658613
 }
