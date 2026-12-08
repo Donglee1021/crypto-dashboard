@@ -16,7 +16,52 @@
       "tag": "利空",
       "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
       "title_zh": "道琼斯期货：纳斯达克接近看跌信号；特斯拉、英伟达、Anthropic、CrowdStrike 领跌",
-      "ts": 1796685448
+      "ts": 1796689150
+    },
+    {
+      "coins": [],
+      "desc": "Every investor tracks the stock that tanked, but no brokerage statement records the winner you talked yourself out of. Cramer says that invisible loss can rival the visible one, and your age decides which risk deserves your attention.",
+      "first_seen": 1796689737,
+      "key": "jimcramersaysthestocksyouneverbuycanbeamongyourbiggestinvestingmistakes",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/2026/12/07/jim-cramer-says-the-stocks-you-never-buy-can-be-among-your-biggest-investing-mistakes/?.tsrc=rss",
+      "reason": "利多词: 买入",
+      "score": 2,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Jim Cramer Says the Stocks You Never Buy Can Be Among Your Biggest Investing Mistakes",
+      "title_zh": "Jim Cramer Says the Stocks You Never Buy Can Be Among Your Biggest Investing Mistakes",
+      "ts": 1796688471
+    },
+    {
+      "coins": [],
+      "desc": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
+      "first_seen": 1796682576,
+      "key": "nvidialawyertimtetercontradictedjensenhuangonmegaspeedsalesblocktranscript",
+      "kind": "macro",
+      "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "CNBC 头条",
+      "tag": "中性",
+      "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+      "title_zh": "Nvidia 律师蒂姆·泰特 (Tim Teter) 在 Megaspeed 销售区块上反驳黄仁勋 (Jensen Huang)：文字记录",
+      "ts": 1796688031
+    },
+    {
+      "coins": [],
+      "desc": "",
+      "first_seen": 1796689737,
+      "key": "wallstreetextendsthetradingdayfacestestofovernightliquidity",
+      "kind": "macro",
+      "link": "https://www.investing.com/news/stock-market-news/wall-street-extends-the-day-faces-test-of-overnight-liquidity-5071529",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Investing.com 股市",
+      "tag": "中性",
+      "title": "Wall Street extends the trading day, faces test of overnight liquidity",
+      "title_zh": "Wall Street extends the trading day, faces test of overnight liquidity",
+      "ts": 1796686608
     },
     {
       "coins": [],
@@ -31,7 +76,24 @@
       "tag": "中性",
       "title": "Nvidia lawyer says Megaspeed raised no ’red flags’ during customer review",
       "title_zh": "Nvidia 律师称 Megaspeed 在客户审查期间没有提出“危险信号”",
-      "ts": 1796685137
+      "ts": 1796686583
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Bitcoin developers set a January deadline for quantum-resistant signatures, and some of Wall Street’s biggest names promise to help.",
+      "first_seen": 1796689737,
+      "key": "blackrockandfidelitylineupbehindbitcoinsquantumfix",
+      "kind": "macro",
+      "link": "https://www.thestreet.com/crypto/markets/blackrock-and-fidelity-line-up-behind-bitcoins-quantum-fix?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "BlackRock and Fidelity line up behind Bitcoin's quantum fix",
+      "title_zh": "BlackRock and Fidelity line up behind Bitcoin's quantum fix",
+      "ts": 1796686074
     },
     {
       "coins": [],
@@ -79,21 +141,6 @@
       "title": "Binance Chief Calls the Bitcoin Quantum Panic Nothing but Unfounded Rumors",
       "title_zh": "Binance Chief Calls the Bitcoin Quantum Panic Nothing but Unfounded Rumors",
       "ts": 1796684218
-    },
-    {
-      "coins": [],
-      "desc": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
-      "first_seen": 1796682576,
-      "key": "nvidialawyertimtetercontradictedjensenhuangonmegaspeedsalesblocktranscript",
-      "kind": "macro",
-      "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "CNBC 头条",
-      "tag": "中性",
-      "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-      "title_zh": "Nvidia 律师蒂姆·泰特 (Tim Teter) 在 Megaspeed 销售区块上反驳黄仁勋 (Jensen Huang)：文字记录",
-      "ts": 1796684100
     },
     {
       "coins": [],
@@ -173,21 +220,6 @@
       "title": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
       "title_zh": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
       "ts": 1796683322
-    },
-    {
-      "coins": [],
-      "desc": "",
-      "first_seen": 1796686236,
-      "key": "nvidiasinks6afterdojinvestigatesalicehuangoverallegedforeignagentties",
-      "kind": "macro",
-      "link": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808",
-      "reason": "利空词: 下沉",
-      "score": -2,
-      "source": "Investing.com 股市",
-      "tag": "利空",
-      "title": "Nvidia sinks 6% after DOJ investigates Alice Huang over alleged foreign agent ties",
-      "title_zh": "Nvidia sinks 6% after DOJ investigates Alice Huang over alleged foreign agent ties",
-      "ts": 1796682885
     },
     {
       "coins": [],
@@ -285,6 +317,23 @@
       "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
       "title_zh": "比特币正在触底。这是 Mike Khouw 的演奏方式",
       "ts": 1796681986
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Lookonchain counted 216 miner wallets holding 10,800 BTC reactivated between December 3 and 6, coins mined in 2009 that had sat untouched for nearly 17 years. For holders, the worry is not the transfers themselves but what a stash that larg",
+      "first_seen": 1796689737,
+      "key": "216satoshierabitcoinwalletswakeafter17yearsmoving10800btc",
+      "kind": "macro",
+      "link": "https://99bitcoins.com/news/satoshi-era-miner-wallets-wake-17-years/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "216 Satoshi-era Bitcoin wallets wake after 17 years, moving 10,800 BTC",
+      "title_zh": "216 Satoshi-era Bitcoin wallets wake after 17 years, moving 10,800 BTC",
+      "ts": 1796681923
     },
     {
       "coins": [
@@ -413,38 +462,6 @@
       "ts": 1796680981
     },
     {
-      "coins": [],
-      "desc": "One classic Wall Street edge just disappeared.",
-      "first_seen": 1796682576,
-      "key": "jimcramerrevealsboldsp500rulefortheaistockpickingera",
-      "kind": "macro",
-      "link": "https://www.thestreet.com/investing/stocks/jim-cramer-sp-500-rule-ai-stock-picking?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Jim Cramer reveals bold S&P 500 rule for the AI stock-picking era",
-      "title_zh": "Jim Cramer 揭示了人工智能选股时代的大胆标准普尔 500 规则",
-      "ts": 1796680980
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Wall Street is on track for its biggest year ever for exchange-traded funds, but Bitcoin funds are heading the other way.",
-      "first_seen": 1796682576,
-      "key": "bitcoinleaveswallstreets2trillionpartyearly",
-      "kind": "macro",
-      "link": "https://www.thestreet.com/crypto/markets/bitcoin-leaves-wall-streets-2-trillion-party-early?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Bitcoin leaves Wall Street's $2 trillion party early",
-      "title_zh": "比特币提前退出华尔街2万亿美元盛宴",
-      "ts": 1796680800
-    },
-    {
       "coins": [
         "BTC"
       ],
@@ -460,21 +477,6 @@
       "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
       "title_zh": "比特币的末日时钟再次滴答作响。人工智能加密恐慌只是昙花一现，还是更糟糕的事情？",
       "ts": 1796680260
-    },
-    {
-      "coins": [],
-      "desc": "A researcher found Hisense's smart TVs quietly send a \"fingerprint\" of whatever's on screen—including your PS5 games and streaming—to an ad firm, and the usual privacy toggle doesn't turn it off.",
-      "first_seen": 1796682576,
-      "key": "yourhisensetvisspyingonwhatyouwatchandtheprivacysettingisadecoy",
-      "kind": "crypto",
-      "link": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Decrypt",
-      "tag": "中性",
-      "title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
-      "title_zh": "您的海信电视正在监视您观看的内容，而隐私设置是一个诱饵",
-      "ts": 1796679364
     }
   ],
   "meta": {
@@ -491,10 +493,10 @@
       "Investing.com 股市": "ok 3",
       "MarketWatch": "ok 6",
       "The Block": "ok 19",
-      "Yahoo Finance": "ok 18",
+      "Yahoo Finance": "ok 19",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-08T00:30:46+01:00",
-  "updated_unix": 1796686246
+  "updated": "2026-12-08T01:29:12+01:00",
+  "updated_unix": 1796689752
 }
