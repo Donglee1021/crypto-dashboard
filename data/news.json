@@ -1,22 +1,23 @@
 {
   "errors": [
-    "CoinDesk: 失败: HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk: 失败: HTTPError: HTTP Error 429: Too Many Requests",
+    "MarketWatch: 失败: HTTPError: HTTP Error 400: Bad Request"
   ],
   "items": [
     {
       "coins": [],
       "desc": "",
-      "first_seen": 1796694839,
-      "key": "citifavourschinamachinevisionroboticsstocksasphysicalaigainstraction",
+      "first_seen": 1796698261,
+      "key": "nvidiaracestomeetearningsreportdeadlineasdirectorsmullfurtherdelaysemaforreports",
       "kind": "macro",
-      "link": "https://www.investing.com/news/stock-market-news/citi-favours-china-machine-vision-robotics-stocks-as-physical-ai-gains-traction-5072292",
-      "reason": "利多词: 上涨",
-      "score": 2,
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay-semafor-reports-5072356",
+      "reason": "未命中方向关键词",
+      "score": 0,
       "source": "Investing.com 股市",
-      "tag": "利多",
-      "title": "Citi favours China machine vision, robotics stocks as physical AI gains traction",
-      "title_zh": "Citi favours China machine vision, robotics stocks as physical AI gains traction",
-      "ts": 1796694079
+      "tag": "中性",
+      "title": "Nvidia races to meet earnings report deadline as directors mull further delay, Semafor reports",
+      "title_zh": "Semafor 报道称，由于董事考虑进一步推迟，英伟达竞相赶在财报截止日期前发布",
+      "ts": 1796697744
     },
     {
       "coins": [],
@@ -31,7 +32,86 @@
       "tag": "利空",
       "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
       "title_zh": "道琼斯期货：纳斯达克接近看跌信号；特斯拉、英伟达、Anthropic、CrowdStrike 领跌",
-      "ts": 1796693605
+      "ts": 1796697484
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "He asked followers to name other assets that belong in what he called the \"Rocky Balboa Club.\"",
+      "first_seen": 1796698261,
+      "key": "bitcoinisthekingofcomebacksafter7majorcrashesaaplamznalsomakethelistsaysericbalc",
+      "kind": "macro",
+      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-is-the-king-of-comebacks-after-7-major-crashes-aapl-amzn-also-make-the-list-says-eric-balchunas/cN50JB4R9uB?.tsrc=rss",
+      "reason": "利空词: 崩跌",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas",
+      "title_zh": "埃里克·巴尔丘纳斯 (Eric Balchunas) 表示，比特币是七次重大崩盘后的“卷土重来之王”——AAPL、AMZN 也榜上有名",
+      "ts": 1796697199
+    },
+    {
+      "coins": [],
+      "desc": "",
+      "first_seen": 1796698261,
+      "key": "analysisindiassilvereconomygrowsbutseniorcareisoutofreachformostpeople",
+      "kind": "macro",
+      "link": "https://www.investing.com/news/stock-market-news/analysisindias-silver-economy-grows-but-senior-care-is-out-of-reach-for-most-people-5072328",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Investing.com 股市",
+      "tag": "中性",
+      "title": "Analysis-India’s silver economy grows, but senior care is out of reach for most people",
+      "title_zh": "分析——印度白银经济增长，但老年护理对大多数人来说遥不可及",
+      "ts": 1796696298
+    },
+    {
+      "coins": [],
+      "desc": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
+      "first_seen": 1796698261,
+      "key": "nvidialawyersaysearliestchinachipdiversionconcernherecallslikelyinvolvedsupermic",
+      "kind": "macro",
+      "link": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+      "reason": "利多词: 买入、达成协议",
+      "score": 2,
+      "source": "CNBC 头条",
+      "tag": "利多",
+      "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+      "title_zh": "英伟达律师表示，他记得最早的中国芯片转移问题可能涉及超微",
+      "ts": 1796696276
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.",
+      "first_seen": 1796698261,
+      "key": "binancemoves15billioninbitcoinearlyminershifts714millionasquantumfearsgrow",
+      "kind": "macro",
+      "link": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+      "reason": "利空词: 恐慌",
+      "score": -2,
+      "source": "CNBC 头条",
+      "tag": "利空",
+      "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+      "title_zh": "随着量子恐惧的加剧，币安转移了 150 亿美元的比特币，早期矿工转移了 7.14 亿美元",
+      "ts": 1796696098
+    },
+    {
+      "coins": [],
+      "desc": "",
+      "first_seen": 1796694839,
+      "key": "citifavourschinamachinevisionroboticsstocksasphysicalaigainstraction",
+      "kind": "macro",
+      "link": "https://www.investing.com/news/stock-market-news/citi-favours-china-machine-vision-robotics-stocks-as-physical-ai-gains-traction-5072292",
+      "reason": "利多词: 上涨",
+      "score": 2,
+      "source": "Investing.com 股市",
+      "tag": "利多",
+      "title": "Citi favours China machine vision, robotics stocks as physical AI gains traction",
+      "title_zh": "随着物理人工智能的发展，花旗青睐中国机器视觉和机器人股票",
+      "ts": 1796694079
     },
     {
       "coins": [],
@@ -60,7 +140,7 @@
       "source": "Yahoo Finance",
       "tag": "利空",
       "title": "U.S. stock futures edge lower as AI uncertainty, Fed jitters persist",
-      "title_zh": "U.S. stock futures edge lower as AI uncertainty, Fed jitters persist",
+      "title_zh": "由于人工智能的不确定性和美联储的紧张情绪持续存在，美国股指期货小幅走低",
       "ts": 1796691966
     },
     {
@@ -75,7 +155,7 @@
       "source": "Investing.com 股市",
       "tag": "中性",
       "title": "Takeaways from Nvidia lawyer’s testimony on China chip sales",
-      "title_zh": "Takeaways from Nvidia lawyer’s testimony on China chip sales",
+      "title_zh": "英伟达律师关于中国芯片销售证词的要点",
       "ts": 1796691639
     },
     {
@@ -92,8 +172,23 @@
       "source": "Cointelegraph",
       "tag": "利空",
       "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
-      "title_zh": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+      "title_zh": "以太坊加密警告后，Tornado Cash 损失 4400 万美元",
       "ts": 1796691461
+    },
+    {
+      "coins": [],
+      "desc": "Tesla and Nvidia led the market lower. Plus, SpaceX stock hits a key milestone.",
+      "first_seen": 1796698261,
+      "key": "reviewpreviewtechturbulence",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/m/bce99cd8-1712-3f6c-b5b3-c81ff860c060/review-%26-preview%3A-tech.html?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Review & Preview: Tech Turbulence",
+      "title_zh": "回顾与预览：科技动荡",
+      "ts": 1796691300
     },
     {
       "coins": [],
@@ -107,7 +202,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "Is the AI Boom Fueling the Strong Dollar Now Squeezing Markets?",
-      "title_zh": "Is the AI Boom Fueling the Strong Dollar Now Squeezing Markets?",
+      "title_zh": "人工智能热潮推动美元走强，现在是否正在挤压市场？",
       "ts": 1796690810
     },
     {
@@ -122,7 +217,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.",
-      "title_zh": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.",
+      "title_zh": "自 10 月份创下历史新高以来，Nvidia 股价已下跌约 45%。这就是我保持观望的原因。",
       "ts": 1796690282
     },
     {
@@ -139,23 +234,8 @@
       "source": "Yahoo Finance",
       "tag": "利空",
       "title": "Robert Kiyosaki Says a Crash Worse Than 1929 Has Begun — and Nvidia Is the 'First AI Major to Fall'",
-      "title_zh": "Robert Kiyosaki Says a Crash Worse Than 1929 Has Begun — and Nvidia Is the 'First AI Major to Fall'",
+      "title_zh": "罗伯特·清崎 (Robert Kiyosaki) 表示，一场比 1929 年更严重的崩盘已经开始——Nvidia 是“第一个倒下的人工智能专业公司”",
       "ts": 1796689805
-    },
-    {
-      "coins": [],
-      "desc": "It’s been a tough start to December for investors. U.S. stocks fell again on Monday.",
-      "first_seen": 1796686236,
-      "key": "how235stocktradingisgoingasnasdaqandnysearcalaunchovernighthours",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-      "title_zh": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-      "ts": 1796689620
     },
     {
       "coins": [],
@@ -169,7 +249,7 @@
       "source": "Yahoo Finance",
       "tag": "利空",
       "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
-      "title_zh": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
+      "title_zh": "标准普尔 500 指数、纳斯达克指数收低，受英伟达、特斯拉疲软拖累 — NVDA、TSLA、SPCX、MSFT 成为焦点",
       "ts": 1796689034
     },
     {
@@ -184,7 +264,7 @@
       "source": "Yahoo Finance",
       "tag": "利多",
       "title": "Jim Cramer Says the Stocks You Never Buy Can Be Among Your Biggest Investing Mistakes",
-      "title_zh": "Jim Cramer Says the Stocks You Never Buy Can Be Among Your Biggest Investing Mistakes",
+      "title_zh": "吉姆·克莱默表示，你从未购买的股票可能是你最大的投资错误之一",
       "ts": 1796688471
     },
     {
@@ -216,7 +296,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "BlackRock and Fidelity line up behind Bitcoin's quantum fix",
-      "title_zh": "BlackRock and Fidelity line up behind Bitcoin's quantum fix",
+      "title_zh": "贝莱德和富达联手支持比特币的量子修复",
       "ts": 1796686074
     },
     {
@@ -231,7 +311,7 @@
       "source": "Yahoo Finance",
       "tag": "利多",
       "title": "Wells Fargo Eyes Fifth Straight Year of Gains for S&P 500 In 2027, Expects Bull Market To Continue",
-      "title_zh": "Wells Fargo Eyes Fifth Straight Year of Gains for S&P 500 In 2027, Expects Bull Market To Continue",
+      "title_zh": "富国银行预计标普 500 指数将在 2027 年连续第五年上涨，预计牛市将持续",
       "ts": 1796684927
     },
     {
@@ -248,7 +328,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "Binance Chief Calls the Bitcoin Quantum Panic Nothing but Unfounded Rumors",
-      "title_zh": "Binance Chief Calls the Bitcoin Quantum Panic Nothing but Unfounded Rumors",
+      "title_zh": "币安首席执行官称比特币量子恐慌只不过是毫无根据的谣言",
       "ts": 1796684218
     },
     {
@@ -263,7 +343,7 @@
       "source": "Yahoo Finance",
       "tag": "利空",
       "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
-      "title_zh": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
+      "title_zh": "今日股市，12 月 7 日：英伟达 (Nvidia) 在延迟的 10 季度报告披露重大内部控制缺陷后股价下跌",
       "ts": 1796684008
     },
     {
@@ -280,7 +360,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "Publicly listed company trims Bitcoin exposure to repay Coinbase",
-      "title_zh": "Publicly listed company trims Bitcoin exposure to repay Coinbase",
+      "title_zh": "上市公司削减比特币敞口以偿还 Coinbase",
       "ts": 1796683800
     },
     {
@@ -297,7 +377,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "Chamath’s Top Pair Trade Is “Short Crypto.” Coinbase’s CEO Pushes Back. Who’s Right?",
-      "title_zh": "Chamath’s Top Pair Trade Is “Short Crypto.” Coinbase’s CEO Pushes Back. Who’s Right?",
+      "title_zh": "Chamath 的顶级货币对交易是“空头加密货币”。 Coinbase 首席执行官予以反击。谁是对的？",
       "ts": 1796683456
     },
     {
@@ -312,7 +392,7 @@
       "source": "Yahoo Finance",
       "tag": "利多",
       "title": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
-      "title_zh": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
+      "title_zh": "今日股市，12 月 7 日：随着管理层在瑞银会议上概述 2027 年重置计划，康卡斯特股价上涨",
       "ts": 1796683322
     },
     {
@@ -327,7 +407,7 @@
       "source": "Yahoo Finance",
       "tag": "利空",
       "title": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
-      "title_zh": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
+      "title_zh": "今日股市，12 月 7 日：Nvidia 首席执行官争议和 Anthropic 人工智能放缓警告震动华尔街，纳斯达克暴跌",
       "ts": 1796682733
     },
     {
@@ -344,7 +424,7 @@
       "source": "Decrypt",
       "tag": "中性",
       "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-      "title_zh": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+      "title_zh": "随着休眠的 BTC 苏醒，比特币 OG 称 Craig Wright 为欺诈者，转移了 7.14 亿美元",
       "ts": 1796682663
     },
     {
@@ -359,41 +439,8 @@
       "source": "Yahoo Finance",
       "tag": "利空",
       "title": "AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley's Caron",
-      "title_zh": "AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley's Caron",
+      "title_zh": "摩根士丹利的卡隆表示，人工智能资本支出放缓可能会拖累美国 GDP",
       "ts": 1796682509
-    },
-    {
-      "coins": [],
-      "desc": "On Dec. 7, 2026, IonQ shares drew investor attention as the company inked new partnerships.",
-      "first_seen": 1796686236,
-      "key": "stockmarkettodaydec7ionqrisesfollowingquantumcomputerdeals",
-      "kind": "macro",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-ionq-rises-following-quantum-computer-deals/?.tsrc=rss",
-      "reason": "利多词: 上升、达成协议",
-      "score": 6,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Stock Market Today, Dec. 7: IonQ Rises Following Quantum Computer Deals",
-      "title_zh": "Stock Market Today, Dec. 7: IonQ Rises Following Quantum Computer Deals",
-      "ts": 1796682226
-    },
-    {
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "desc": "Bitcoin and Ethereum are both rising on Monday. Why it’s probably a dead cat bounce.",
-      "first_seen": 1796686236,
-      "key": "3reasonsbitcoinsrisedoesntmeanthecryptopainisover",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/m/63ee40fe-570b-3c59-b247-a797dcc27f4f/3-reasons-bitcoin%E2%80%99s-rise.html?.tsrc=rss",
-      "reason": "利多词: 上升",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "3 Reasons Bitcoin’s Rise Doesn’t Mean the Crypto Pain Is Over",
-      "title_zh": "3 Reasons Bitcoin’s Rise Doesn’t Mean the Crypto Pain Is Over",
-      "ts": 1796682180
     },
     {
       "coins": [
@@ -428,55 +475,6 @@
       "title": "Bitcoin treasury firms split on strategy amid market downturn",
       "title_zh": "市场低迷之际，比特币财务公司在策略上存在分歧",
       "ts": 1796681901
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "",
-      "first_seen": 1796682576,
-      "key": "bitcoinsecurityconsortiumbackspostquantumupgradeplan",
-      "kind": "crypto",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-security-consortium-backs-postquantum-upgrade-plan-93CH-5072007",
-      "reason": "利多词: 上调评级",
-      "score": 2,
-      "source": "Investing.com 加密",
-      "tag": "利多",
-      "title": "Bitcoin Security Consortium backs post-quantum upgrade plan",
-      "title_zh": "比特币安全联盟支持后量子升级计划",
-      "ts": 1796681439
-    },
-    {
-      "coins": [],
-      "desc": "The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compete with traditional deposits.",
-      "first_seen": 1796682576,
-      "key": "banklobbybacksmaxinewatersbidtoreclaimhousecommitteechairbloomberg",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "利空词: 禁令",
-      "score": -2,
-      "source": "Cointelegraph",
-      "tag": "利空",
-      "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
-      "title_zh": "银行游说团体支持玛克辛·沃特斯重新担任众议院委员会主席：彭博社",
-      "ts": 1796681131
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "",
-      "first_seen": 1796682576,
-      "key": "bitcoinjumpsabove47kasencryptionfearscools",
-      "kind": "crypto",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-to-465k-after-encryption-fears-spark-crypto-crash-5069812",
-      "reason": "利多词: 跳涨、降温；利空词: 恐慌",
-      "score": 2,
-      "source": "Investing.com 加密",
-      "tag": "利多",
-      "title": "Bitcoin jumps above $47k as encryption fears cools",
-      "title_zh": "随着加密担忧降温，比特币跃升至 4.7 万美元以上",
-      "ts": 1796680981
     }
   ],
   "meta": {
@@ -490,13 +488,13 @@
       "Cointelegraph": "ok 30",
       "Decrypt": "ok 36",
       "Investing.com 加密": "ok 10",
-      "Investing.com 股市": "ok 4",
-      "MarketWatch": "ok 5",
+      "Investing.com 股市": "ok 5",
+      "MarketWatch": "失败: HTTPError: HTTP Error 400: Bad Request",
       "The Block": "ok 19",
       "Yahoo Finance": "ok 19",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-08T02:54:15+01:00",
-  "updated_unix": 1796694855
+  "updated": "2026-12-08T03:51:19+01:00",
+  "updated_unix": 1796698279
 }
