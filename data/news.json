@@ -1,9 +1,74 @@
 {
   "errors": [
-    "CoinDesk: 失败: HTTPError: HTTP Error 429: Too Many Requests",
-    "MarketWatch: 失败: HTTPError: HTTP Error 400: Bad Request"
+    "CoinDesk: 失败: HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "items": [
+    {
+      "coins": [],
+      "desc": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+      "first_seen": 1796751018,
+      "key": "chineseceochargedwithconspiracytodivertnvidiatechtochina",
+      "kind": "macro",
+      "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "CNBC 头条",
+      "tag": "中性",
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "title_zh": "中国首席执行官被指控串谋将英伟达技术转移到中国",
+      "ts": 1796775794
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Why have spot Bitcoin exchange-traded fund assets dropped from $134 billion to $59.2 billion? Spoiler alert: it's probably not because crypto ETF holders are moving to tech IPO's by the busload.",
+      "first_seen": 1796776020,
+      "key": "theanthropiciporaised81billionthatsmoremoneythanspotbitcoinetfshaveaccumulatedin",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/08/the-anthropic-ipo-raised-usd81-billion-that-s-more-money-than-spot-bitcoin-etfs-have-accumulated-in-nearly-3-years/?.tsrc=rss",
+      "reason": "利多词: 增持；利空词: 下跌（多空相抵）",
+      "score": 1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.",
+      "title_zh": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.",
+      "ts": 1796774942
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Pompliano says anyone who dismisses Bitcoin should dump their AI stocks too, because both bets run on the same scarce resource. The comparison sounds airtight until you follow the money, and one side of it has a gap he never mentions.",
+      "first_seen": 1796776020,
+      "key": "anthonypomplianochallengesnvidiaandmicrosoftinvestorswhoseenovalueinbitcoin",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/2026/12/08/anthony-pompliano-challenges-nvidia-and-microsoft-investors-who-see-no-value-in-bitcoin/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
+      "title_zh": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
+      "ts": 1796774858
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Investing.com-- Gamestop dumped the entirety of its Bitcoin holdings in the third quarter of 2026, the videogame retailer disclosed in a filing on Tuesday, less than two years after it announced its crypto treasury plans.",
+      "first_seen": 1796776020,
+      "key": "gamestopexitsbitcoinpositionwith3287mlnsaleinq3",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/gamestop-exits-bitcoin-position-328-000452251.html?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "GameStop exits Bitcoin position with $328.7 mln sale in Q3",
+      "title_zh": "GameStop exits Bitcoin position with $328.7 mln sale in Q3",
+      "ts": 1796774692
+    },
     {
       "coins": [],
       "desc": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap.",
@@ -17,7 +82,90 @@
       "tag": "利空",
       "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
       "title_zh": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-      "ts": 1796771646
+      "ts": 1796774244
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "KitKat owner Nestlé faces a cyberattack on its systems.",
+      "first_seen": 1796776020,
+      "key": "hackersdemandmillionsinbitcoinfromkitkatowner",
+      "kind": "macro",
+      "link": "https://www.thestreet.com/crypto/retail/hackers-demand-millions-in-bitcoin-from-kitkat-owner?.tsrc=rss",
+      "reason": "利空词: 被黑",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Hackers demand millions in Bitcoin from KitKat owner",
+      "title_zh": "Hackers demand millions in Bitcoin from KitKat owner",
+      "ts": 1796773800
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Video game retailer GameStop (NYSE: $GME) has sold all of its Bitcoin (CRYPTO: $BTC), parting with the coins at an ...",
+      "first_seen": 1796776020,
+      "key": "gamestopdumpsentirebtcposition",
+      "kind": "macro",
+      "link": "https://www.cryptoprowl.com/releases/gamestop-dumps-entire-btc-position-8295?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "GameStop Dumps Entire BTC Position",
+      "title_zh": "GameStop Dumps Entire BTC Position",
+      "ts": 1796773020
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
+      "first_seen": 1796776020,
+      "key": "gamestopemptiesbitcoinholdingslessthan18monthsafterfirstbuy",
+      "kind": "crypto",
+      "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "reason": "利多词: 买入",
+      "score": 2,
+      "source": "Cointelegraph",
+      "tag": "利多",
+      "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+      "title_zh": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+      "ts": 1796772903
+    },
+    {
+      "coins": [],
+      "desc": "Global debt has reached a record US$372 trillion as governments and AI focused companies compete for capital, which puts funding and borrowing costs under a harsher spotlight. Investors are watching where scarce money flows next. The larges",
+      "first_seen": 1796776020,
+      "key": "top3aicloudstockstowatchindecember2026",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/technology/ai/articles/top-3-ai-cloud-stocks-232106031.html?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Top 3 AI Cloud Stocks To Watch In December 2026",
+      "title_zh": "Top 3 AI Cloud Stocks To Watch In December 2026",
+      "ts": 1796772066
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Bitcoin found some support as the SEC unveiled a proposal that would make it easier for Wall Street to participate in the digital asset market.",
+      "first_seen": 1796776020,
+      "key": "cryptomarkettodaydec8bitcoinholdsnear47000assecunveilsmajorcryptoproposal",
+      "kind": "macro",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/08/crypto-market-today-dec-8-bitcoin-holds-near-usd47-000-as-sec-unveils-major-crypto-proposal/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Crypto Market Today, Dec. 8: Bitcoin Holds Near $47,000 as SEC Unveils Major Crypto Proposal",
+      "title_zh": "Crypto Market Today, Dec. 8: Bitcoin Holds Near $47,000 as SEC Unveils Major Crypto Proposal",
+      "ts": 1796771929
     },
     {
       "coins": [],
@@ -48,21 +196,6 @@
       "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
       "title_zh": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
       "ts": 1796770585
-    },
-    {
-      "coins": [],
-      "desc": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
-      "first_seen": 1796751018,
-      "key": "chineseceochargedwithconspiracytodivertnvidiatechtochina",
-      "kind": "macro",
-      "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "CNBC 头条",
-      "tag": "中性",
-      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-      "title_zh": "中国首席执行官被指控串谋将英伟达技术转移到中国",
-      "ts": 1796769525
     },
     {
       "coins": [
@@ -110,6 +243,21 @@
       "title": "Stock Market Today, Dec. 8: UiPath Edges Higher on Sovereign-Cloud Partnership",
       "title_zh": "Stock Market Today, Dec. 8: UiPath Edges Higher on Sovereign-Cloud Partnership",
       "ts": 1796768635
+    },
+    {
+      "coins": [],
+      "desc": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
+      "first_seen": 1796776020,
+      "key": "dojcharges3peoplewithsmugglingnvidiachipsintochinanoneofthemworkforthecompany",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+      "title_zh": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+      "ts": 1796768400
     },
     {
       "coins": [
@@ -161,68 +309,34 @@
       "ts": 1796768213
     },
     {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Eli Ben-Sasson’s prediction has split the crypto world, with Charles Hoskinson calling it theft.",
-      "first_seen": 1796768724,
-      "key": "cryptofounderwarnsanailabcouldgrabsatoshisbitcoinfirst",
+      "coins": [],
+      "desc": "S&P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
+      "first_seen": 1796776020,
+      "key": "stripoutnvidiaandstrugglingtechstocksandthesp500actuallylooksfinethisquarter",
       "kind": "macro",
-      "link": "https://www.thestreet.com/crypto/markets/crypto-founder-warns-an-ai-lab-could-grab-satoshis-bitcoin-first?.tsrc=rss",
-      "reason": "利空词: 警告",
-      "score": -2,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Crypto founder warns an AI lab could grab Satoshi's Bitcoin first",
-      "title_zh": "Crypto founder warns an AI lab could grab Satoshi's Bitcoin first",
-      "ts": 1796768100
+      "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+      "reason": "利空词: 暴跌",
+      "score": -1,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+      "title_zh": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+      "ts": 1796768160
     },
     {
       "coins": [],
-      "desc": "Markets climbed higher Tuesday as Microsoft helped lift technology stocks and Charter Communications surged more than 11%, setting the stage for a closely watched Federal Reserve decision.",
-      "first_seen": 1796772458,
-      "key": "stockmarkettodaydec8nasdaqreboundsasmicrosoftsurges4andaistocksfindtheirfooting",
+      "desc": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
+      "first_seen": 1796776020,
+      "key": "investorsareanxiousaheadofthefederalreservesinterestratedecisionthesechartsshoww",
       "kind": "macro",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/?.tsrc=rss",
-      "reason": "利多词: 大涨、攀升、反弹",
-      "score": 5,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
-      "title_zh": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
-      "ts": 1796767863
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Bitcoin just closed 65% below its peak, a threshold crossed only three times since 2014. Investors who bought those earlier plunges and waited three years faced a surprising verdict, but this time ETFs change the equation.",
-      "first_seen": 1796768724,
-      "key": "hasbitcoineverlostmoney3yearsaftera65crash",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/08/has-bitcoin-ever-lost-money-3-years-after-a-65-crash/?.tsrc=rss",
-      "reason": "利空词: 暴跌、崩跌",
-      "score": -3,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Has Bitcoin Ever Lost Money 3 Years After a 65% Crash?",
-      "title_zh": "Has Bitcoin Ever Lost Money 3 Years After a 65% Crash?",
-      "ts": 1796767621
-    },
-    {
-      "coins": [],
-      "desc": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
-      "first_seen": 1796768724,
-      "key": "updateusequityindexesriseastechsharesjumpaheadofnvidiasquarterlyfilingdeadline",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-tech-220543141.html?.tsrc=rss",
-      "reason": "利多词: 跳涨、上升",
-      "score": 4,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Update: US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline",
-      "title_zh": "Update: US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline",
-      "ts": 1796767543
+      "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+      "title_zh": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+      "ts": 1796767560
     },
     {
       "coins": [
@@ -240,6 +354,21 @@
       "title": "Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
       "title_zh": "Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
       "ts": 1796767455
+    },
+    {
+      "coins": [],
+      "desc": "Pimco has made a bold contrarian call. Here’s what investors need to consider.",
+      "first_seen": 1796776020,
+      "key": "hasinflationpeakedthisbondgiantsaysyes",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "Has inflation peaked? This bond giant says yes.",
+      "title_zh": "Has inflation peaked? This bond giant says yes.",
+      "ts": 1796766960
     },
     {
       "coins": [],
@@ -351,133 +480,6 @@
       "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
       "title_zh": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
       "ts": 1796758692
-    },
-    {
-      "coins": [
-        "ETH"
-      ],
-      "desc": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe.",
-      "first_seen": 1796772458,
-      "key": "tetherplansstakeinethenalabstowidenitsdefireach",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Cointelegraph",
-      "tag": "中性",
-      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-      "title_zh": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-      "ts": 1796758584
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger concern is what happens in 2027.",
-      "first_seen": 1796772458,
-      "key": "thefedwilldecideoninterestratestomorrowhereswhattoexpect",
-      "kind": "crypto",
-      "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Decrypt",
-      "tag": "中性",
-      "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
-      "title_zh": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
-      "ts": 1796757363
-    },
-    {
-      "coins": [],
-      "desc": "Anthropic has banned the use of its Claude models to develop new or improved methods to break widely used cryptography.",
-      "first_seen": 1796772458,
-      "key": "anthropicbansuseofclaudetodevelopnewwaystobreakcryptography",
-      "kind": "crypto",
-      "link": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
-      "reason": "利空词: 禁令",
-      "score": -2,
-      "source": "The Block",
-      "tag": "利空",
-      "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
-      "title_zh": "Anthropic bans use of Claude to develop new ways to break cryptography",
-      "ts": 1796757241
-    },
-    {
-      "coins": [],
-      "desc": "Anza CEO Brennan Watt said Solana's 2027 deadlines for quantum-resistant upgrades may be conservative.",
-      "first_seen": 1796772458,
-      "key": "solanaontracktosmashitspostquantumsecuritydeadlinesanzaceosays",
-      "kind": "crypto",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
-      "reason": "利多词: 上调评级",
-      "score": 1,
-      "source": "The Block",
-      "tag": "中性",
-      "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
-      "title_zh": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
-      "ts": 1796756181
-    },
-    {
-      "coins": [],
-      "desc": "Microsoft wants mandatory government testing of the most powerful AI models, restrictions on dangerous capabilities, and banking-style identity checks for cloud customers as concerns over AI and encryption continue mounting.",
-      "first_seen": 1796772458,
-      "key": "microsoftwantsgovernmentstoputlegallimitsonaidevelopment",
-      "kind": "crypto",
-      "link": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development",
-      "reason": "利空词: 禁令",
-      "score": -1,
-      "source": "Decrypt",
-      "tag": "中性",
-      "title": "Microsoft Wants Governments to Put Legal Limits on AI Development",
-      "title_zh": "Microsoft Wants Governments to Put Legal Limits on AI Development",
-      "ts": 1796754963
-    },
-    {
-      "coins": [],
-      "desc": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them.",
-      "first_seen": 1796772458,
-      "key": "cryptoin401ksgetsnewgroundrulesfromuslabordepartment",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Cointelegraph",
-      "tag": "中性",
-      "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-      "title_zh": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-      "ts": 1796753665
-    },
-    {
-      "coins": [],
-      "desc": "Proto's initial markets focus on company metrics such as Nvidia's data center revenue and SpaceX's Starlink revenue.",
-      "first_seen": 1796772458,
-      "key": "solanabasedpredictionmarketsplatformprotoraises5milliontoofferupto10xleverage",
-      "kind": "crypto",
-      "link": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "The Block",
-      "tag": "中性",
-      "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
-      "title_zh": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
-      "ts": 1796753358
-    },
-    {
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "desc": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia",
-      "first_seen": 1796772458,
-      "key": "ethhypebtcsilvernvdamosttradedperpsondecrypt",
-      "kind": "crypto",
-      "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
-      "reason": "利空词: 恐慌、新低",
-      "score": -2,
-      "source": "Decrypt",
-      "tag": "利空",
-      "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-      "title_zh": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-      "ts": 1796752483
     }
   ],
   "meta": {
@@ -485,19 +487,19 @@
     "kept_previous": false,
     "sources": {
       "CNBC 头条": "ok 11",
-      "CNBC 经济": "ok 22",
+      "CNBC 经济": "ok 21",
       "CNBC 金融": "ok 14",
       "CoinDesk": "失败: HTTPError: HTTP Error 429: Too Many Requests",
       "Cointelegraph": "ok 30",
       "Decrypt": "ok 37",
       "Investing.com 加密": "ok 10",
-      "Investing.com 股市": "ok 0",
-      "MarketWatch": "失败: HTTPError: HTTP Error 400: Bad Request",
+      "Investing.com 股市": "ok 1",
+      "MarketWatch": "ok 4",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 10",
+      "Yahoo Finance": "ok 13",
       "美联储": "ok 4"
     }
   },
-  "updated": "2026-12-09T00:27:59+01:00",
-  "updated_unix": 1796772479
+  "updated": "2026-12-09T01:27:22+01:00",
+  "updated_unix": 1796776042
 }
