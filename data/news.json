@@ -5,6 +5,104 @@
   "items": [
     {
       "coins": [],
+      "desc": "From an S&P 500 decision to one customer that pays a third of its bills, SpaceX has a crowded 2027 calendar.",
+      "first_seen": 1797673844,
+      "key": "predictionspacexwillbethemostwatchedstockof2027andelonmuskisonlypartofthereason",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/19/prediction-spacex-will-be-the-most-watched-stock-of-2027-and-elon-musk-is-only-part-of-the-reason/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Prediction: SpaceX Will Be the Most-Watched Stock of 2027, and Elon Musk Is Only Part of the Reason",
+      "title_zh": "Prediction: SpaceX Will Be the Most-Watched Stock of 2027, and Elon Musk Is Only Part of the Reason",
+      "ts": 1797673021
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Strategy sold 75.3 million shares of STRC through its at-the-market program in the first half of 2026 and raised about $7.5 billion.",
+      "first_seen": 1797673844,
+      "key": "michaelsaylorsaidbitcoinsdaysarenumbered13yearsagodidthatpredictioncomebacktobit",
+      "kind": "macro",
+      "link": "https://stocktwits.com/news-articles/markets/equity/saylor-2013-bitcoin-prediction-strategy-paper-loss/cNdIF8xRadT?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy?",
+      "title_zh": "Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy?",
+      "ts": 1797669662
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Investing.com -- Bitcoin traded slightly above $47,000 on Saturday as renewed activity among dormant wallets, tightening exchange restrictions, and corporate treasury pressures highlighted changing risks across cryptocurrency markets.",
+      "first_seen": 1797673844,
+      "key": "bitcointradesabove47kascustodyrisksreshapecryptomarket",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Bitcoin trades above $47k as custody risks reshape crypto market",
+      "title_zh": "Bitcoin trades above $47k as custody risks reshape crypto market",
+      "ts": 1797661566
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
+      "first_seen": 1797673844,
+      "key": "bitcoinswaystonequantumplandropstripwireoldbtcwalletsmove92millionandmore",
+      "kind": "crypto",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+      "reason": "利多词: 上调评级；利空词: 下跌（多空相抵）",
+      "score": -1,
+      "source": "The Block",
+      "tag": "中性",
+      "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+      "title_zh": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+      "ts": 1797658200
+    },
+    {
+      "coins": [],
+      "desc": "After rallies like these, the following month has been a losing one more often than not.",
+      "first_seen": 1797673844,
+      "key": "thestockmarkethasdonesomethingtwiceinamonthithadmanagedthatinonly9earlierstretch",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/19/the-stock-market-has-done-something-twice-in-a-month-it-had-managed-that-in-only-9-earlier-stretches-of-the-past-99-years-history-says-what-usually-follows/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "The Stock Market Has Done Something Twice in a Month. It Had Managed That in Only 9 Earlier Stretches of the Past 99 Years. History Says What Usually Follows.",
+      "title_zh": "The Stock Market Has Done Something Twice in a Month. It Had Managed That in Only 9 Earlier Stretches of the Past 99 Years. History Says What Usually Follows.",
+      "ts": 1797657781
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "The bank’s base case assumes spot Bitcoin ETFs see no net inflows in 2027.",
+      "first_seen": 1797673844,
+      "key": "citislashesstrategypricetargetbymorethanhalfasaiquantumfearsweighonbitcoins2027o",
+      "kind": "macro",
+      "link": "https://stocktwits.com/news-articles/markets/equity/citi-slashes-strategy-price-target-by-more-than-half-as-ai-quantum-fears-weigh-on-bitcoin-s-2027-outlook/cNdIizWRa5x?.tsrc=rss",
+      "reason": "利多词: 资金流入；利空词: 禁令、恐慌",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook",
+      "title_zh": "Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook",
+      "ts": 1797652334
+    },
+    {
+      "coins": [],
       "desc": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
       "first_seen": 1797652506,
       "key": "dowjonesfuturesmarkethasbest3dayssinceapril2025crowdstriketeslaspacexamong17buys",
@@ -165,36 +263,6 @@
     },
     {
       "coins": [],
-      "desc": "",
-      "first_seen": 1797638157,
-      "key": "nvidiaboardconsultedusnationalsecurityofficialsbeforehuangsreturn",
-      "kind": "macro",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Investing.com 股市",
-      "tag": "中性",
-      "title": "Nvidia board consulted US national security officials before Huang’s return",
-      "title_zh": "英伟达董事会在黄仁勋回国前咨询了美国国家安全官员",
-      "ts": 1797636637
-    },
-    {
-      "coins": [],
-      "desc": "",
-      "first_seen": 1797626626,
-      "key": "usagreestoextendtrumptariffrefundsforsmallerimporters",
-      "kind": "macro",
-      "link": "https://www.investing.com/news/stock-market-news/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-5095546",
-      "reason": "利空词: 关税",
-      "score": -2,
-      "source": "Investing.com 股市",
-      "tag": "利空",
-      "title": "US agrees to extend Trump tariff refunds for smaller importers",
-      "title_zh": "美国同意延长特朗普对小型进口商的关税退款",
-      "ts": 1797635955
-    },
-    {
-      "coins": [],
       "desc": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
       "first_seen": 1797638157,
       "key": "jimcramersguidetoinvestingtwolessonseveryinvestorshouldlearn",
@@ -259,23 +327,6 @@
       "coins": [
         "BTC"
       ],
-      "desc": "The British bank maintains its bullish outlook for Arbitrum even after slashing its Bitcoin price forecasts.",
-      "first_seen": 1797638157,
-      "key": "standardcharteredseesonecryptodeliveringnearly100xreturns",
-      "kind": "macro",
-      "link": "https://www.thestreet.com/crypto/markets/standard-chartered-sees-one-crypto-delivering-nearly-100x-returns?.tsrc=rss",
-      "reason": "利多词: 看涨；利空词: 禁令（多空相抵）",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Standard Chartered sees one crypto delivering nearly 100x returns",
-      "title_zh": "渣打银行认为一种加密货币可带来近 100 倍的回报",
-      "ts": 1797633900
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
       "desc": "",
       "first_seen": 1797638157,
       "key": "bitcoinreversescoursetoinchhigherbutheadsfortenthweeklydeclinein11",
@@ -288,83 +339,6 @@
       "title": "Bitcoin reverses course to inch higher, but heads for tenth weekly decline in 11",
       "title_zh": "比特币逆转小幅走高，但将迎来 11 年来第十周下跌",
       "ts": 1797633271
-    },
-    {
-      "coins": [],
-      "desc": "Wall Street extended its powerful rebound despite weakness in semiconductor stocks, but elevated interest rates and questions about AI spending could test the market's momentum heading into 2027.",
-      "first_seen": 1797638157,
-      "key": "stockmarkettodaydec18stockssurgeagainassp500reclaims7300cantherallycontinue",
-      "kind": "macro",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/?.tsrc=rss",
-      "reason": "利多词: 大涨、反弹/上涨、反弹；利空词: 疲弱",
-      "score": 4,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue?",
-      "title_zh": "今日股市，12 月 18 日：随着标准普尔 500 指数重回 7,300 点，股市再次飙升。涨势能否继续？",
-      "ts": 1797633181
-    },
-    {
-      "coins": [],
-      "desc": "Broadcom shares recovered from early selling pressure as strong AI chip demand and an ambitious $125 billion revenue outlook helped investors look past fresh concerns about the semiconductor industry.",
-      "first_seen": 1797638157,
-      "key": "stockmarkettodaydec18broadcomstockshrugsoffelonmusksspacexdenialandmicronsearnin",
-      "kind": "macro",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off/?.tsrc=rss",
-      "reason": "利多词: 回升；利空词: 抛售（多空相抵）",
-      "score": -1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
-      "title_zh": "今日股市，12 月 18 日：博通股票对埃隆·马斯克 (Elon Musk) 否认 SpaceX 和美光 (Micron) 盈利抛售不屑一顾",
-      "ts": 1797632609
-    },
-    {
-      "coins": [],
-      "desc": "Apple shares climbed as investors weighed how the memory supply deal could shape costs and margins, today, Dec. 18, 2026.",
-      "first_seen": 1797638157,
-      "key": "stockmarkettodaydec18applerisesonmicronmemorychipsupplyagreement",
-      "kind": "macro",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/?.tsrc=rss",
-      "reason": "利多词: 上升、攀升、达成协议",
-      "score": 6,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
-      "title_zh": "今日股市，12 月 18 日：苹果因美光内存芯片供应协议而上涨",
-      "ts": 1797632110
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Wei Dai, partner at 1kx, argues Bitcoin may be the most quantum and AI resilient chain by default, and that holders can migrate their coins without waiting for a protocol upgrade. From Unchained, the no-hype resource for all things crypto.",
-      "first_seen": 1797638157,
-      "key": "whybitcoinholdersmayescapequantumandairiskwithoutaprotocolupgrade",
-      "kind": "macro",
-      "link": "https://unchainedcrypto.com/why-bitcoin-holders-may-escape-quantum-and-ai-risk-without-a-protocol-upgrade/?.tsrc=rss",
-      "reason": "利多词: 上调评级",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Why Bitcoin Holders May Escape Quantum and AI Risk Without a Protocol Upgrade",
-      "title_zh": "为什么比特币持有者可以在不升级协议的情况下逃避量子和人工智能风险",
-      "ts": 1797632100
-    },
-    {
-      "coins": [],
-      "desc": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
-      "first_seen": 1797638157,
-      "key": "micronsandisknvidiacrowdstriketeslaandmorestocksthatexplaintodaysmarket",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/m/b91280d7-f1ee-3c88-b0d9-853263d2e8c9/micron%2C-sandisk%2C-nvidia%2C.html?.tsrc=rss",
-      "reason": "利空词: 下滑",
-      "score": -1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-      "title_zh": "Micron、Sandisk、Nvidia、CrowdStrike、Tesla 以及更多解释当今市场的股票",
-      "ts": 1797632040
     },
     {
       "coins": [],
@@ -383,21 +357,6 @@
     },
     {
       "coins": [],
-      "desc": "A global stocks rally continued on Friday, a day after reassuring news on the AI front sent Wall Street surging after several turbulent sessions.Asia markets largely tracked the Thursday rally on Wall Street, which saw the Nasdaq surge over",
-      "first_seen": 1797638157,
-      "key": "wallstreetstocksrallyrollson",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html?.tsrc=rss",
-      "reason": "利多词: 大涨、反弹/上涨",
-      "score": 3,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Wall Street stocks rally rolls on",
-      "title_zh": "华尔街股市继续上涨",
-      "ts": 1797631934
-    },
-    {
-      "coins": [],
       "desc": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
       "first_seen": 1797638157,
       "key": "secstaffissuesnoactionletterlettingequinitibullishconvertsharestotokens",
@@ -410,21 +369,6 @@
       "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
       "title_zh": "SEC 工作人员发出不采取行动信函，允许 Equinit、Bullish 将股票转换为代币",
       "ts": 1797631749
-    },
-    {
-      "coins": [],
-      "desc": "Micron's record-breaking earnings weren't enough to satisfy Wall Street as slowing growth expectations and signs of pressure in the memory market raised fresh questions about the chipmaker's outlook.",
-      "first_seen": 1797638157,
-      "key": "stockmarkettodaydec18micronstockfindsitsfootingafterpostearningsplungedespiterec",
-      "kind": "macro",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/?.tsrc=rss",
-      "reason": "利空词: 暴跌",
-      "score": -2,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results",
-      "title_zh": "今日股市，12 月 18 日：尽管业绩创历史新高，美光科技股价在财报暴跌后仍站稳脚跟",
-      "ts": 1797631614
     },
     {
       "coins": [],
@@ -474,6 +418,66 @@
       "title": "Here’s what happened in crypto today",
       "title_zh": "这是今天加密货币领域发生的事情",
       "ts": 1797631136
+    },
+    {
+      "coins": [],
+      "desc": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
+      "first_seen": 1797673844,
+      "key": "hownvidiasstockfadedfromthemarketshottestaitradetooneofitsbiggestlaggards",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+      "title_zh": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+      "ts": 1797630420
+    },
+    {
+      "coins": [],
+      "desc": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
+      "first_seen": 1797673844,
+      "key": "commerceblacklistsmegaspeedindonesiadozensmoreentitiesafterlutnicksenatehearing",
+      "kind": "macro",
+      "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "CNBC 头条",
+      "tag": "中性",
+      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "title_zh": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "ts": 1797629885
+    },
+    {
+      "coins": [],
+      "desc": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
+      "first_seen": 1797673844,
+      "key": "marijuanastocksslideafterjudgerecommendsagainstreschedulingforrecreationalweed",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+      "reason": "利空词: 下滑",
+      "score": -2,
+      "source": "MarketWatch",
+      "tag": "利空",
+      "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+      "title_zh": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+      "ts": 1797629820
+    },
+    {
+      "coins": [],
+      "desc": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.",
+      "first_seen": 1797673844,
+      "key": "cryptotheftstoppedarecord10billionin2026withnorthkoreabehindmostofit",
+      "kind": "crypto",
+      "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Decrypt",
+      "tag": "中性",
+      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+      "title_zh": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+      "ts": 1797629762
     }
   ],
   "meta": {
@@ -487,13 +491,13 @@
       "Cointelegraph": "ok 30",
       "Decrypt": "ok 37",
       "Investing.com 加密": "ok 10",
-      "Investing.com 股市": "ok 4",
+      "Investing.com 股市": "ok 2",
       "MarketWatch": "ok 5",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 18",
+      "Yahoo Finance": "ok 15",
       "美联储": "ok 6"
     }
   },
-  "updated": "2026-12-19T04:55:13+01:00",
-  "updated_unix": 1797652513
+  "updated": "2026-12-19T10:50:57+01:00",
+  "updated_unix": 1797673857
 }
