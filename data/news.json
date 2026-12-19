@@ -5,6 +5,162 @@
   "items": [
     {
       "coins": [],
+      "desc": "Even the modest return he predicted for the next 17 years turned out to be too high.",
+      "first_seen": 1797718524,
+      "key": "warrenbuffettsaidin1999thatthestockmarketwasunlikelytorepeatitsprevious17yearshi",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/19/warren-buffett-said-in-1999-that-the-stock-market-was-unlikely-to-repeat-its-previous-17-years-history-says-he-was-right/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Previous 17 Years. History Says He Was Right.",
+      "title_zh": "沃伦·巴菲特 1999 年表示，股市不太可能重蹈之前 17 年的覆辙。历史证明他是对的。",
+      "ts": 1797717481
+    },
+    {
+      "coins": [],
+      "desc": "Two payment coins chase the same $10 dream, but the math behind each path looks wildly different. Market caps, ETF stalls, and a pending Wall Street launch reveal which one faces the steeper climb.",
+      "first_seen": 1797718524,
+      "key": "predictioncouldstellarxlmreach10beforexrpripple",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/19/prediction-could-stellar-xlm-reach-10-before-xrp-ripple/?.tsrc=rss",
+      "reason": "利多词: 攀升",
+      "score": 1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Prediction: Could Stellar (XLM) Reach $10 Before XRP (Ripple)?",
+      "title_zh": "预测：Stellar (XLM) 能否在 XRP (Ripple) 之前达到 10 美元？",
+      "ts": 1797717439
+    },
+    {
+      "coins": [],
+      "desc": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
+      "first_seen": 1797718524,
+      "key": "auditeddefiprotocolspanopticandevaaloseover15millioninseparateexploits",
+      "kind": "crypto",
+      "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+      "reason": "利空词: 漏洞攻击",
+      "score": -2,
+      "source": "The Block",
+      "tag": "利空",
+      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+      "title_zh": "经过审计的 DeFi 协议 Panoptic 和 EVAA 在各自的漏洞中损失超过 150 万美元",
+      "ts": 1797716854
+    },
+    {
+      "coins": [],
+      "desc": "Is the S&P 500 heading to 8,000 by the end of 2027? Hennion & Walsh CIO Kevin Mahn explains why the worst of the pullback is likely over and reveals his #1 stock pick for 2027 plus 9 more names to buy now. He also answers audience questions",
+      "first_seen": 1797718524,
+      "key": "attractiveentrypointkevinmahns10stockstobuybefore2027",
+      "kind": "macro",
+      "link": "https://www.thestreet.com/video/attractive-entry-point-kevin-mahns-10-stock-to-buy-before-2027?.tsrc=rss",
+      "reason": "利多词: 买入",
+      "score": 2,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Attractive entry point: Kevin Mahn’s 10 stocks to buy before 2027",
+      "title_zh": "有吸引力的切入点：Kevin Mahn 在 2027 年之前购买的 10 只股票",
+      "ts": 1797716007
+    },
+    {
+      "coins": [],
+      "desc": "",
+      "first_seen": 1797718524,
+      "key": "russiastocksloweratcloseoftrademoexrussiaindexunchanged",
+      "kind": "macro",
+      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5096574",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Investing.com 股市",
+      "tag": "中性",
+      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+      "title_zh": "俄罗斯股市收盘走低； MOEX 俄罗斯指数不变",
+      "ts": 1797715203
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Wall Street calls it a quiet holiday week, but Bitcoin has made it a recurring trap for five straight years. This time, a brutal December and a looming tax deadline could rewrite the script, or reinforce it.",
+      "first_seen": 1797718524,
+      "key": "bitcoinhasfalleninthelastweekoftheyear5yearsinarowcould2026bedifferent",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/19/bitcoin-has-fallen-in-the-last-week-of-the-year-5-years-in-a-row-could-2026-be-different/?.tsrc=rss",
+      "reason": "利空词: 下跌",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Bitcoin Has Fallen in the Last Week of the Year 5 Years in a Row. Could 2026 Be Different?",
+      "title_zh": "比特币在今年最后一周连续五年下跌。 2026 年会有所不同吗？",
+      "ts": 1797713376
+    },
+    {
+      "coins": [],
+      "desc": "I'm preparing for a potential crash by making a watch list of stocks I'd love to buy at lower prices.",
+      "first_seen": 1797718524,
+      "key": "ifthestockmarketcrashesin2027thesearethefirst4stocksidbuy",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/19/if-the-stock-market-crashes-in-2027-these-are-the-first-4-stocks-i-d-buy/?.tsrc=rss",
+      "reason": "利多词: 买入；利空词: 崩跌（多空相抵）",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "If the Stock Market Crashes in 2027, These Are the First 4 Stocks I'd Buy.",
+      "title_zh": "如果 2027 年股市崩盘，我会首先购买 4 只股票。",
+      "ts": 1797712622
+    },
+    {
+      "coins": [],
+      "desc": "Whatever you do, don't try to time the market or the rate hiking cycle.",
+      "first_seen": 1797718524,
+      "key": "ifthefedraisesinterestratesagainin2027historysaysthisisthebestmoveinvestorscanma",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/19/if-the-fed-raises-interest-rates-again-in-2027-history-says-this-is-the-best-move-investors-can-make/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make",
+      "title_zh": "历史表明，如果美联储在 2027 年再次加息，这是投资者可以采取的最佳举措",
+      "ts": 1797708902
+    },
+    {
+      "coins": [
+        "ETH"
+      ],
+      "desc": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+      "first_seen": 1797718524,
+      "key": "whycybersecuritystocksareacontraaitradebuilttowininalmostanyscenarioaccordingtob",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "title_zh": "美国银行表示，为什么网络安全股票是一种“反人工智能交易”，几乎可以在任何情况下获胜",
+      "ts": 1797708660
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "",
+      "first_seen": 1797718524,
+      "key": "bitcoinhoversnear47000asdormantwalletsstirexchangecurbstighten",
+      "kind": "crypto",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5096248",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Investing.com 加密",
+      "tag": "中性",
+      "title": "Bitcoin hovers near $47,000 as dormant wallets stir, exchange curbs tighten",
+      "title_zh": "随着休眠钱包的骚动和交易限制收紧，比特币徘徊在 47,000 美元附近",
+      "ts": 1797707634
+    },
+    {
+      "coins": [],
       "desc": "Major indexes fell more than 10%, but these three consumer blue chips have a long record of holding up when the rest of the market doesn't.",
       "first_seen": 1797707614,
       "key": "thesp500anddowjusthadasurpriseholidaycorrectionhereare3bluechipstocksbuiltfortim",
@@ -15,7 +171,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These.",
-      "title_zh": "The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These.",
+      "title_zh": "标准普尔 500 指数和道琼斯指数刚刚出现意外的假日调整。以下是为这样的时代打造的 3 只蓝筹股。",
       "ts": 1797705601
     },
     {
@@ -32,7 +188,7 @@
       "source": "The Block",
       "tag": "利空",
       "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
-      "title_zh": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+      "title_zh": "Gala Games 黑客利用该漏洞获利 450 万美元，研究人员将其与最近的 Fusionist 攻击联系起来",
       "ts": 1797705141
     },
     {
@@ -47,7 +203,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "Stock Market Week Ahead: Challenges To A New Uptrend",
-      "title_zh": "Stock Market Week Ahead: Challenges To A New Uptrend",
+      "title_zh": "股市未来一周：新上升趋势面临的挑战",
       "ts": 1797704424
     },
     {
@@ -62,7 +218,7 @@
       "source": "CNBC 头条",
       "tag": "利多",
       "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-      "title_zh": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "title_zh": "从市场暴跌到反弹：我们如何度过华尔街股市疯狂的一周",
       "ts": 1797704398
     },
     {
@@ -77,7 +233,7 @@
       "source": "Yahoo Finance",
       "tag": "利空",
       "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
-      "title_zh": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
+      "title_zh": "美联储刚刚在 12 月的抛售期间加息。历史告诉我们 2027 年可能会发生什么。",
       "ts": 1797703561
     },
     {
@@ -94,7 +250,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "Grant Cardone says he'll sell Bitcoin if it hits $1 million. His own forecast doesn't get it halfway there. So what now?",
-      "title_zh": "Grant Cardone says he'll sell Bitcoin if it hits $1 million. His own forecast doesn't get it halfway there. So what now?",
+      "title_zh": "格兰特·卡登 (Grant Cardone) 表示，如果比特币价格达到 100 万美元，他将出售比特币。他自己的预测并没有达到一半。那么现在怎么办？",
       "ts": 1797701400
     },
     {
@@ -111,7 +267,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "Circle Is Down 15% in a Month. What Will It Take to Get CRCL Stock Back to $50?",
-      "title_zh": "Circle Is Down 15% in a Month. What Will It Take to Get CRCL Stock Back to $50?",
+      "title_zh": "Circle 一个月内下跌 15%。怎样才能让 CRCL 股票回到 50 美元？",
       "ts": 1797700929
     },
     {
@@ -126,7 +282,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now?",
-      "title_zh": "An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now?",
+      "title_zh": "一位 ETF 高管预测贝莱德 XRP ETF 将于 2027 年初推出。贝莱德现在说什么？",
       "ts": 1797700439
     },
     {
@@ -141,7 +297,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "Stocks vs. Bonds in 2026: Which One Deserves Your Money Going Forward?",
-      "title_zh": "Stocks vs. Bonds in 2026: Which One Deserves Your Money Going Forward?",
+      "title_zh": "2026 年股票与债券：哪一种值得您继续投资？",
       "ts": 1797699640
     },
     {
@@ -156,70 +312,8 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "This Alternative S&P 500 Index Fund Is Outperforming SPY This Year and Is Worth a Look",
-      "title_zh": "This Alternative S&P 500 Index Fund Is Outperforming SPY This Year and Is Worth a Look",
+      "title_zh": "这款另类标准普尔 500 指数基金今年的表现优于 SPY，值得一看",
       "ts": 1797697202
-    },
-    {
-      "coins": [],
-      "desc": "A sharp AI-led selloff has wiped roughly $4.5t from the S&P 500 since October, yet Big Tech is still planning more than $1t in AI spending by 2027. That mix of falling prices and rising investment has created a rare window where fear and lo",
-      "first_seen": 1797707614,
-      "key": "3aichipequipmentstockstowatchasbigtechkeepsspending",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-equipment-stocks-160952804.html?.tsrc=rss",
-      "reason": "利空词: 下跌、抛售、恐慌",
-      "score": -3,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "3 AI Chip Equipment Stocks To Watch As Big Tech Keeps Spending",
-      "title_zh": "3 AI Chip Equipment Stocks To Watch As Big Tech Keeps Spending",
-      "ts": 1797696592
-    },
-    {
-      "coins": [],
-      "desc": "Key TakeawaysGoldman Sachs’ Ben Snider said AI capital spending accounts for about half of S&P 500 earnings growth in 2026, with Nvidia alone driving about a quarter of it. That money comes from Microsoft, Meta, Alphabet and Amazon, and it ",
-      "first_seen": 1797707614,
-      "key": "aicapexisabouthalfofspearningsgrowthin2026pergoldmananycapexcuthitsthewholeindex",
-      "kind": "macro",
-      "link": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9&.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
-      "title_zh": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
-      "ts": 1797695528
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Quick Read U.S. spot bitcoin ETFs held about 1.29 million BTC at the end of September. Record November outflows have since cut that to roughly 1.15 million, or about 5.5% of bitcoin’s maximum supply. With steady inflows, holdings could reac",
-      "first_seen": 1797707614,
-      "key": "bitcoinetfforecasthowmuchcouldspotbitcoinetfsholdby2030",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-etf-forecast-much-could-153005751.html?.tsrc=rss",
-      "reason": "利多词: 资金流入；利空词: 资金流出（多空相抵）",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Bitcoin ETF Forecast: How Much Could Spot Bitcoin ETFs Hold by 2030?",
-      "title_zh": "Bitcoin ETF Forecast: How Much Could Spot Bitcoin ETFs Hold by 2030?",
-      "ts": 1797694205
-    },
-    {
-      "coins": [],
-      "desc": "The S&P 500 dipped back into correction territory.",
-      "first_seen": 1797693651,
-      "key": "investinginansp500etfthisalternativecouldbeasaferbetrightnow",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/19/investing-in-an-sp-500-etf-this-alternative-could-be-a-safer-bet-right-now/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Investing in an S&P 500 ETF? This Alternative Could Be a Safer Bet Right Now.",
-      "title_zh": "Investing in an S&P 500 ETF? This Alternative Could Be a Safer Bet Right Now.",
-      "ts": 1797692702
     },
     {
       "coins": [
@@ -235,76 +329,8 @@
       "source": "Decrypt",
       "tag": "中性",
       "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-      "title_zh": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "title_zh": "基础和仲裁竞相在 2027 年对您的加密钱包进行量子防护",
       "ts": 1797692463
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "In early December, crypto stocks sank to the lowest level in years, Bitcoin gave up all of the gains it experienced after the 2024 election and Bitwise Asset Management Chief Investment Officer Matt Hougan’s phone wouldn’t stop ringing.",
-      "first_seen": 1797707614,
-      "key": "cryptostockscapbrutalyearofhacksaifearsandpolitics",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-cap-brutal-hacks-150000543.html?.tsrc=rss",
-      "reason": "利多词: 上涨；利空词: 被黑、恐慌、新低",
-      "score": -4,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
-      "title_zh": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
-      "ts": 1797692400
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "A record pile of bets against IBIT looks like Wall Street betting on Bitcoin's collapse. But options desks, hedge funds, and trading firms may be shorting for reasons that have nothing to do with where crypto heads next.",
-      "first_seen": 1797693651,
-      "key": "tradersareshorting51millionsharesofblackrocksbitcoinetfwhatsdrivingtheselling",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/19/traders-are-shorting-51-million-shares-of-blackrocks-bitcoin-etf-whats-driving-the-selling/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
-      "title_zh": "Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
-      "ts": 1797690830
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Key TakeawaysSalim Ismail said on the Moonshots podcast that bitcoin will hit $200,000 by the end of 2027, about 4. 5x its Dec.",
-      "first_seen": 1797693651,
-      "key": "boldclaimbitcoinhits200kbytheendof2027persalimismailcoinbaseandstrategyholderswo",
-      "kind": "macro",
-      "link": "https://www.tikr.com/blog/bold-claim-bitcoin-hits-200k-by-the-end-of-2027-per-salim-ismail-coinbase-and-strategy-holders-would-be-the-big-winners?ref=yahoofinance&tlnk=yf-261219-f8h6pcjv&.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Bold Claim: “Bitcoin Hits $200K by the End of 2027” per Salim Ismail. Coinbase and Strategy Holders Would Be the Big Winners",
-      "title_zh": "Bold Claim: “Bitcoin Hits $200K by the End of 2027” per Salim Ismail. Coinbase and Strategy Holders Would Be the Big Winners",
-      "ts": 1797690055
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Fidelity's Jurrien Timmer calls $58,000 the scene of the crime, and Bitcoin sits far below it with the calendar running out. Alphabet's Gemini mapped three year-end paths, and the ETF flow it demands tells a sobering story.",
-      "first_seen": 1797693651,
-      "key": "canbitcoingetbackabove58000beforeyearendgeminirespondstofidelitysjurrientimmer",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/19/can-bitcoin-get-back-above-58000-before-year-end-gemini-responds-to-fidelitys-jurrien-timmer/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
-      "title_zh": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
-      "ts": 1797688911
     },
     {
       "coins": [],
@@ -318,55 +344,8 @@
       "source": "MarketWatch",
       "tag": "中性",
       "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
-      "title_zh": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+      "title_zh": "经济受到高通胀和人工智能强烈抵制的困扰。新的一年会更好吗？",
       "ts": 1797688800
-    },
-    {
-      "coins": [],
-      "desc": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500",
-      "first_seen": 1797693651,
-      "key": "whythisbondmarketindicatorsuggeststhestockmarketsselloffhasfurthertogo",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
-      "reason": "利空词: 抛售",
-      "score": -2,
-      "source": "MarketWatch",
-      "tag": "利空",
-      "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
-      "title_zh": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
-      "ts": 1797687060
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Bitcoin is currently experiencing its steepest sell-off since 2022.",
-      "first_seen": 1797693651,
-      "key": "shouldyoubuybitcoinwhileitsunder50000theanswermightshockyou",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/19/should-buy-bitcoin-while-under-usd50-000-answer-might-shock-you/?.tsrc=rss",
-      "reason": "利多词: 买入；利空词: 抛售（多空相抵）",
-      "score": 1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
-      "title_zh": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
-      "ts": 1797686402
-    },
-    {
-      "coins": [],
-      "desc": "Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil.",
-      "first_seen": 1797693651,
-      "key": "wallstreetsnewchipdollartheorythataiisfuelingthedollarhasonefatalflaw",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
-      "title_zh": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
-      "ts": 1797686400
     },
     {
       "coins": [
@@ -382,7 +361,7 @@
       "source": "CNBC 头条",
       "tag": "中性",
       "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-      "title_zh": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+      "title_zh": "年近 30 的 Z 世代感觉自己已经做好了成长的准备。世界会允许他们吗？",
       "ts": 1797685802
     },
     {
@@ -397,7 +376,7 @@
       "source": "CNBC 头条",
       "tag": "中性",
       "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-      "title_zh": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+      "title_zh": "《复仇者联盟：世界末日》将首席执行官乔什·达马罗的“同一个迪士尼”战略作为重点",
       "ts": 1797681601
     },
     {
@@ -414,7 +393,7 @@
       "source": "The Block",
       "tag": "中性",
       "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
-      "title_zh": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+      "title_zh": "比特币的“Waystone”量子计划放弃了 Tripwire，旧的 BTC 钱包转移了 9200 万美元等等",
       "ts": 1797658200
     },
     {
@@ -431,7 +410,7 @@
       "source": "Investing.com 加密",
       "tag": "利多",
       "title": "Ethereum Climbs 10% In Bullish Trade",
-      "title_zh": "Ethereum Climbs 10% In Bullish Trade",
+      "title_zh": "以太坊在看涨交易中上涨 10%",
       "ts": 1797645904
     },
     {
@@ -480,6 +459,21 @@
       "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
       "title_zh": "Anthropic 飙升 12%，市值首次突破 2 万亿美元",
       "ts": 1797632020
+    },
+    {
+      "coins": [],
+      "desc": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
+      "first_seen": 1797718524,
+      "key": "secstaffissuesnoactionletterlettingequinitibullishconvertsharestotokens",
+      "kind": "crypto",
+      "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+      "reason": "利多词: 看涨",
+      "score": 2,
+      "source": "The Block",
+      "tag": "利多",
+      "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+      "title_zh": "SEC 工作人员发出不采取行动信函，允许 Equinit、Bullish 将股票转换为代币",
+      "ts": 1797631749
     }
   ],
   "meta": {
@@ -493,13 +487,13 @@
       "Cointelegraph": "ok 30",
       "Decrypt": "ok 37",
       "Investing.com 加密": "ok 10",
-      "Investing.com 股市": "ok 0",
-      "MarketWatch": "ok 3",
+      "Investing.com 股市": "ok 1",
+      "MarketWatch": "ok 2",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 17",
+      "Yahoo Finance": "ok 14",
       "美联储": "ok 6"
     }
   },
-  "updated": "2026-12-19T20:13:54+01:00",
-  "updated_unix": 1797707634
+  "updated": "2026-12-19T23:15:37+01:00",
+  "updated_unix": 1797718537
 }
