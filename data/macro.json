@@ -2,32 +2,27 @@
   "correlation": {
     "BTC": {
       "NDX": {
-        "d30": -0.027,
-        "d90": -0.022
+        "d30": 0.03,
+        "d90": 0.013
       },
       "SPX": {
-        "d30": -0.006,
-        "d90": 0.001
+        "d30": 0.061,
+        "d90": 0.041
       }
     },
     "ETH": {
       "NDX": {
-        "d30": -0.013,
-        "d90": -0.042
+        "d30": 0.061,
+        "d90": 0.001
       },
       "SPX": {
-        "d30": 0.015,
-        "d90": -0.023
+        "d30": 0.104,
+        "d90": 0.029
       }
     }
   },
   "errors": [],
   "fng": [
-    {
-      "cls": "Extreme Fear",
-      "t": 1795046400,
-      "value": 10
-    },
     {
       "cls": "Extreme Fear",
       "t": 1795132800,
@@ -172,16 +167,21 @@
       "cls": "Extreme Fear",
       "t": 1797552000,
       "value": 10
+    },
+    {
+      "cls": "Extreme Fear",
+      "t": 1797638400,
+      "value": 12
     }
   ],
   "influence": {
     "bias": 0.157,
-    "corr": 0.015,
+    "corr": 0.064,
     "corr_label": "弱",
     "equity_chg": 2.7,
     "equity_name": "纳指期货",
     "line": "美股休市，纳指期货涨2.7%、VIX下降、美元走强，相关性低，对加密偏多",
-    "session": "after",
+    "session": "closed",
     "stale": false
   },
   "markets": {
@@ -189,7 +189,7 @@
       "chg": 0.86,
       "chg_1d": 0.86,
       "chg_5d": -3.96,
-      "chg_intraday": 4.24,
+      "chg_intraday": 4.03,
       "last": 93.67,
       "role": "crypto_eq",
       "stale": false,
@@ -201,7 +201,7 @@
       "chg": 0.6,
       "chg_1d": 0.6,
       "chg_5d": -1.68,
-      "chg_intraday": 6.75,
+      "chg_intraday": 6.71,
       "last": 59.15,
       "role": "crypto_eq",
       "stale": false,
@@ -297,7 +297,7 @@
       "chg": -0.88,
       "chg_1d": -0.88,
       "chg_5d": -1.75,
-      "chg_intraday": 3.35,
+      "chg_intraday": 3.34,
       "last": 25.82,
       "role": "crypto_eq",
       "stale": false,
@@ -307,9 +307,9 @@
     }
   },
   "session": {
-    "code": "after",
-    "label": "盘后"
+    "code": "closed",
+    "label": "休市"
   },
-  "updated": "2026-12-19T00:56:12+01:00",
-  "updated_unix": 1797638172
+  "updated": "2026-12-19T04:55:14+01:00",
+  "updated_unix": 1797652514
 }
