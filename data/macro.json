@@ -237,7 +237,7 @@
       "chg": 2.44,
       "chg_1d": 2.44,
       "chg_5d": 4.29,
-      "chg_intraday": 2.6,
+      "chg_intraday": 1.67,
       "last": 7372.0,
       "role": "equity_fut",
       "stale": false,
@@ -249,7 +249,7 @@
       "chg": 2.67,
       "chg_1d": 2.67,
       "chg_5d": 6.82,
-      "chg_intraday": 3.17,
+      "chg_intraday": 2.1,
       "last": 28118.25,
       "role": "equity_fut",
       "stale": false,
@@ -310,6 +310,6 @@
     "code": "closed",
     "label": "休市"
   },
-  "updated": "2026-12-20T02:04:02+01:00",
-  "updated_unix": 1797728642
+  "updated": "2026-12-20T07:10:59+01:00",
+  "updated_unix": 1797747059
 }

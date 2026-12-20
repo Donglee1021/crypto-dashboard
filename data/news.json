@@ -4,6 +4,149 @@
   ],
   "items": [
     {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "",
+      "first_seen": 1797747053,
+      "key": "bitcoinholdsabove46kasetfoutflowsandbearish2027forecastsweigh",
+      "kind": "crypto",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-above-46k-as-etf-outflows-and-bearish-2027-forecasts-weigh-5096846",
+      "reason": "利空词: 资金流出、看跌",
+      "score": -4,
+      "source": "Investing.com 加密",
+      "tag": "利空",
+      "title": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh",
+      "title_zh": "由于 ETF 流出和 2027 年悲观预测的影响，比特币维持在 4.6 万美元以上",
+      "ts": 1797745681
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Gold has been the best performer of the three over the past five years. Its gain peaked at about 190% in early 2026 and has since narrowed to about 103%.",
+      "first_seen": 1797747053,
+      "key": "goldandstocksstealbitcoinsthunderinafiveyearperformanceshowdownbtcbackwhereitsta",
+      "kind": "macro",
+      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/gold-and-stocks-steal-bitcoin-s-thunder-in-a-five-year-performance-showdown-btc-back-where-it-started/cNdBpjoRad9?.tsrc=rss",
+      "reason": "利多词: 上涨",
+      "score": 1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Gold And Stocks Steal Bitcoin’s Thunder In A Five-Year Performance Showdown: BTC Back Where It Started",
+      "title_zh": "黄金和股票在五年业绩对决中抢走了比特币的风头：比特币回到了起点",
+      "ts": 1797744138
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Heavy outflows usually signal accumulation, but the concentration points to coins moving between custodians, wallets or exchanges.",
+      "first_seen": 1797747053,
+      "key": "bitcoininvestorsrecordworst30dayreturnssince2011as149mbtclossessurpass20182022be",
+      "kind": "macro",
+      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-investors-record-worst-30-day-returns-since-2011/cNdBnBHRadB?.tsrc=rss",
+      "reason": "利多词: 增持；利空词: 资金流出、亏损",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets",
+      "title_zh": "比特币投资者创下 2011 年以来最差 30 天回报，149 万枚 BTC 损失超过 2018 年和 2022 年熊市",
+      "ts": 1797736816
+    },
+    {
+      "coins": [],
+      "desc": "",
+      "first_seen": 1797747053,
+      "key": "spacexisrewritingtherulesofthespaceindustrywhichstockscouldbenefit",
+      "kind": "macro",
+      "link": "https://www.investing.com/news/stock-market-news/spacex-is-rewriting-the-rules-of-the-space-industry-which-stocks-could-benefit-5096755",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Investing.com 股市",
+      "tag": "中性",
+      "title": "SpaceX is rewriting the rules of the space industry. Which stocks could benefit?",
+      "title_zh": "SpaceX 正在改写航天业的规则。哪些股票可能受益？",
+      "ts": 1797736471
+    },
+    {
+      "coins": [],
+      "desc": "Here is what Wells Fargo says could happen to Nvidia shares next.",
+      "first_seen": 1797747053,
+      "key": "wellsfargoresetsnvidiastockpricetarget",
+      "kind": "macro",
+      "link": "https://www.thestreet.com/investing/stocks/wells-fargo-resets-nvidia-stock-price-target?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Wells Fargo resets Nvidia stock price target",
+      "title_zh": "富国银行重置英伟达股价目标",
+      "ts": 1797734820
+    },
+    {
+      "coins": [],
+      "desc": "",
+      "first_seen": 1797747053,
+      "key": "wallstreetbetsonchinesestockmarketrecoveryafterbruising2026selloff",
+      "kind": "macro",
+      "link": "https://www.investing.com/news/stock-market-news/wall-street-bets-on-chinese-stock-market-recovery-after-bruising-2026-selloff-5096706",
+      "reason": "利多词: 回升；利空词: 抛售（多空相抵）",
+      "score": 0,
+      "source": "Investing.com 股市",
+      "tag": "中性",
+      "title": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff",
+      "title_zh": "华尔街押注中国股市在 2026 年惨遭抛售后复苏",
+      "ts": 1797731152
+    },
+    {
+      "coins": [],
+      "desc": "Roivant Sciences (NasdaqGS: ROIV) is being added to the S&P 500 index, marking a new phase of index inclusion. The move is expected to trigger passive fund buying from index trackers that mirror the S&P 500 benchmark. Index entry can change",
+      "first_seen": 1797747053,
+      "key": "whyisroivantsciencesroivjoiningthesp500suchabigdeal",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-roivant-sciences-roiv-joining-010816895.html?.tsrc=rss",
+      "reason": "利多词: 买入、达成协议",
+      "score": 3,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Why Is Roivant Sciences (ROIV) Joining The S&P 500 Such A Big Deal?",
+      "title_zh": "为什么 Roivant Sciences (ROIV) 加入标准普尔 500 指数如此重要？",
+      "ts": 1797728896
+    },
+    {
+      "coins": [],
+      "desc": "Cramer has been giving investment advice on various CNBC programs for decades.",
+      "first_seen": 1797747053,
+      "key": "cnbcsjimcramerhas1ultimateruleforbuyingbeatendownstocksinadownmarket",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/19/cnbc-s-jim-cramer-has-1-ultimate-rule-for-buying-beaten-down-stocks-in-a-down-market/?.tsrc=rss",
+      "reason": "利多词: 买入",
+      "score": 2,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "CNBC's Jim Cramer Has 1 Ultimate Rule for Buying Beaten-Down Stocks in a Down Market",
+      "title_zh": "CNBC 的吉姆·克莱默 (Jim Cramer) 对于在低迷的市场中购买遭受重创的股票有一条终极规则",
+      "ts": 1797728341
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Quick Read Jake Paul says he sold all his Bitcoin at roughly $82,000 after rumors about AI-related security threats and potential hacks made him believe a major crash was coming. Bitcoin subsequently fell below $42,000, as fears about artif",
+      "first_seen": 1797747053,
+      "key": "jakepaulrevealswhyhedumpedallhisbitcoinat82000beforethecryptocrashrumorsaremoret",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/jake-paul-reveals-why-dumped-003004406.html?.tsrc=rss",
+      "reason": "利空词: 崩跌、被黑、恐慌",
+      "score": -4,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’",
+      "title_zh": "杰克·保罗 (Jake Paul) 透露为何他在加密货币崩盘前以 82,000 美元的价格抛售了所有比特币：“谣言比事实更真实”",
+      "ts": 1797726604
+    },
+    {
       "coins": [],
       "desc": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
       "first_seen": 1797728638,
@@ -81,6 +224,23 @@
       "ts": 1797717439
     },
     {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Key TakeawaysStrategy stock is down 63% in a year, as bitcoin slid to about $45,000 and the STRC preferred that funded its bitcoin buying fell below its $100 par. Coinbase fell almost as far on the same slide, while MARA Holdings fell less ",
+      "first_seen": 1797747053,
+      "key": "strategyisdown63inayearwhatwillittaketogetmstrstockbackto160",
+      "kind": "macro",
+      "link": "https://www.tikr.com/blog/strategy-is-down-63-in-a-year-what-will-it-take-to-get-mstr-stock-back-to-160?ref=yahoofinance&tlnk=yf-261219-wwqp9w2f&.tsrc=rss",
+      "reason": "利多词: 买入；利空词: 下滑（多空相抵）",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Strategy Is Down 63% in a Year. What Will It Take to Get MSTR Stock Back to $160?",
+      "title_zh": "策略一年内下降 63%。怎样才能让 MSTR 股票回到 160 美元？",
+      "ts": 1797717032
+    },
+    {
       "coins": [],
       "desc": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
       "first_seen": 1797718524,
@@ -109,6 +269,23 @@
       "title": "Attractive entry point: Kevin Mahn’s 10 stocks to buy before 2027",
       "title_zh": "有吸引力的切入点：Kevin Mahn 在 2027 年之前购买的 10 只股票",
       "ts": 1797716007
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Mark Cuban calls crypto the most disappointing technology investment, admitting he sold most of his Bitcoin but still holds millions in crypto just in case he’s wrong.",
+      "first_seen": 1797747053,
+      "key": "justincaseimwrongbillionairemarkcubancallscryptothemostdisappointingtechbutstill",
+      "kind": "macro",
+      "link": "https://www.barchart.com/story/news/9366878/just-in-case-im-wrong-billionaire-mark-cuban-calls-crypto-the-most-disappointing-tech-but-still-owns-millions-as-bitcoin-crashed-below-50-000?.tsrc=rss",
+      "reason": "利空词: 崩跌",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "‘Just in Case I’m Wrong’: Billionaire Mark Cuban Calls Crypto ‘the Most Disappointing’ Tech but Still Owns Millions as Bitcoin Crashed Below $50,000",
+      "title_zh": "“以防万一我错了”：亿万富翁马克·库班称加密货币为“最令人失望”的技术，但在比特币跌破 5 万美元后仍拥有数百万美元",
+      "ts": 1797715802
     },
     {
       "coins": [],
@@ -190,21 +367,6 @@
       "ts": 1797708660
     },
     {
-      "coins": [],
-      "desc": "Major indexes fell more than 10%, but these three consumer blue chips have a long record of holding up when the rest of the market doesn't.",
-      "first_seen": 1797707614,
-      "key": "thesp500anddowjusthadasurpriseholidaycorrectionhereare3bluechipstocksbuiltfortim",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/19/the-s-and-p-500-and-dow-just-had-a-surprise-holiday-correction-here-are-3-blue-chip-stocks-built-for-times-like-these/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These.",
-      "title_zh": "标准普尔 500 指数和道琼斯指数刚刚出现意外的假日调整。以下是为这样的时代打造的 3 只蓝筹股。",
-      "ts": 1797705601
-    },
-    {
       "coins": [
         "ETH"
       ],
@@ -223,21 +385,6 @@
     },
     {
       "coins": [],
-      "desc": "The stock market's new uptrend is a Christmas gift to investors. Here are some key elements to watch during the holiday-shortened week.",
-      "first_seen": 1797707614,
-      "key": "stockmarketweekaheadchallengestoanewuptrend",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/m/b381d33b-c85a-3dea-a96e-1580e281e520/stock-market-week-ahead%3A.html?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Stock Market Week Ahead: Challenges To A New Uptrend",
-      "title_zh": "股市未来一周：新上升趋势面临的挑战",
-      "ts": 1797704424
-    },
-    {
-      "coins": [],
       "desc": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
       "first_seen": 1797707614,
       "key": "frommarketrouttorallyhowwenavigatedwallstreetswildweekinstocks",
@@ -250,56 +397,6 @@
       "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
       "title_zh": "从市场暴跌到反弹：我们如何度过华尔街股市疯狂的一周",
       "ts": 1797704398
-    },
-    {
-      "coins": [],
-      "desc": "A rate hike in a falling market sounds like bad news. History says it’s often been the opposite.",
-      "first_seen": 1797707614,
-      "key": "thefedjustraisedratesduringadecemberselloffhistorysayswhatcouldhappenin2027",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/19/the-fed-just-raised-rates-during-a-december-sell-off-history-says-what-could-happen-in-2027/?.tsrc=rss",
-      "reason": "利空词: 下跌、抛售、加息",
-      "score": -5,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
-      "title_zh": "美联储刚刚在 12 月的抛售期间加息。历史告诉我们 2027 年可能会发生什么。",
-      "ts": 1797703561
-    },
-    {
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "desc": "Clavicular has also challenged whether crypto has the ability to move on to new encryption methods if and when the existing ones become vulnerable.",
-      "first_seen": 1797728638,
-      "key": "looksmaxxinginfluencerclavicularwarnsyourcryptoisntsafefromaibitcoinerscannotfat",
-      "kind": "macro",
-      "link": "https://www.barchart.com/story/news/9365743/looksmaxxing-influencer-clavicular-warns-your-crypto-isnt-safe-from-ai-bitcoiners-cannot-fathom-that-what-secures-their-money-is-badly-understood-math?.tsrc=rss",
-      "reason": "利空词: 警告",
-      "score": -2,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "‘Looksmaxxing’ Influencer Clavicular Warns Your Crypto Isn’t Safe from AI: ‘Bitcoiners Cannot Fathom’ That What Secures Their Money Is ‘Badly Understood Math’",
-      "title_zh": "“Looksmaxxing”影响者锁骨警告说，你的加密货币并不安全，不受人工智能的影响：“比特币爱好者无法理解”，保护他们的钱的是“难以理解的数学”",
-      "ts": 1797703457
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Grant Cardone believes Bitcoin has a role in the future of real estate. This is how he’s fusing BTC with his Florida properties.",
-      "first_seen": 1797707614,
-      "key": "grantcardonesayshellsellbitcoinifithits1millionhisownforecastdoesntgetithalfwayt",
-      "kind": "macro",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/grant-cardone-says-hell-sell-173000930.html?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Grant Cardone says he'll sell Bitcoin if it hits $1 million. His own forecast doesn't get it halfway there. So what now?",
-      "title_zh": "格兰特·卡登 (Grant Cardone) 表示，如果比特币价格达到 100 万美元，他将出售比特币。他自己的预测并没有达到一半。那么现在怎么办？",
-      "ts": 1797701400
     },
     {
       "coins": [
@@ -383,100 +480,6 @@
       "title": "Ethereum Climbs 10% In Bullish Trade",
       "title_zh": "以太坊在看涨交易中上涨 10%",
       "ts": 1797645904
-    },
-    {
-      "coins": [],
-      "desc": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
-      "first_seen": 1797638157,
-      "key": "jimcramersguidetoinvestingtwolessonseveryinvestorshouldlearn",
-      "kind": "macro",
-      "link": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "CNBC 头条",
-      "tag": "中性",
-      "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-      "title_zh": "吉姆·克莱默的投资指南：每个投资者都应该学习的两个教训",
-      "ts": 1797635646
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "",
-      "first_seen": 1797638157,
-      "key": "bitcoinreversescoursetoinchhigherbutheadsfortenthweeklydeclinein11",
-      "kind": "crypto",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-5094094",
-      "reason": "利空词: 下降",
-      "score": -2,
-      "source": "Investing.com 加密",
-      "tag": "利空",
-      "title": "Bitcoin reverses course to inch higher, but heads for tenth weekly decline in 11",
-      "title_zh": "比特币逆转小幅走高，但将迎来 11 年来第十周下跌",
-      "ts": 1797633271
-    },
-    {
-      "coins": [],
-      "desc": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-      "first_seen": 1797638157,
-      "key": "anthropicsoars12tocloseabove2trillionmarketcapforthefirsttime",
-      "kind": "macro",
-      "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "reason": "利多词: 飙升",
-      "score": 2,
-      "source": "CNBC 头条",
-      "tag": "利多",
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "title_zh": "Anthropic 飙升 12%，市值首次突破 2 万亿美元",
-      "ts": 1797632020
-    },
-    {
-      "coins": [],
-      "desc": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
-      "first_seen": 1797718524,
-      "key": "secstaffissuesnoactionletterlettingequinitibullishconvertsharestotokens",
-      "kind": "crypto",
-      "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
-      "reason": "利多词: 看涨",
-      "score": 2,
-      "source": "The Block",
-      "tag": "利多",
-      "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
-      "title_zh": "SEC 工作人员发出不采取行动信函，允许 Equinit、Bullish 将股票转换为代币",
-      "ts": 1797631749
-    },
-    {
-      "coins": [],
-      "desc": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
-      "first_seen": 1797728638,
-      "key": "binancerestrictskucointransactionsfollowingeusanctions",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "利空词: 警告",
-      "score": -1,
-      "source": "Cointelegraph",
-      "tag": "中性",
-      "title": "Binance restricts KuCoin transactions following EU sanctions",
-      "title_zh": "欧盟制裁后币安限制 KuCoin 交易",
-      "ts": 1797631548
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "first_seen": 1797728638,
-      "key": "hereswhathappenedincryptotoday",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Cointelegraph",
-      "tag": "中性",
-      "title": "Here’s what happened in crypto today",
-      "title_zh": "这是今天加密货币领域发生的事情",
-      "ts": 1797631136
     }
   ],
   "meta": {
@@ -490,13 +493,13 @@
       "Cointelegraph": "ok 30",
       "Decrypt": "ok 37",
       "Investing.com 加密": "ok 10",
-      "Investing.com 股市": "ok 1",
+      "Investing.com 股市": "ok 3",
       "MarketWatch": "ok 1",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 12",
+      "Yahoo Finance": "ok 15",
       "美联储": "ok 6"
     }
   },
-  "updated": "2026-12-20T02:04:01+01:00",
-  "updated_unix": 1797728641
+  "updated": "2026-12-20T07:10:58+01:00",
+  "updated_unix": 1797747058
 }
