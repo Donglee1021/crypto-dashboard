@@ -4,6 +4,167 @@
   ],
   "items": [
     {
+      "coins": [
+        "ETH"
+      ],
+      "desc": "Whirlpool cut its payout, then suspended it, while the S&P 500 sprinted ahead. Behind the housing freeze, steel costs, and four straight earnings misses sits one decision that will tell investors whether a recovery is even possible.",
+      "first_seen": 1798320082,
+      "key": "whirlpoolpaiddividendsformostofthepastdecadeandstillshrank1000tolessthan200",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/2026/12/26/whirlpool-paid-dividends-for-most-of-the-past-decade-and-still-shrank-1000-to-less-than-200/?.tsrc=rss",
+      "reason": "利多词: 回升",
+      "score": 1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Whirlpool Paid Dividends for Most of the Past Decade and Still Shrank $1,000 to Less Than $200",
+      "title_zh": "Whirlpool Paid Dividends for Most of the Past Decade and Still Shrank $1,000 to Less Than $200",
+      "ts": 1798319145
+    },
+    {
+      "coins": [],
+      "desc": "Recessions usually come with bear markets, and the best thing to do is to prepare for both in advance.",
+      "first_seen": 1798320082,
+      "key": "ifarecessioniscominghistorysaysthisisthesinglebestinvestingmovetomakerightnow",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/26/if-a-recession-is-coming-history-says-this-is-the-single-best-investing-move-to-make-right-now/?.tsrc=rss",
+      "reason": "利空词: 衰退",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "If a Recession Is Coming, History Says This Is the Single Best Investing Move to Make Right Now",
+      "title_zh": "If a Recession Is Coming, History Says This Is the Single Best Investing Move to Make Right Now",
+      "ts": 1798318202
+    },
+    {
+      "coins": [],
+      "desc": "SpaceX is already in the Nasdaq-100, but the S&P 500 is making it wait. Here's when it could finally qualify.",
+      "first_seen": 1798320082,
+      "key": "spacexisworth2trillionbutisntinthesp500hereswhatitneedstogetin",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/26/spacex-worth-usd2-trillion-isn-t-in-sp-500-what-it-needs-to-get-in/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In.",
+      "title_zh": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In.",
+      "ts": 1798315502
+    },
+    {
+      "coins": [
+        "ETH"
+      ],
+      "desc": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+      "first_seen": 1798320082,
+      "key": "northkoreanhackersbreachedtwobinanceexecutivescomputersbeforeseparategroupstole6",
+      "kind": "crypto",
+      "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+      "reason": "利空词: 被黑",
+      "score": -2,
+      "source": "The Block",
+      "tag": "利空",
+      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+      "title_zh": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+      "ts": 1798312196
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Hyperliquid heads into 2027 with OpenAI trading, rising HYPE ETF inflows and $85 million in buybacks as the altcoin outperforms Bitcoin.",
+      "first_seen": 1798320082,
+      "key": "5bullishdevelopmentsforhyperliquidheadinginto2027",
+      "kind": "macro",
+      "link": "https://beincrypto.com/hyperliquid-hype-5-bullish-developments-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "reason": "利多词: 资金流入、看涨、买入",
+      "score": 4,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "5 Bullish Developments for Hyperliquid Heading Into 2027",
+      "title_zh": "5 Bullish Developments for Hyperliquid Heading Into 2027",
+      "ts": 1798311729
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "China proposes expanding the definition of crypto mining activities.",
+      "first_seen": 1798320082,
+      "key": "chinaplansanotherdrasticbitcoinmoveafter5years",
+      "kind": "macro",
+      "link": "https://www.thestreet.com/crypto/markets/china-plans-another-drastic-bitcoin-move-after-5-years?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "China plans another drastic Bitcoin move after 5 years",
+      "title_zh": "China plans another drastic Bitcoin move after 5 years",
+      "ts": 1798308900
+    },
+    {
+      "coins": [],
+      "desc": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
+      "first_seen": 1798320082,
+      "key": "coinbaseloses86millionmorethanlastquartersoperatingincometochristmasdayhackoncha",
+      "kind": "crypto",
+      "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+      "reason": "利空词: 被黑、失守",
+      "score": -4,
+      "source": "The Block",
+      "tag": "利空",
+      "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+      "title_zh": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+      "ts": 1798308759
+    },
+    {
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "desc": "Ethereum crushed Bitcoin in the last two halving cycles, yet the years since tell a very different story. Comparing returns, volatility, and brutal drawdowns reveals when the bolder bet paid off and when it quietly punished holders.",
+      "first_seen": 1798320082,
+      "key": "hasholdingethereuminsteadofbitcoinbeenworththeextrarisk",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/26/has-holding-ethereum-instead-of-bitcoin-been-worth-the-extra-risk/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk?",
+      "title_zh": "Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk?",
+      "ts": 1798308430
+    },
+    {
+      "coins": [],
+      "desc": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+      "first_seen": 1798320082,
+      "key": "uscryptoregulationtheyearinreviewandwhatsatstakein2027",
+      "kind": "crypto",
+      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Cointelegraph",
+      "tag": "中性",
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "title_zh": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "ts": 1798308000
+    },
+    {
+      "coins": [],
+      "desc": "There's more to this political shake-up than meets the eye.",
+      "first_seen": 1798320082,
+      "key": "donaldtrumpisabouttofaceadividedwashingtonhereswhathistorysayscouldhappentothesp",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/26/donald-trump-is-about-to-face-a-divided-washington-here-s-what-history-says-could-happen-to-the-s-and-p-500-in-2027/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Donald Trump Is About to Face a Divided Washington. Here's What History Says Could Happen to the S&P 500 in 2027.",
+      "title_zh": "Donald Trump Is About to Face a Divided Washington. Here's What History Says Could Happen to the S&P 500 in 2027.",
+      "ts": 1798307402
+    },
+    {
       "coins": [],
       "desc": "Bank profits are climbing and loans are growing at the fastest pace in years, yet regional bank shares keep sinking against the market. A flat yield curve, a record losing streak and a failed Indiana lender all play a part in the puzzle.",
       "first_seen": 1798307693,
@@ -17,21 +178,6 @@
       "title": "Regional Bank Stocks Just Hit Their Weakest Point vs. the S&P 500 in KRE’s 20-Year History",
       "title_zh": "Regional Bank Stocks Just Hit Their Weakest Point vs. the S&P 500 in KRE’s 20-Year History",
       "ts": 1798307016
-    },
-    {
-      "coins": [],
-      "desc": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors.",
-      "first_seen": 1798307693,
-      "key": "3reasonsthisisagreattimetobuystocksand3stocksthatinsiderslove",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
-      "reason": "利多词: 看涨、买入",
-      "score": 3,
-      "source": "MarketWatch",
-      "tag": "利多",
-      "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
-      "title_zh": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
-      "ts": 1798305000
     },
     {
       "coins": [],
@@ -98,39 +244,6 @@
       "ts": 1798301023
     },
     {
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "desc": "Bitcoin touched $50,000 on Christmas and then lost it, even as ETF money returned and record short bets piled up. Thin holiday trading could decide whether buyers finally defend that line or hand it back.",
-      "first_seen": 1798307693,
-      "key": "bitcoinssupportnear50000whatcouldbreakitandwhatcouldsustainit",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/26/bitcoins-support-near-50000-what-could-break-it-and-what-could-sustain-it/?.tsrc=rss",
-      "reason": "利多词: 买入",
-      "score": 1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It?",
-      "title_zh": "Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It?",
-      "ts": 1798298402
-    },
-    {
-      "coins": [],
-      "desc": "A fund holding nothing but three-month government bills quietly embarrassed a huge slice of the market this year, including some of the most celebrated AI and software names. Which famous stocks lost to cash, and can the index still win by ",
-      "first_seen": 1798307693,
-      "key": "41ofsp500stockscouldntbeattreasurybillsthisyear",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/2026/12/26/41-of-sp-500-stocks-couldnt-beat-treasury-bills-this-year/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
-      "title_zh": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
-      "ts": 1798297709
-    },
-    {
       "coins": [],
       "desc": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.",
       "first_seen": 1798307693,
@@ -147,68 +260,6 @@
     },
     {
       "coins": [],
-      "desc": "Historical headwinds are mounting for the stock market.",
-      "first_seen": 1798307693,
-      "key": "willthestockmarketcrashunderpresidentdonaldtrumpin2027historyweighsinwithanunple",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/26/will-stock-market-crash-under-donald-trump-in-2027-history-weighs-in-with-unpleasant-answer/?.tsrc=rss",
-      "reason": "利空词: 崩跌",
-      "score": -2,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Will the Stock Market Crash Under President Donald Trump in 2027? History Weighs In With an Unpleasant Answer.",
-      "title_zh": "Will the Stock Market Crash Under President Donald Trump in 2027? History Weighs In With an Unpleasant Answer.",
-      "ts": 1798294862
-    },
-    {
-      "coins": [],
-      "desc": "The market's biggest stock has dragged the index for months while the average company quietly pulled ahead. Equal weighting looks like the smarter bet this year, but a stubborn track record in selloffs complicates the case.",
-      "first_seen": 1798307693,
-      "key": "nvidiaisdown24andtherestofthesp500isfinallywinning",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/2026/12/26/nvidia-is-down-24-and-the-rest-of-the-sp-500-is-finally-winning/?.tsrc=rss",
-      "reason": "利空词: 抛售",
-      "score": -1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning",
-      "title_zh": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning",
-      "ts": 1798291108
-    },
-    {
-      "coins": [],
-      "desc": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
-      "first_seen": 1798307693,
-      "key": "thesp500searningsgrowthrunsthroughnvidiaandmicronfornow",
-      "kind": "macro",
-      "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "MarketWatch",
-      "tag": "中性",
-      "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-      "title_zh": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-      "ts": 1798290060
-    },
-    {
-      "coins": [
-        "ETH"
-      ],
-      "desc": "The 60/40 portfolio is a useful framework, but investors should examine whether bonds can still shoulder all the responsibilities they've been given.",
-      "first_seen": 1798307693,
-      "key": "arethebondsinyourportfoliostilluptothejoborcouldtheyusesomehelp",
-      "kind": "macro",
-      "link": "https://www.kiplinger.com/investing/bonds/are-the-bonds-in-your-portfolio-still-up-to-the-job?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Are the Bonds in Your Portfolio Still Up to the Job, Or Could They Use Some Help?",
-      "title_zh": "Are the Bonds in Your Portfolio Still Up to the Job, Or Could They Use Some Help?",
-      "ts": 1798290000
-    },
-    {
-      "coins": [],
       "desc": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
       "first_seen": 1798289560,
       "key": "eusmicacryptoregistershowscracks2yearsafterrollout",
@@ -221,68 +272,6 @@
       "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
       "title_zh": "欧盟 MiCA 加密货币登记册推出两年后出现裂缝",
       "ts": 1798286400
-    },
-    {
-      "coins": [],
-      "desc": "These three companies generate relatively resilient cash flows that could help investors weather a stock market downturn.",
-      "first_seen": 1798289560,
-      "key": "thestockmarketisflashing4warningsignsatoncehereshowidinvest1000rightnow",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/26/the-stock-market-is-flashing-4-warning-signs-at-once-here-s-how-i-d-invest-usd1-000-right-now/?.tsrc=rss",
-      "reason": "利空词: 警告",
-      "score": -2,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "The Stock Market Is Flashing 4 Warning Signs At Once. Here's How I'd Invest $1,000 Right Now.",
-      "title_zh": "股市同时闪现 4 个警告信号。以下是我现在投资 1,000 美元的方式。",
-      "ts": 1798284962
-    },
-    {
-      "coins": [],
-      "desc": "Stocks are 19 for 19 after midterms since 1950. Here's what could make it 20, or break the streak.",
-      "first_seen": 1798289560,
-      "key": "thestockmarketisridingastreakthats19for19since1950historysaysthisiswhatcomesnext",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/26/the-stock-market-is-riding-a-streak-that-s-19-for-19-since-1950-history-says-this-is-what-comes-next/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next.",
-      "title_zh": "自 1950 年以来，股市正以 19 比 19 的速度上涨。历史表明，这就是接下来会发生的事情。",
-      "ts": 1798280521
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Peter Brandt singled out $58,000 to $62,000 in January. Standard Chartered anticipated a slide toward $50,000 while keeping a six-figure year-end forecast. Peter Schiff discussed…",
-      "first_seen": 1798289560,
-      "key": "peterschiffnearlynailedbitcoins2026crashwhoelsesawitcoming",
-      "kind": "macro",
-      "link": "https://www.ccn.com/news/crypto/bitcoins-crash-peter-schiff-within-december-low/?.tsrc=rss",
-      "reason": "利空词: 崩跌、下滑",
-      "score": -3,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming?",
-      "title_zh": "彼得·希夫 (Peter Schiff) 差点就预言了比特币 2026 年的崩盘——还有谁预见到了它的到来？",
-      "ts": 1798279976
-    },
-    {
-      "coins": [],
-      "desc": "Persistent inflation and a historically high stock market valuation could spell trouble for investors in the coming years.",
-      "first_seen": 1798289560,
-      "key": "thestockmarketsoundsanalarmasinvestorsgetbadnewsaboutpresidenttrumpseconomy",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/26/stock-market-alarm-bad-news-president-trumps-economy-2027/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy",
-      "title_zh": "投资者收到有关特朗普总统经济的坏消息，股市拉响警报",
-      "ts": 1798279682
     },
     {
       "coins": [
@@ -431,21 +420,6 @@
     },
     {
       "coins": [],
-      "desc": "",
-      "first_seen": 1798229688,
-      "key": "turkeystocksloweratcloseoftradebist100down019",
-      "kind": "macro",
-      "link": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Investing.com 股市",
-      "tag": "中性",
-      "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
-      "title_zh": "土耳其股市收盘走低； BIST 100 下跌 0.19%",
-      "ts": 1798212603
-    },
-    {
-      "coins": [],
       "desc": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
       "first_seen": 1798229688,
       "key": "cryptodatsin2026ayearofreckoningandchangingbusinessmodels",
@@ -473,6 +447,38 @@
       "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
       "title_zh": "狗狗币 2026 年：狗狗币受到华尔街的印记和冷落",
       "ts": 1798207263
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "first_seen": 1798320082,
+      "key": "hereswhathappenedincryptotoday",
+      "kind": "crypto",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Cointelegraph",
+      "tag": "中性",
+      "title": "Here’s what happened in crypto today",
+      "title_zh": "Here’s what happened in crypto today",
+      "ts": 1798205618
+    },
+    {
+      "coins": [],
+      "desc": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
+      "first_seen": 1798320082,
+      "key": "coinbaseconfirmsexploitonchristmassaysuserfundssafe",
+      "kind": "crypto",
+      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "reason": "利多词: 上涨；利空词: 漏洞攻击（多空相抵）",
+      "score": -1,
+      "source": "Cointelegraph",
+      "tag": "中性",
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "title_zh": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "ts": 1798205501
     }
   ],
   "meta": {
@@ -486,13 +492,13 @@
       "Cointelegraph": "ok 30",
       "Decrypt": "ok 36",
       "Investing.com 加密": "ok 10",
-      "Investing.com 股市": "ok 3",
-      "MarketWatch": "ok 2",
+      "Investing.com 股市": "ok 2",
+      "MarketWatch": "ok 0",
       "The Block": "ok 19",
-      "Yahoo Finance": "ok 13",
+      "Yahoo Finance": "ok 11",
       "美联储": "ok 6"
     }
   },
-  "updated": "2026-12-26T18:55:03+01:00",
-  "updated_unix": 1798307703
+  "updated": "2026-12-26T22:21:37+01:00",
+  "updated_unix": 1798320097
 }
