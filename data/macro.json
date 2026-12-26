@@ -181,7 +181,7 @@
     "equity_chg": 0.46,
     "equity_name": "纳指期货",
     "line": "美股休市，纳指期货涨0.5%、VIX下降、美元走弱，相关性低，对加密偏多",
-    "session": "after",
+    "session": "closed",
     "stale": false
   },
   "markets": {
@@ -307,9 +307,9 @@
     }
   },
   "session": {
-    "code": "after",
-    "label": "盘后"
+    "code": "closed",
+    "label": "休市"
   },
-  "updated": "2026-12-26T01:10:25+01:00",
-  "updated_unix": 1798243825
+  "updated": "2026-12-26T07:06:44+01:00",
+  "updated_unix": 1798265204
 }
