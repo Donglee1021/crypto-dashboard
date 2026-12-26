@@ -5,6 +5,177 @@
   "items": [
     {
       "coins": [],
+      "desc": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+      "first_seen": 1798289560,
+      "key": "eusmicacryptoregistershowscracks2yearsafterrollout",
+      "kind": "crypto",
+      "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Cointelegraph",
+      "tag": "中性",
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "title_zh": "欧盟 MiCA 加密货币登记册推出两年后出现裂缝",
+      "ts": 1798286400
+    },
+    {
+      "coins": [],
+      "desc": "These three companies generate relatively resilient cash flows that could help investors weather a stock market downturn.",
+      "first_seen": 1798289560,
+      "key": "thestockmarketisflashing4warningsignsatoncehereshowidinvest1000rightnow",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/26/the-stock-market-is-flashing-4-warning-signs-at-once-here-s-how-i-d-invest-usd1-000-right-now/?.tsrc=rss",
+      "reason": "利空词: 警告",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "The Stock Market Is Flashing 4 Warning Signs At Once. Here's How I'd Invest $1,000 Right Now.",
+      "title_zh": "股市同时闪现 4 个警告信号。以下是我现在投资 1,000 美元的方式。",
+      "ts": 1798284962
+    },
+    {
+      "coins": [],
+      "desc": "Stocks are 19 for 19 after midterms since 1950. Here's what could make it 20, or break the streak.",
+      "first_seen": 1798289560,
+      "key": "thestockmarketisridingastreakthats19for19since1950historysaysthisiswhatcomesnext",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/26/the-stock-market-is-riding-a-streak-that-s-19-for-19-since-1950-history-says-this-is-what-comes-next/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next.",
+      "title_zh": "自 1950 年以来，股市正以 19 比 19 的速度上涨。历史表明，这就是接下来会发生的事情。",
+      "ts": 1798280521
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Peter Brandt singled out $58,000 to $62,000 in January. Standard Chartered anticipated a slide toward $50,000 while keeping a six-figure year-end forecast. Peter Schiff discussed…",
+      "first_seen": 1798289560,
+      "key": "peterschiffnearlynailedbitcoins2026crashwhoelsesawitcoming",
+      "kind": "macro",
+      "link": "https://www.ccn.com/news/crypto/bitcoins-crash-peter-schiff-within-december-low/?.tsrc=rss",
+      "reason": "利空词: 崩跌、下滑",
+      "score": -3,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming?",
+      "title_zh": "彼得·希夫 (Peter Schiff) 差点就预言了比特币 2026 年的崩盘——还有谁预见到了它的到来？",
+      "ts": 1798279976
+    },
+    {
+      "coins": [],
+      "desc": "Persistent inflation and a historically high stock market valuation could spell trouble for investors in the coming years.",
+      "first_seen": 1798289560,
+      "key": "thestockmarketsoundsanalarmasinvestorsgetbadnewsaboutpresidenttrumpseconomy",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/26/stock-market-alarm-bad-news-president-trumps-economy-2027/?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy",
+      "title_zh": "投资者收到有关特朗普总统经济的坏消息，股市拉响警报",
+      "ts": 1798279682
+    },
+    {
+      "coins": [],
+      "desc": "The Federal Reserve recently made an unusual monetary policy decision, and history suggests stock market investors should brace for volatility in 2027.",
+      "first_seen": 1798289560,
+      "key": "stockmarketinvestorsjustgotararewarningfromthefederalreservehistorysaysthiscould",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/26/stock-market-warning-from-federal-reserve-this-next-2027/?.tsrc=rss",
+      "reason": "利空词: 警告",
+      "score": -2,
+      "source": "Yahoo Finance",
+      "tag": "利空",
+      "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027.",
+      "title_zh": "股市投资者刚刚收到美联储罕见的警告。历史表明这可能会在 2027 年发生。",
+      "ts": 1798277522
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Arthur Hayes says the AI bubble will end in a 2008-style crash that hits Bitcoin before money printing lifts it again.",
+      "first_seen": 1798289560,
+      "key": "arthurhayespredictsbitcoinrallybeforea2008stylecrash",
+      "kind": "macro",
+      "link": "https://beincrypto.com/arthur-hayes-ai-bubble-bitcoin-crash-prediction/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "reason": "利多词: 反弹/上涨；利空词: 崩跌（多空相抵）",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash",
+      "title_zh": "Arthur Hayes 预测比特币会在 2008 年式崩盘之前反弹",
+      "ts": 1798276981
+    },
+    {
+      "coins": [],
+      "desc": "The price is right for these stocks.",
+      "first_seen": 1798289560,
+      "key": "mytop4aistockstobuybeforethe2027rallybegins",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/26/my-top-4-ai-stocks-to-buy-before-the-2027-rally-begins/?.tsrc=rss",
+      "reason": "利多词: 反弹/上涨、买入",
+      "score": 4,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins",
+      "title_zh": "2027 年涨势开始前我最值得买入的 4 只人工智能股票",
+      "ts": 1798276922
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "",
+      "first_seen": 1798289560,
+      "key": "bitcoinslipsasreboundstallsheadsfor17dropindecember",
+      "kind": "crypto",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
+      "reason": "利多词: 反弹；利空词: 下跌（多空相抵）",
+      "score": 0,
+      "source": "Investing.com 加密",
+      "tag": "中性",
+      "title": "Bitcoin slips as rebound stalls, heads for 17% drop in December",
+      "title_zh": "比特币因反弹停滞而下滑，12 月跌幅达 17%",
+      "ts": 1798273860
+    },
+    {
+      "coins": [],
+      "desc": "All four of these stocks have held up unusually well during market sell-offs, but only two look like buys to me.",
+      "first_seen": 1798289560,
+      "key": "the4beststockstoholdifthemarketgetsroughin2027",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/26/the-4-best-stocks-to-hold-if-the-market-gets-rough-in-2027/?.tsrc=rss",
+      "reason": "利多词: 买入；利空词: 抛售（多空相抵）",
+      "score": 1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "The 4 Best Stocks to Hold If the Market Gets Rough in 2027",
+      "title_zh": "2027 年市场不景气时最值得持有的 4 只股票",
+      "ts": 1798271162
+    },
+    {
+      "coins": [],
+      "desc": "Even in years that turned out well for stocks, investors often had to endure some pretty brutal sell-offs.",
+      "first_seen": 1798289560,
+      "key": "thestockmarkethasstagedacomebackseenonly4othertimesindecadeshistorysayshowthenex",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2026/12/26/the-stock-market-has-staged-a-comeback-seen-only-4-other-times-in-decades-history-says-how-the-next-12-months-tend-to-go/?.tsrc=rss",
+      "reason": "利空词: 抛售",
+      "score": -1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "The Stock Market Has Staged a Comeback Seen Only 4 Other Times in Decades. History Says How the Next 12 Months Tend to Go.",
+      "title_zh": "股市出现了数十年来仅出现过四次的卷土重来。历史告诉我们未来 12 个月的走向。",
+      "ts": 1798266122
+    },
+    {
+      "coins": [],
       "desc": "Viking Therapeutics (VKTX) drew attention after its shares gained 2.28% in the latest session, outpacing the S&P 500, as investors looked ahead to an earnings report projected to show a smaller loss. That move comes after a sharp pullback, ",
       "first_seen": 1798265199,
       "key": "vikingtherapeuticsvktxsharesmovedwhatisdrivingattentionnow",
@@ -15,7 +186,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "Viking Therapeutics (VKTX) Shares Moved, What Is Driving Attention Now?",
-      "title_zh": "Viking Therapeutics (VKTX) Shares Moved, What Is Driving Attention Now?",
+      "title_zh": "Viking Therapeutics (VKTX) 股价变动，现在引起关注的是什么？",
       "ts": 1798254534
     },
     {
@@ -30,7 +201,7 @@
       "source": "Yahoo Finance",
       "tag": "中性",
       "title": "If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs",
-      "title_zh": "If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs",
+      "title_zh": "历史告诉我们，如果股市崩盘，恐慌性抛售通常会造成什么损失",
       "ts": 1798254181
     },
     {
@@ -47,25 +218,8 @@
       "source": "Yahoo Finance",
       "tag": "利空",
       "title": "Is ‘Cryptography War Mode’ the Wrong Way to Warn Crypto Users About AI Attacks?",
-      "title_zh": "Is ‘Cryptography War Mode’ the Wrong Way to Warn Crypto Users About AI Attacks?",
+      "title_zh": "“加密战争模式”是警告加密用户有关人工智能攻击的错误方式吗？",
       "ts": 1798251300
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "",
-      "first_seen": 1798265199,
-      "key": "bitcoinnears50000asriskrallyandquantumhopesliftcrypto",
-      "kind": "crypto",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
-      "reason": "利多词: 反弹/上涨",
-      "score": 2,
-      "source": "Investing.com 加密",
-      "tag": "利多",
-      "title": "Bitcoin nears $50,000 as risk rally and quantum hopes lift crypto",
-      "title_zh": "Bitcoin nears $50,000 as risk rally and quantum hopes lift crypto",
-      "ts": 1798243483
     },
     {
       "coins": [],
@@ -145,98 +299,6 @@
       "ts": 1798230764
     },
     {
-      "coins": [],
-      "desc": "California must sell unclaimed shares 18 to 20 months after a company reports them. A Fresno widow's untouched index fund shows what that costs.",
-      "first_seen": 1798243821,
-      "key": "a74yearoldwidowinfresnocaliforniaput250000inansp500indexfundmovedacrosstownandne",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/2026/12/25/a-74-year-old-widow-in-fresno-california-put-250000-in-an-sp-500-index-fund-moved-across-town-and-never-touched-it-the-state-sold-her-shares-and-the-146000-they-have-gained-since-is-gone/?.tsrc=rss",
-      "reason": "利多词: 上涨",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "A 74-Year-Old Widow in Fresno, California Put $250,000 in an S&P 500 Index Fund, Moved Across Town and Never Touched It. The State Sold Her Shares, and the $146,000 They Have Gained Since Is Gone",
-      "title_zh": "加利福尼亚州弗雷斯诺市的一位 74 岁寡妇将 25 万美元投入了标准普尔 500 指数基金，搬到了另一座城市，但从未碰过它。政府出售了她的股票，他们由此获得的 146,000 美元就化为乌有",
-      "ts": 1798229820
-    },
-    {
-      "coins": [],
-      "desc": "Waste Management raised prices on a service nobody can skip, and a decade of dividends followed. But how much did that edge actually beat the S&P 500, and can shrinking volumes and a CEO exit threaten it?",
-      "first_seen": 1798243821,
-      "key": "nobodybragsaboutowningatrashcompanybutwastemanagementturned1000intomorethan3500i",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/2026/12/25/nobody-brags-about-owning-a-trash-company-but-waste-management-turned-1000-into-more-than-3500-in-a-decade/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Nobody Brags About Owning a Trash Company, but Waste Management Turned $1,000 Into More Than $3,500 in a Decade",
-      "title_zh": "没有人吹嘘自己拥有一家垃圾处理公司，但废物管理在十年内将 1,000 美元变成了 3,500 多美元",
-      "ts": 1798229130
-    },
-    {
-      "coins": [],
-      "desc": "Micron, Western Digital and Seagate doubled again while most of last year's winners kept climbing, yet buyers from June are sitting on steep losses. The profits behind these runs hinge on one fragile variable, and the next earnings reports ",
-      "first_seen": 1798243821,
-      "key": "threeof2025sbestsp500stocksdoubledagainin2026",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/2026/12/25/three-of-2025s-best-sp-500-stocks-doubled-again-in-2026/?.tsrc=rss",
-      "reason": "利多词: 攀升、买入；利空词: 亏损（多空相抵）",
-      "score": 1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Three of 2025’s Best S&P 500 Stocks Doubled Again in 2026",
-      "title_zh": "2025 年标准普尔 500 指数最佳股票中的三只股票在 2026 年再次翻倍",
-      "ts": 1798228954
-    },
-    {
-      "coins": [],
-      "desc": "Buffett believed that most people shouldn’t pick stocks as he did. Instead, try a low-cost index fund like this one.",
-      "first_seen": 1798229688,
-      "key": "warrenbuffettsaidthisisthebestinvestmentformostpeopleanditcouldturn500permonthin",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2026/12/25/warren-buffett-said-this-is-the-best-investment-for-most-people-and-it-could-turn-usd500-per-month-into-usd1-7-million/?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
-      "title_zh": "沃伦·巴菲特表示，这对大多数人来说是最好的投资，每月 500 美元可以变成 170 万美元",
-      "ts": 1798228202
-    },
-    {
-      "coins": [],
-      "desc": "Wall Street’s push to turn almost every crypto into an exchange-traded fund (ETF) has created a crowded market, with mo...",
-      "first_seen": 1798229688,
-      "key": "twothirdsofuscryptoetfsearntoolittletobreakeven",
-      "kind": "macro",
-      "link": "https://www.cryptoprowl.com/releases/two-thirds-of-us-crypto-etfs-earn-too-little-to-break-even-8542?.tsrc=rss",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Two-Thirds of US Crypto ETFs Earn Too Little to Break Even",
-      "title_zh": "三分之二的美国加密 ETF 盈利太少而无法实现收支平衡",
-      "ts": 1798227420
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "China is considering expanding its Bitcoin (CRYPTO: $BTC) mining crackdown to cover the production, sale, storage, ...",
-      "first_seen": 1798229688,
-      "key": "chinamovestoexpandbitcoinminingbantohardwaremakersrepairfirms",
-      "kind": "macro",
-      "link": "https://www.cryptoprowl.com/releases/china-moves-to-expand-bitcoin-mining-ban-to-hardware-makers-repair-firms-8540?.tsrc=rss",
-      "reason": "利空词: 禁令、打压",
-      "score": -3,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "China Moves to Expand Bitcoin Mining Ban to Hardware Makers, Repair Firms",
-      "title_zh": "中国将比特币挖矿禁令扩大到硬件制造商和维修公司",
-      "ts": 1798227120
-    },
-    {
       "coins": [
         "BTC"
       ],
@@ -252,36 +314,6 @@
       "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
       "title_zh": "2026 年加密货币的 12 个最大故事：从比特币熊市到 Strategy 的 BTC 销售、代币化股票和价值 63 亿美元的币安黑客事件",
       "ts": 1798225262
-    },
-    {
-      "coins": [],
-      "desc": "The index just ripped higher in seven sessions, yet one veteran strategist sees a trap forming: rising rates, a stalling economy, and earnings that hinge on two chipmakers. Her case has a surprising twist for 2027.",
-      "first_seen": 1798229688,
-      "key": "strategistwarnsthesp500couldfall15backtoitsmarchlows",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/?.tsrc=rss",
-      "reason": "利空词: 下跌、警告",
-      "score": -4,
-      "source": "Yahoo Finance",
-      "tag": "利空",
-      "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
-      "title_zh": "策略师警告标普 500 指数可能下跌 15% 至 3 月份低点",
-      "ts": 1798223553
-    },
-    {
-      "coins": [],
-      "desc": "After a volatile fourth quarter, we revisit four stocks from last Christmas’s unusually active options market. Carrier Global remains fairly valued, Hormel Foods continues to struggle, Micron Technology delivered massive gains, and Starbuck",
-      "first_seen": 1798265199,
-      "key": "merrychristmastoallhowlastyearshottestoptionsplaysstackupnow",
-      "kind": "macro",
-      "link": "https://www.barchart.com/story/news/9439267/merry-christmas-to-all-how-last-years-hottest-options-plays-stack-up-now?.tsrc=rss",
-      "reason": "利多词: 上涨",
-      "score": 1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Merry Christmas to All: How Last Year’s Hottest Options Plays Stack Up Now",
-      "title_zh": "Merry Christmas to All: How Last Year’s Hottest Options Plays Stack Up Now",
-      "ts": 1798223403
     },
     {
       "coins": [],
@@ -438,38 +470,6 @@
       "title": "Here’s what happened in crypto today",
       "title_zh": "这是今天加密货币领域发生的事情",
       "ts": 1798205618
-    },
-    {
-      "coins": [],
-      "desc": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
-      "first_seen": 1798209700,
-      "key": "coinbaseconfirmsexploitonchristmassaysuserfundssafe",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "利多词: 上涨；利空词: 漏洞攻击（多空相抵）",
-      "score": -1,
-      "source": "Cointelegraph",
-      "tag": "中性",
-      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "title_zh": "Coinbase 确认圣诞节期间发生漏洞，称用户资金安全",
-      "ts": 1798205501
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-      "first_seen": 1798265199,
-      "key": "bitcointaps50kforfirsttimein2weeksassantarallyholds",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "利多词: 反弹/上涨、攀升；利空词: 疲弱",
-      "score": 2,
-      "source": "Cointelegraph",
-      "tag": "利多",
-      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-      "title_zh": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-      "ts": 1798191745
     }
   ],
   "meta": {
@@ -486,10 +486,10 @@
       "Investing.com 股市": "ok 4",
       "MarketWatch": "ok 2",
       "The Block": "ok 19",
-      "Yahoo Finance": "ok 14",
+      "Yahoo Finance": "ok 15",
       "美联储": "ok 6"
     }
   },
-  "updated": "2026-12-26T07:06:43+01:00",
-  "updated_unix": 1798265203
+  "updated": "2026-12-26T13:52:47+01:00",
+  "updated_unix": 1798289567
 }
