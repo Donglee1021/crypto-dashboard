@@ -2,32 +2,27 @@
   "correlation": {
     "BTC": {
       "NDX": {
-        "d30": 0.064,
-        "d90": 0.049
+        "d30": 0.059,
+        "d90": 0.038
       },
       "SPX": {
-        "d30": 0.12,
-        "d90": 0.076
+        "d30": 0.117,
+        "d90": 0.067
       }
     },
     "ETH": {
       "NDX": {
-        "d30": 0.132,
-        "d90": 0.039
+        "d30": 0.129,
+        "d90": 0.032
       },
       "SPX": {
         "d30": 0.201,
-        "d90": 0.053
+        "d90": 0.047
       }
     }
   },
   "errors": [],
   "fng": [
-    {
-      "cls": "Extreme Fear",
-      "t": 1796256000,
-      "value": 13
-    },
     {
       "cls": "Extreme Fear",
       "t": 1796342400,
@@ -172,16 +167,21 @@
       "cls": "Extreme Fear",
       "t": 1798761600,
       "value": 19
+    },
+    {
+      "cls": "Extreme Fear",
+      "t": 1798848000,
+      "value": 12
     }
   ],
   "influence": {
     "bias": -0.235,
-    "corr": 0.129,
+    "corr": 0.127,
     "corr_label": "弱",
     "equity_chg": -1.25,
     "equity_name": "纳指期货",
     "line": "美股休市，纳指期货跌1.2%、VIX上升、美元走强，相关性低，对加密偏空",
-    "session": "after",
+    "session": "closed",
     "stale": false
   },
   "markets": {
@@ -307,9 +307,9 @@
     }
   },
   "session": {
-    "code": "after",
-    "label": "盘后"
+    "code": "closed",
+    "label": "休市"
   },
-  "updated": "2027-01-02T00:53:08+01:00",
-  "updated_unix": 1798847588
+  "updated": "2027-01-02T05:44:44+01:00",
+  "updated_unix": 1798865084
 }

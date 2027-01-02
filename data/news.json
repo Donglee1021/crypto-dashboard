@@ -4,6 +4,136 @@
   ],
   "items": [
     {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "If you backed TeraWulf for its pivot from bitcoin mining to long-duration AI and HPC leases, the outcome has been rough. For TeraWulf shareholders, the loss over the past year was 25.1%, including dividends. If you were weighing an entry at",
+      "first_seen": 1798865079,
+      "key": "terawulfwulffellwhileitturnedaprofit",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-fell-while-turned-031203919.html?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "TeraWulf (WULF) Fell While It Turned A Profit",
+      "title_zh": "TeraWulf (WULF) 盈利时下跌",
+      "ts": 1798859523
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+      "first_seen": 1798865079,
+      "key": "oiljumpsinoffshoretradingbitcoinslidesasusandisraellaunchnewstrikesoniran",
+      "kind": "macro",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "reason": "利多词: 跳涨；利空词: 下滑（多空相抵）",
+      "score": 0,
+      "source": "MarketWatch",
+      "tag": "中性",
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "title_zh": "随着美国和以色列对伊朗发动新的打击，离岸交易石油价格上涨，比特币下跌",
+      "ts": 1798856760
+    },
+    {
+      "coins": [],
+      "desc": "She walked away from Wall Street’s biggest winner.",
+      "first_seen": 1798865079,
+      "key": "cathiewooddumpednvidiastockfor1billiontechbetin2026",
+      "kind": "macro",
+      "link": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+      "title_zh": "Cathie Wood 抛售 Nvidia 股票，押注 2026 年 10 亿美元科技股",
+      "ts": 1798856220
+    },
+    {
+      "coins": [],
+      "desc": "Both coins have lost about half their value in 90 days, yet a fivefold rebound is the bar. One needs a new all-time high and the other waits on a Wall Street launch with no date. Which path looks more realistic?",
+      "first_seen": 1798865079,
+      "key": "could5000inavalancheorsolanabecome25000by2030",
+      "kind": "macro",
+      "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/could-5000-in-avalanche-or-solana-become-25000-by-2030/?.tsrc=rss",
+      "reason": "利多词: 反弹、创新高",
+      "score": 2,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "Could $5,000 in Avalanche or Solana Become $25,000 by 2030?",
+      "title_zh": "到 2030 年，Avalanche 或 Solana 的 5,000 美元会变成 25,000 美元吗？",
+      "ts": 1798854111
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Quick Read While Bitcoin and most major cryptocurrencies struggled in 2026, five tokens posted substantial gains: Venice Token (VVV), Pieverse (PIEVERSE), Binance Life, JUST (JST) and Hyperliquid (HYPE). Venice Token led the group with a ro",
+      "first_seen": 1798865079,
+      "key": "cryptosbrutal2026hadsomeunlikelywinnersthese5coinsdefiedtheroutwithonesurgingnea",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-brutal-2026-had-unlikely-013006426.html?.tsrc=rss",
+      "reason": "利多词: 上涨",
+      "score": 1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Crypto’s Brutal 2026 Had Some Unlikely Winners — These 5 Coins Defied the Rout, With One Surging Nearly 1,900%",
+      "title_zh": "加密货币的残酷 2026 年有一些不太可能的赢家——这 5 种加密货币战胜了溃败，其中一种飙升了近 1,900%",
+      "ts": 1798853406
+    },
+    {
+      "coins": [],
+      "desc": "The market is already swinging back up after falling in October.",
+      "first_seen": 1798865079,
+      "key": "shouldyousellyourstockswhenthemarketisshakyhereswhat100yearsofhistorysuggest",
+      "kind": "macro",
+      "link": "https://www.fool.com/investing/2027/01/01/should-you-sell-your-stocks-when-the-market-is-shaky-here-s-what-100-years-of-history-suggest/?.tsrc=rss",
+      "reason": "利空词: 下跌",
+      "score": -1,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Should You Sell Your Stocks When the Market Is Shaky? Here's What 100 Years of History Suggest.",
+      "title_zh": "当市场不稳定时你应该卖掉你的股票吗？以下是 100 年历史的建议。",
+      "ts": 1798851002
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Quick Read D-Wave CEO Alan Baratz estimates that quantum computers are at least five to seven years away from being able to break existing cryptographic systems. Baratz says quantum computers could also help develop new encryption methods t",
+      "first_seen": 1798865079,
+      "key": "isquantumcomputingthebigbadwolfthreateningbitcoinandcybersecuritydwaveceosaysits",
+      "kind": "macro",
+      "link": "https://finance.yahoo.com/technology/ai/articles/quantum-computing-big-bad-wolf-000106101.html?.tsrc=rss",
+      "reason": "未命中方向关键词",
+      "score": 0,
+      "source": "Yahoo Finance",
+      "tag": "中性",
+      "title": "Is Quantum Computing the 'Big Bad Wolf' Threatening Bitcoin and Cybersecurity? D-Wave CEO Says It's 'Actually the Solution'",
+      "title_zh": "量子计算是威胁比特币和网络安全的“大灰狼”吗？ D-Wave 首席执行官表示这“实际上是解决方案”",
+      "ts": 1798848066
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "desc": "Bitcoin plunges toward $47,000 as US-Israel strikes on Iran erase New Year gains amid reports of an assassination attempt on Mojtaba Khamenei.",
+      "first_seen": 1798865079,
+      "key": "usisraelstrikesoniranwipeoutbitcoinsnewyearrecovery",
+      "kind": "macro",
+      "link": "https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "reason": "利多词: 上涨、回升；利空词: 暴跌",
+      "score": 2,
+      "source": "Yahoo Finance",
+      "tag": "利多",
+      "title": "US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery",
+      "title_zh": "美国和以色列对伊朗的袭击摧毁了比特币的新年复苏",
+      "ts": 1798846583
+    },
+    {
       "coins": [],
       "desc": "One analyst told The Block she is \"cautiously pessimistic\" on the bill's future, viewing it as unlikely to become operational in 2027.",
       "first_seen": 1798847581,
@@ -147,56 +277,6 @@
       "title": "Why Critical Metals Stock Rocketed 27% Higher This Week",
       "title_zh": "为什么关键金属股票本周飙升 27%",
       "ts": 1798838402
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Bitcoin spent 212 days above a $2 trillion valuation, then a single encryption warning wiped out more than a quarter of its value in three days. Three forces could fuel a comeback, but they would all have to line up.",
-      "first_seen": 1798847581,
-      "key": "predictioncouldbitcoinreclaimits2trillionvaluationin2027",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-bitcoin-reclaim-its-2-trillion-valuation-in-2027/?.tsrc=rss",
-      "reason": "利空词: 警告",
-      "score": -1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "Prediction: Could Bitcoin Reclaim Its $2 Trillion Valuation in 2027?",
-      "title_zh": "预测：2027 年比特币估值能否恢复 2 万亿美元？",
-      "ts": 1798836074
-    },
-    {
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "desc": "Cardano touched 20 cents just weeks ago, then lost nearly half its value. A Bitcoin rebound, a looming treasury vote, and January's rally history all factor into whether ADA can make another run before the month ends.",
-      "first_seen": 1798847581,
-      "key": "predictioncouldcardanoreturnto20centsbeforefebruary",
-      "kind": "macro",
-      "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-cardano-return-to-20-cents-before-february/?.tsrc=rss",
-      "reason": "利多词: 反弹/上涨、反弹",
-      "score": 2,
-      "source": "Yahoo Finance",
-      "tag": "利多",
-      "title": "Prediction: Could Cardano Return to 20 Cents Before February?",
-      "title_zh": "预测：卡尔达诺能否在 2 月份之前回到 20 美分？",
-      "ts": 1798834432
-    },
-    {
-      "coins": [],
-      "desc": "Stocks still finished 2026 with a gain, but a rare losing streak has investors wondering what 2027 will bring.",
-      "first_seen": 1798847581,
-      "key": "thesp500justfell4monthsinarowtoendtheyearthathasnthappenedsince1941",
-      "kind": "macro",
-      "link": "https://www.fool.com/investing/2027/01/01/the-s-and-p-500-just-fell-4-months-in-a-row-to-end-the-year-that-hasn-t-happened-since-1941/?.tsrc=rss",
-      "reason": "利多词: 上涨",
-      "score": 1,
-      "source": "Yahoo Finance",
-      "tag": "中性",
-      "title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941",
-      "title_zh": "标准普尔 500 指数在年底连续 4 个月下跌。自 1941 年以来，这种情况从未发生过",
-      "ts": 1798834344
     },
     {
       "coins": [],
@@ -400,87 +480,6 @@
       "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
       "title_zh": "加密水晶球 2027：加密货币能否卷土重来？",
       "ts": 1798812063
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
-      "first_seen": 1798827578,
-      "key": "usbitcoinetfspostfirstannualnetoutflowsasinvestorspull73b",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "利空词: 资金流出",
-      "score": -2,
-      "source": "Cointelegraph",
-      "tag": "利空",
-      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
-      "title_zh": "随着投资者撤资 $7.3B，美国比特币 ETF 首次出现年度净流出",
-      "ts": 1798810383
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "first_seen": 1798827578,
-      "key": "hereswhathappenedincryptotoday",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Cointelegraph",
-      "tag": "中性",
-      "title": "Here’s what happened in crypto today",
-      "title_zh": "这是今天加密货币领域发生的事情",
-      "ts": 1798810263
-    },
-    {
-      "coins": [
-        "BTC"
-      ],
-      "desc": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
-      "first_seen": 1798827578,
-      "key": "bitcoinstarts2027below50kaseconomistwarnsoffamiliarrisks",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "利空词: 警告",
-      "score": -2,
-      "source": "Cointelegraph",
-      "tag": "利空",
-      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
-      "title_zh": "经济学家警告称，2027 年比特币价格将低于 5 万美元",
-      "ts": 1798806041
-    },
-    {
-      "coins": [],
-      "desc": "",
-      "first_seen": 1798827578,
-      "key": "travalalaunches2027realworldtravelsalewithupto60offhotelscreatorchallenge",
-      "kind": "crypto",
-      "link": "https://www.investing.com/news/cryptocurrency-news/travala-launches-2027-real-world-travel-sale-with-up-to-60-off-hotels--creator-challenge-5109679",
-      "reason": "未命中方向关键词",
-      "score": 0,
-      "source": "Investing.com 加密",
-      "tag": "中性",
-      "title": "Travala Launches 2027 Real World Travel Sale with up to 60% off Hotels & Creator Challenge",
-      "title_zh": "Travala 推出 2027 年真实世界旅游促销活动，最高可享受 60% 的折扣 酒店和创作者挑战赛",
-      "ts": 1798805605
-    },
-    {
-      "coins": [],
-      "desc": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.",
-      "first_seen": 1798827578,
-      "key": "relayhaltsservicesas2027kicksoffwithsuspected11mexploit",
-      "kind": "crypto",
-      "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "reason": "利空词: 漏洞攻击",
-      "score": -2,
-      "source": "Cointelegraph",
-      "tag": "利空",
-      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
-      "title_zh": "2027 年伊始，Relay 因涉嫌价值 1100 万美元的漏洞而停止服务",
-      "ts": 1798803793
     }
   ],
   "meta": {
@@ -495,12 +494,12 @@
       "Decrypt": "ok 33",
       "Investing.com 加密": "ok 10",
       "Investing.com 股市": "ok 4",
-      "MarketWatch": "ok 1",
+      "MarketWatch": "ok 2",
       "The Block": "ok 20",
-      "Yahoo Finance": "ok 10",
+      "Yahoo Finance": "ok 14",
       "美联储": "ok 6"
     }
   },
-  "updated": "2027-01-02T00:53:07+01:00",
-  "updated_unix": 1798847587
+  "updated": "2027-01-02T05:44:43+01:00",
+  "updated_unix": 1798865083
 }
